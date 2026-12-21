@@ -1,0 +1,5973 @@
+{
+ "meta": {
+  "title": "Pokemon TM/HM Compatibility Sheet",
+  "status": "PART 1 - structure, all 1025 names, TM/HM tables for Gen 1 and Gen 3 games, Gen 1 compat for Bulbasaur/Pikachu lines only (unverified). Other games and Pokemon pending.",
+  "how_to_read": "games.<id>.tm gives TM number->move; pokemon[].compat.<game_id>.tm lists the TM numbers that Pokemon can learn, hm lists HM moves.",
+  "caveats": [
+   "Written from memory; entries with verified=false should be checked against Bulbapedia/Serebii before use.",
+   "Gen 8-9 TM/TR numbers differ per game and are not yet filled."
+  ]
+ },
+ "games": {
+  "rby": {
+   "name": "Red/Blue/Yellow",
+   "tm": [
+    {
+     "n": 1,
+     "move": "Mega Punch"
+    },
+    {
+     "n": 2,
+     "move": "Razor Wind"
+    },
+    {
+     "n": 3,
+     "move": "Swords Dance"
+    },
+    {
+     "n": 4,
+     "move": "Whirlwind"
+    },
+    {
+     "n": 5,
+     "move": "Mega Kick"
+    },
+    {
+     "n": 6,
+     "move": "Toxic"
+    },
+    {
+     "n": 7,
+     "move": "Horn Drill"
+    },
+    {
+     "n": 8,
+     "move": "Body Slam"
+    },
+    {
+     "n": 9,
+     "move": "Take Down"
+    },
+    {
+     "n": 10,
+     "move": "Double-Edge"
+    },
+    {
+     "n": 11,
+     "move": "Bubble Beam"
+    },
+    {
+     "n": 12,
+     "move": "Water Gun"
+    },
+    {
+     "n": 13,
+     "move": "Ice Beam"
+    },
+    {
+     "n": 14,
+     "move": "Blizzard"
+    },
+    {
+     "n": 15,
+     "move": "Hyper Beam"
+    },
+    {
+     "n": 16,
+     "move": "Pay Day"
+    },
+    {
+     "n": 17,
+     "move": "Submission"
+    },
+    {
+     "n": 18,
+     "move": "Counter"
+    },
+    {
+     "n": 19,
+     "move": "Seismic Toss"
+    },
+    {
+     "n": 20,
+     "move": "Rage"
+    },
+    {
+     "n": 21,
+     "move": "Mega Drain"
+    },
+    {
+     "n": 22,
+     "move": "Solar Beam"
+    },
+    {
+     "n": 23,
+     "move": "Dragon Rage"
+    },
+    {
+     "n": 24,
+     "move": "Thunderbolt"
+    },
+    {
+     "n": 25,
+     "move": "Thunder"
+    },
+    {
+     "n": 26,
+     "move": "Earthquake"
+    },
+    {
+     "n": 27,
+     "move": "Fissure"
+    },
+    {
+     "n": 28,
+     "move": "Dig"
+    },
+    {
+     "n": 29,
+     "move": "Psychic"
+    },
+    {
+     "n": 30,
+     "move": "Teleport"
+    },
+    {
+     "n": 31,
+     "move": "Mimic"
+    },
+    {
+     "n": 32,
+     "move": "Double Team"
+    },
+    {
+     "n": 33,
+     "move": "Reflect"
+    },
+    {
+     "n": 34,
+     "move": "Bide"
+    },
+    {
+     "n": 35,
+     "move": "Metronome"
+    },
+    {
+     "n": 36,
+     "move": "Selfdestruct"
+    },
+    {
+     "n": 37,
+     "move": "Egg Bomb"
+    },
+    {
+     "n": 38,
+     "move": "Fire Blast"
+    },
+    {
+     "n": 39,
+     "move": "Swift"
+    },
+    {
+     "n": 40,
+     "move": "Skull Bash"
+    },
+    {
+     "n": 41,
+     "move": "Softboiled"
+    },
+    {
+     "n": 42,
+     "move": "Dream Eater"
+    },
+    {
+     "n": 43,
+     "move": "Sky Attack"
+    },
+    {
+     "n": 44,
+     "move": "Rest"
+    },
+    {
+     "n": 45,
+     "move": "Thunder Wave"
+    },
+    {
+     "n": 46,
+     "move": "Psywave"
+    },
+    {
+     "n": 47,
+     "move": "Explosion"
+    },
+    {
+     "n": 48,
+     "move": "Rock Slide"
+    },
+    {
+     "n": 49,
+     "move": "Tri Attack"
+    },
+    {
+     "n": 50,
+     "move": "Substitute"
+    }
+   ],
+   "hm": [
+    "Cut",
+    "Fly",
+    "Surf",
+    "Strength",
+    "Flash"
+   ]
+  },
+  "rse": {
+   "name": "Ruby/Sapphire/Emerald",
+   "tm": [
+    {
+     "n": 1,
+     "move": "Focus Punch"
+    },
+    {
+     "n": 2,
+     "move": "Dragon Claw"
+    },
+    {
+     "n": 3,
+     "move": "Water Pulse"
+    },
+    {
+     "n": 4,
+     "move": "Calm Mind"
+    },
+    {
+     "n": 5,
+     "move": "Roar"
+    },
+    {
+     "n": 6,
+     "move": "Toxic"
+    },
+    {
+     "n": 7,
+     "move": "Hail"
+    },
+    {
+     "n": 8,
+     "move": "Bulk Up"
+    },
+    {
+     "n": 9,
+     "move": "Bullet Seed"
+    },
+    {
+     "n": 10,
+     "move": "Hidden Power"
+    },
+    {
+     "n": 11,
+     "move": "Sunny Day"
+    },
+    {
+     "n": 12,
+     "move": "Taunt"
+    },
+    {
+     "n": 13,
+     "move": "Ice Beam"
+    },
+    {
+     "n": 14,
+     "move": "Blizzard"
+    },
+    {
+     "n": 15,
+     "move": "Hyper Beam"
+    },
+    {
+     "n": 16,
+     "move": "Light Screen"
+    },
+    {
+     "n": 17,
+     "move": "Protect"
+    },
+    {
+     "n": 18,
+     "move": "Rain Dance"
+    },
+    {
+     "n": 19,
+     "move": "Giga Drain"
+    },
+    {
+     "n": 20,
+     "move": "Safeguard"
+    },
+    {
+     "n": 21,
+     "move": "Frustration"
+    },
+    {
+     "n": 22,
+     "move": "Solar Beam"
+    },
+    {
+     "n": 23,
+     "move": "Iron Tail"
+    },
+    {
+     "n": 24,
+     "move": "Thunderbolt"
+    },
+    {
+     "n": 25,
+     "move": "Thunder"
+    },
+    {
+     "n": 26,
+     "move": "Earthquake"
+    },
+    {
+     "n": 27,
+     "move": "Return"
+    },
+    {
+     "n": 28,
+     "move": "Dig"
+    },
+    {
+     "n": 29,
+     "move": "Psychic"
+    },
+    {
+     "n": 30,
+     "move": "Shadow Ball"
+    },
+    {
+     "n": 31,
+     "move": "Brick Break"
+    },
+    {
+     "n": 32,
+     "move": "Double Team"
+    },
+    {
+     "n": 33,
+     "move": "Reflect"
+    },
+    {
+     "n": 34,
+     "move": "Shock Wave"
+    },
+    {
+     "n": 35,
+     "move": "Flamethrower"
+    },
+    {
+     "n": 36,
+     "move": "Sludge Bomb"
+    },
+    {
+     "n": 37,
+     "move": "Sandstorm"
+    },
+    {
+     "n": 38,
+     "move": "Fire Blast"
+    },
+    {
+     "n": 39,
+     "move": "Rock Tomb"
+    },
+    {
+     "n": 40,
+     "move": "Aerial Ace"
+    },
+    {
+     "n": 41,
+     "move": "Torment"
+    },
+    {
+     "n": 42,
+     "move": "Facade"
+    },
+    {
+     "n": 43,
+     "move": "Secret Power"
+    },
+    {
+     "n": 44,
+     "move": "Rest"
+    },
+    {
+     "n": 45,
+     "move": "Attract"
+    },
+    {
+     "n": 46,
+     "move": "Thief"
+    },
+    {
+     "n": 47,
+     "move": "Steel Wing"
+    },
+    {
+     "n": 48,
+     "move": "Skill Swap"
+    },
+    {
+     "n": 49,
+     "move": "Snatch"
+    },
+    {
+     "n": 50,
+     "move": "Overheat"
+    }
+   ],
+   "hm": [
+    "Cut",
+    "Fly",
+    "Surf",
+    "Strength",
+    "Flash",
+    "Rock Smash",
+    "Waterfall",
+    "Dive"
+   ]
+  },
+  "frlg": {
+   "name": "FireRed/LeafGreen",
+   "tm": [
+    {
+     "n": 1,
+     "move": "Focus Punch"
+    },
+    {
+     "n": 2,
+     "move": "Dragon Claw"
+    },
+    {
+     "n": 3,
+     "move": "Water Pulse"
+    },
+    {
+     "n": 4,
+     "move": "Calm Mind"
+    },
+    {
+     "n": 5,
+     "move": "Roar"
+    },
+    {
+     "n": 6,
+     "move": "Toxic"
+    },
+    {
+     "n": 7,
+     "move": "Hail"
+    },
+    {
+     "n": 8,
+     "move": "Bulk Up"
+    },
+    {
+     "n": 9,
+     "move": "Bullet Seed"
+    },
+    {
+     "n": 10,
+     "move": "Hidden Power"
+    },
+    {
+     "n": 11,
+     "move": "Sunny Day"
+    },
+    {
+     "n": 12,
+     "move": "Taunt"
+    },
+    {
+     "n": 13,
+     "move": "Ice Beam"
+    },
+    {
+     "n": 14,
+     "move": "Blizzard"
+    },
+    {
+     "n": 15,
+     "move": "Hyper Beam"
+    },
+    {
+     "n": 16,
+     "move": "Light Screen"
+    },
+    {
+     "n": 17,
+     "move": "Protect"
+    },
+    {
+     "n": 18,
+     "move": "Rain Dance"
+    },
+    {
+     "n": 19,
+     "move": "Giga Drain"
+    },
+    {
+     "n": 20,
+     "move": "Safeguard"
+    },
+    {
+     "n": 21,
+     "move": "Frustration"
+    },
+    {
+     "n": 22,
+     "move": "Solar Beam"
+    },
+    {
+     "n": 23,
+     "move": "Iron Tail"
+    },
+    {
+     "n": 24,
+     "move": "Thunderbolt"
+    },
+    {
+     "n": 25,
+     "move": "Thunder"
+    },
+    {
+     "n": 26,
+     "move": "Earthquake"
+    },
+    {
+     "n": 27,
+     "move": "Return"
+    },
+    {
+     "n": 28,
+     "move": "Dig"
+    },
+    {
+     "n": 29,
+     "move": "Psychic"
+    },
+    {
+     "n": 30,
+     "move": "Shadow Ball"
+    },
+    {
+     "n": 31,
+     "move": "Brick Break"
+    },
+    {
+     "n": 32,
+     "move": "Double Team"
+    },
+    {
+     "n": 33,
+     "move": "Reflect"
+    },
+    {
+     "n": 34,
+     "move": "Shock Wave"
+    },
+    {
+     "n": 35,
+     "move": "Flamethrower"
+    },
+    {
+     "n": 36,
+     "move": "Sludge Bomb"
+    },
+    {
+     "n": 37,
+     "move": "Sandstorm"
+    },
+    {
+     "n": 38,
+     "move": "Fire Blast"
+    },
+    {
+     "n": 39,
+     "move": "Rock Tomb"
+    },
+    {
+     "n": 40,
+     "move": "Aerial Ace"
+    },
+    {
+     "n": 41,
+     "move": "Torment"
+    },
+    {
+     "n": 42,
+     "move": "Facade"
+    },
+    {
+     "n": 43,
+     "move": "Secret Power"
+    },
+    {
+     "n": 44,
+     "move": "Rest"
+    },
+    {
+     "n": 45,
+     "move": "Attract"
+    },
+    {
+     "n": 46,
+     "move": "Thief"
+    },
+    {
+     "n": 47,
+     "move": "Steel Wing"
+    },
+    {
+     "n": 48,
+     "move": "Skill Swap"
+    },
+    {
+     "n": 49,
+     "move": "Snatch"
+    },
+    {
+     "n": 50,
+     "move": "Overheat"
+    }
+   ],
+   "hm": [
+    "Cut",
+    "Fly",
+    "Surf",
+    "Strength",
+    "Flash",
+    "Rock Smash",
+    "Waterfall"
+   ],
+   "note": "Uses Gen 3 TM01-50 list; HM07 is Waterfall, no Dive."
+  },
+  "gs": {
+   "status": "pending"
+  },
+  "dppt": {
+   "status": "pending"
+  },
+  "bw": {
+   "status": "pending"
+  },
+  "hgss": {
+   "status": "pending"
+  },
+  "b2w2": {
+   "status": "pending"
+  },
+  "xy": {
+   "status": "pending"
+  },
+  "oras": {
+   "status": "pending"
+  },
+  "sm": {
+   "status": "pending"
+  },
+  "usum": {
+   "status": "pending"
+  },
+  "swsh": {
+   "status": "pending"
+  },
+  "lgpe": {
+   "status": "pending"
+  },
+  "sv": {
+   "status": "pending"
+  },
+  "bdsp": {
+   "status": "pending"
+  },
+  "pla": {
+   "status": "pending"
+  },
+  "plza": {
+   "status": "pending"
+  },
+  "champions": {
+   "status": "pending"
+  },
+  "home": {
+   "status": "pending"
+  },
+  "unbound": {
+   "status": "pending"
+  },
+  "radical_red": {
+   "status": "pending"
+  },
+  "quetzal": {
+   "status": "pending"
+  }
+ },
+ "pokemon": [
+  {
+   "national_dex": 1,
+   "name": "Bulbasaur",
+   "compat": {
+    "rby": {
+     "tm": [
+      3,
+      6,
+      8,
+      9,
+      10,
+      20,
+      21,
+      22,
+      31,
+      32,
+      33,
+      34,
+      44,
+      50
+     ],
+     "hm": [
+      "Cut",
+      "Strength"
+     ],
+     "verified": false
+    }
+   }
+  },
+  {
+   "national_dex": 2,
+   "name": "Ivysaur",
+   "compat": {
+    "rby": {
+     "tm": [
+      3,
+      6,
+      8,
+      9,
+      10,
+      20,
+      21,
+      22,
+      31,
+      32,
+      33,
+      34,
+      44,
+      50
+     ],
+     "hm": [
+      "Cut",
+      "Strength"
+     ],
+     "verified": false
+    }
+   }
+  },
+  {
+   "national_dex": 3,
+   "name": "Venusaur",
+   "compat": {
+    "rby": {
+     "tm": [
+      3,
+      6,
+      8,
+      9,
+      10,
+      20,
+      21,
+      22,
+      31,
+      32,
+      33,
+      34,
+      44,
+      50
+     ],
+     "hm": [
+      "Cut",
+      "Strength"
+     ],
+     "verified": false
+    }
+   }
+  },
+  {
+   "national_dex": 4,
+   "name": "Charmander",
+   "compat": {}
+  },
+  {
+   "national_dex": 5,
+   "name": "Charmeleon",
+   "compat": {}
+  },
+  {
+   "national_dex": 6,
+   "name": "Charizard",
+   "compat": {}
+  },
+  {
+   "national_dex": 7,
+   "name": "Squirtle",
+   "compat": {}
+  },
+  {
+   "national_dex": 8,
+   "name": "Wartortle",
+   "compat": {}
+  },
+  {
+   "national_dex": 9,
+   "name": "Blastoise",
+   "compat": {}
+  },
+  {
+   "national_dex": 10,
+   "name": "Caterpie",
+   "compat": {}
+  },
+  {
+   "national_dex": 11,
+   "name": "Metapod",
+   "compat": {}
+  },
+  {
+   "national_dex": 12,
+   "name": "Butterfree",
+   "compat": {}
+  },
+  {
+   "national_dex": 13,
+   "name": "Weedle",
+   "compat": {}
+  },
+  {
+   "national_dex": 14,
+   "name": "Kakuna",
+   "compat": {}
+  },
+  {
+   "national_dex": 15,
+   "name": "Beedrill",
+   "compat": {}
+  },
+  {
+   "national_dex": 16,
+   "name": "Pidgey",
+   "compat": {}
+  },
+  {
+   "national_dex": 17,
+   "name": "Pidgeotto",
+   "compat": {}
+  },
+  {
+   "national_dex": 18,
+   "name": "Pidgeot",
+   "compat": {}
+  },
+  {
+   "national_dex": 19,
+   "name": "Rattata",
+   "compat": {}
+  },
+  {
+   "national_dex": 20,
+   "name": "Raticate",
+   "compat": {}
+  },
+  {
+   "national_dex": 21,
+   "name": "Spearow",
+   "compat": {}
+  },
+  {
+   "national_dex": 22,
+   "name": "Fearow",
+   "compat": {}
+  },
+  {
+   "national_dex": 23,
+   "name": "Ekans",
+   "compat": {}
+  },
+  {
+   "national_dex": 24,
+   "name": "Arbok",
+   "compat": {}
+  },
+  {
+   "national_dex": 25,
+   "name": "Pikachu",
+   "compat": {
+    "rby": {
+     "tm": [
+      6,
+      9,
+      10,
+      20,
+      24,
+      25,
+      28,
+      31,
+      32,
+      33,
+      34,
+      39,
+      40,
+      44,
+      45,
+      50
+     ],
+     "hm": [],
+     "verified": false
+    }
+   }
+  },
+  {
+   "national_dex": 26,
+   "name": "Raichu",
+   "compat": {
+    "rby": {
+     "tm": [
+      6,
+      9,
+      10,
+      20,
+      24,
+      25,
+      28,
+      31,
+      32,
+      33,
+      34,
+      39,
+      40,
+      44,
+      45,
+      50
+     ],
+     "hm": [],
+     "verified": false
+    }
+   }
+  },
+  {
+   "national_dex": 27,
+   "name": "Sandshrew",
+   "compat": {}
+  },
+  {
+   "national_dex": 28,
+   "name": "Sandslash",
+   "compat": {}
+  },
+  {
+   "national_dex": 29,
+   "name": "Nidoran-F",
+   "compat": {}
+  },
+  {
+   "national_dex": 30,
+   "name": "Nidorina",
+   "compat": {}
+  },
+  {
+   "national_dex": 31,
+   "name": "Nidoqueen",
+   "compat": {}
+  },
+  {
+   "national_dex": 32,
+   "name": "Nidoran-M",
+   "compat": {}
+  },
+  {
+   "national_dex": 33,
+   "name": "Nidorino",
+   "compat": {}
+  },
+  {
+   "national_dex": 34,
+   "name": "Nidoking",
+   "compat": {}
+  },
+  {
+   "national_dex": 35,
+   "name": "Clefairy",
+   "compat": {}
+  },
+  {
+   "national_dex": 36,
+   "name": "Clefable",
+   "compat": {}
+  },
+  {
+   "national_dex": 37,
+   "name": "Vulpix",
+   "compat": {}
+  },
+  {
+   "national_dex": 38,
+   "name": "Ninetales",
+   "compat": {}
+  },
+  {
+   "national_dex": 39,
+   "name": "Jigglypuff",
+   "compat": {}
+  },
+  {
+   "national_dex": 40,
+   "name": "Wigglytuff",
+   "compat": {}
+  },
+  {
+   "national_dex": 41,
+   "name": "Zubat",
+   "compat": {}
+  },
+  {
+   "national_dex": 42,
+   "name": "Golbat",
+   "compat": {}
+  },
+  {
+   "national_dex": 43,
+   "name": "Oddish",
+   "compat": {}
+  },
+  {
+   "national_dex": 44,
+   "name": "Gloom",
+   "compat": {}
+  },
+  {
+   "national_dex": 45,
+   "name": "Vileplume",
+   "compat": {}
+  },
+  {
+   "national_dex": 46,
+   "name": "Paras",
+   "compat": {}
+  },
+  {
+   "national_dex": 47,
+   "name": "Parasect",
+   "compat": {}
+  },
+  {
+   "national_dex": 48,
+   "name": "Venonat",
+   "compat": {}
+  },
+  {
+   "national_dex": 49,
+   "name": "Venomoth",
+   "compat": {}
+  },
+  {
+   "national_dex": 50,
+   "name": "Diglett",
+   "compat": {}
+  },
+  {
+   "national_dex": 51,
+   "name": "Dugtrio",
+   "compat": {}
+  },
+  {
+   "national_dex": 52,
+   "name": "Meowth",
+   "compat": {}
+  },
+  {
+   "national_dex": 53,
+   "name": "Persian",
+   "compat": {}
+  },
+  {
+   "national_dex": 54,
+   "name": "Psyduck",
+   "compat": {}
+  },
+  {
+   "national_dex": 55,
+   "name": "Golduck",
+   "compat": {}
+  },
+  {
+   "national_dex": 56,
+   "name": "Mankey",
+   "compat": {}
+  },
+  {
+   "national_dex": 57,
+   "name": "Primeape",
+   "compat": {}
+  },
+  {
+   "national_dex": 58,
+   "name": "Growlithe",
+   "compat": {}
+  },
+  {
+   "national_dex": 59,
+   "name": "Arcanine",
+   "compat": {}
+  },
+  {
+   "national_dex": 60,
+   "name": "Poliwag",
+   "compat": {}
+  },
+  {
+   "national_dex": 61,
+   "name": "Poliwhirl",
+   "compat": {}
+  },
+  {
+   "national_dex": 62,
+   "name": "Poliwrath",
+   "compat": {}
+  },
+  {
+   "national_dex": 63,
+   "name": "Abra",
+   "compat": {}
+  },
+  {
+   "national_dex": 64,
+   "name": "Kadabra",
+   "compat": {}
+  },
+  {
+   "national_dex": 65,
+   "name": "Alakazam",
+   "compat": {}
+  },
+  {
+   "national_dex": 66,
+   "name": "Machop",
+   "compat": {}
+  },
+  {
+   "national_dex": 67,
+   "name": "Machoke",
+   "compat": {}
+  },
+  {
+   "national_dex": 68,
+   "name": "Machamp",
+   "compat": {}
+  },
+  {
+   "national_dex": 69,
+   "name": "Bellsprout",
+   "compat": {}
+  },
+  {
+   "national_dex": 70,
+   "name": "Weepinbell",
+   "compat": {}
+  },
+  {
+   "national_dex": 71,
+   "name": "Victreebel",
+   "compat": {}
+  },
+  {
+   "national_dex": 72,
+   "name": "Tentacool",
+   "compat": {}
+  },
+  {
+   "national_dex": 73,
+   "name": "Tentacruel",
+   "compat": {}
+  },
+  {
+   "national_dex": 74,
+   "name": "Geodude",
+   "compat": {}
+  },
+  {
+   "national_dex": 75,
+   "name": "Graveler",
+   "compat": {}
+  },
+  {
+   "national_dex": 76,
+   "name": "Golem",
+   "compat": {}
+  },
+  {
+   "national_dex": 77,
+   "name": "Ponyta",
+   "compat": {}
+  },
+  {
+   "national_dex": 78,
+   "name": "Rapidash",
+   "compat": {}
+  },
+  {
+   "national_dex": 79,
+   "name": "Slowpoke",
+   "compat": {}
+  },
+  {
+   "national_dex": 80,
+   "name": "Slowbro",
+   "compat": {}
+  },
+  {
+   "national_dex": 81,
+   "name": "Magnemite",
+   "compat": {}
+  },
+  {
+   "national_dex": 82,
+   "name": "Magneton",
+   "compat": {}
+  },
+  {
+   "national_dex": 83,
+   "name": "Farfetch'd",
+   "compat": {}
+  },
+  {
+   "national_dex": 84,
+   "name": "Doduo",
+   "compat": {}
+  },
+  {
+   "national_dex": 85,
+   "name": "Dodrio",
+   "compat": {}
+  },
+  {
+   "national_dex": 86,
+   "name": "Seel",
+   "compat": {}
+  },
+  {
+   "national_dex": 87,
+   "name": "Dewgong",
+   "compat": {}
+  },
+  {
+   "national_dex": 88,
+   "name": "Grimer",
+   "compat": {}
+  },
+  {
+   "national_dex": 89,
+   "name": "Muk",
+   "compat": {}
+  },
+  {
+   "national_dex": 90,
+   "name": "Shellder",
+   "compat": {}
+  },
+  {
+   "national_dex": 91,
+   "name": "Cloyster",
+   "compat": {}
+  },
+  {
+   "national_dex": 92,
+   "name": "Gastly",
+   "compat": {}
+  },
+  {
+   "national_dex": 93,
+   "name": "Haunter",
+   "compat": {}
+  },
+  {
+   "national_dex": 94,
+   "name": "Gengar",
+   "compat": {}
+  },
+  {
+   "national_dex": 95,
+   "name": "Onix",
+   "compat": {}
+  },
+  {
+   "national_dex": 96,
+   "name": "Drowzee",
+   "compat": {}
+  },
+  {
+   "national_dex": 97,
+   "name": "Hypno",
+   "compat": {}
+  },
+  {
+   "national_dex": 98,
+   "name": "Krabby",
+   "compat": {}
+  },
+  {
+   "national_dex": 99,
+   "name": "Kingler",
+   "compat": {}
+  },
+  {
+   "national_dex": 100,
+   "name": "Voltorb",
+   "compat": {}
+  },
+  {
+   "national_dex": 101,
+   "name": "Electrode",
+   "compat": {}
+  },
+  {
+   "national_dex": 102,
+   "name": "Exeggcute",
+   "compat": {}
+  },
+  {
+   "national_dex": 103,
+   "name": "Exeggutor",
+   "compat": {}
+  },
+  {
+   "national_dex": 104,
+   "name": "Cubone",
+   "compat": {}
+  },
+  {
+   "national_dex": 105,
+   "name": "Marowak",
+   "compat": {}
+  },
+  {
+   "national_dex": 106,
+   "name": "Hitmonlee",
+   "compat": {}
+  },
+  {
+   "national_dex": 107,
+   "name": "Hitmonchan",
+   "compat": {}
+  },
+  {
+   "national_dex": 108,
+   "name": "Lickitung",
+   "compat": {}
+  },
+  {
+   "national_dex": 109,
+   "name": "Koffing",
+   "compat": {}
+  },
+  {
+   "national_dex": 110,
+   "name": "Weezing",
+   "compat": {}
+  },
+  {
+   "national_dex": 111,
+   "name": "Rhyhorn",
+   "compat": {}
+  },
+  {
+   "national_dex": 112,
+   "name": "Rhydon",
+   "compat": {}
+  },
+  {
+   "national_dex": 113,
+   "name": "Chansey",
+   "compat": {}
+  },
+  {
+   "national_dex": 114,
+   "name": "Tangela",
+   "compat": {}
+  },
+  {
+   "national_dex": 115,
+   "name": "Kangaskhan",
+   "compat": {}
+  },
+  {
+   "national_dex": 116,
+   "name": "Horsea",
+   "compat": {}
+  },
+  {
+   "national_dex": 117,
+   "name": "Seadra",
+   "compat": {}
+  },
+  {
+   "national_dex": 118,
+   "name": "Goldeen",
+   "compat": {}
+  },
+  {
+   "national_dex": 119,
+   "name": "Seaking",
+   "compat": {}
+  },
+  {
+   "national_dex": 120,
+   "name": "Staryu",
+   "compat": {}
+  },
+  {
+   "national_dex": 121,
+   "name": "Starmie",
+   "compat": {}
+  },
+  {
+   "national_dex": 122,
+   "name": "Mr. Mime",
+   "compat": {}
+  },
+  {
+   "national_dex": 123,
+   "name": "Scyther",
+   "compat": {}
+  },
+  {
+   "national_dex": 124,
+   "name": "Jynx",
+   "compat": {}
+  },
+  {
+   "national_dex": 125,
+   "name": "Electabuzz",
+   "compat": {}
+  },
+  {
+   "national_dex": 126,
+   "name": "Magmar",
+   "compat": {}
+  },
+  {
+   "national_dex": 127,
+   "name": "Pinsir",
+   "compat": {}
+  },
+  {
+   "national_dex": 128,
+   "name": "Tauros",
+   "compat": {}
+  },
+  {
+   "national_dex": 129,
+   "name": "Magikarp",
+   "compat": {}
+  },
+  {
+   "national_dex": 130,
+   "name": "Gyarados",
+   "compat": {}
+  },
+  {
+   "national_dex": 131,
+   "name": "Lapras",
+   "compat": {}
+  },
+  {
+   "national_dex": 132,
+   "name": "Ditto",
+   "compat": {}
+  },
+  {
+   "national_dex": 133,
+   "name": "Eevee",
+   "compat": {}
+  },
+  {
+   "national_dex": 134,
+   "name": "Vaporeon",
+   "compat": {}
+  },
+  {
+   "national_dex": 135,
+   "name": "Jolteon",
+   "compat": {}
+  },
+  {
+   "national_dex": 136,
+   "name": "Flareon",
+   "compat": {}
+  },
+  {
+   "national_dex": 137,
+   "name": "Porygon",
+   "compat": {}
+  },
+  {
+   "national_dex": 138,
+   "name": "Omanyte",
+   "compat": {}
+  },
+  {
+   "national_dex": 139,
+   "name": "Omastar",
+   "compat": {}
+  },
+  {
+   "national_dex": 140,
+   "name": "Kabuto",
+   "compat": {}
+  },
+  {
+   "national_dex": 141,
+   "name": "Kabutops",
+   "compat": {}
+  },
+  {
+   "national_dex": 142,
+   "name": "Aerodactyl",
+   "compat": {}
+  },
+  {
+   "national_dex": 143,
+   "name": "Snorlax",
+   "compat": {}
+  },
+  {
+   "national_dex": 144,
+   "name": "Articuno",
+   "compat": {}
+  },
+  {
+   "national_dex": 145,
+   "name": "Zapdos",
+   "compat": {}
+  },
+  {
+   "national_dex": 146,
+   "name": "Moltres",
+   "compat": {}
+  },
+  {
+   "national_dex": 147,
+   "name": "Dratini",
+   "compat": {}
+  },
+  {
+   "national_dex": 148,
+   "name": "Dragonair",
+   "compat": {}
+  },
+  {
+   "national_dex": 149,
+   "name": "Dragonite",
+   "compat": {}
+  },
+  {
+   "national_dex": 150,
+   "name": "Mewtwo",
+   "compat": {}
+  },
+  {
+   "national_dex": 151,
+   "name": "Mew",
+   "compat": {}
+  },
+  {
+   "national_dex": 152,
+   "name": "Chikorita",
+   "compat": {}
+  },
+  {
+   "national_dex": 153,
+   "name": "Bayleef",
+   "compat": {}
+  },
+  {
+   "national_dex": 154,
+   "name": "Meganium",
+   "compat": {}
+  },
+  {
+   "national_dex": 155,
+   "name": "Cyndaquil",
+   "compat": {}
+  },
+  {
+   "national_dex": 156,
+   "name": "Quilava",
+   "compat": {}
+  },
+  {
+   "national_dex": 157,
+   "name": "Typhlosion",
+   "compat": {}
+  },
+  {
+   "national_dex": 158,
+   "name": "Totodile",
+   "compat": {}
+  },
+  {
+   "national_dex": 159,
+   "name": "Croconaw",
+   "compat": {}
+  },
+  {
+   "national_dex": 160,
+   "name": "Feraligatr",
+   "compat": {}
+  },
+  {
+   "national_dex": 161,
+   "name": "Sentret",
+   "compat": {}
+  },
+  {
+   "national_dex": 162,
+   "name": "Furret",
+   "compat": {}
+  },
+  {
+   "national_dex": 163,
+   "name": "Hoothoot",
+   "compat": {}
+  },
+  {
+   "national_dex": 164,
+   "name": "Noctowl",
+   "compat": {}
+  },
+  {
+   "national_dex": 165,
+   "name": "Ledyba",
+   "compat": {}
+  },
+  {
+   "national_dex": 166,
+   "name": "Ledian",
+   "compat": {}
+  },
+  {
+   "national_dex": 167,
+   "name": "Spinarak",
+   "compat": {}
+  },
+  {
+   "national_dex": 168,
+   "name": "Ariados",
+   "compat": {}
+  },
+  {
+   "national_dex": 169,
+   "name": "Crobat",
+   "compat": {}
+  },
+  {
+   "national_dex": 170,
+   "name": "Chinchou",
+   "compat": {}
+  },
+  {
+   "national_dex": 171,
+   "name": "Lanturn",
+   "compat": {}
+  },
+  {
+   "national_dex": 172,
+   "name": "Pichu",
+   "compat": {}
+  },
+  {
+   "national_dex": 173,
+   "name": "Cleffa",
+   "compat": {}
+  },
+  {
+   "national_dex": 174,
+   "name": "Igglybuff",
+   "compat": {}
+  },
+  {
+   "national_dex": 175,
+   "name": "Togepi",
+   "compat": {}
+  },
+  {
+   "national_dex": 176,
+   "name": "Togetic",
+   "compat": {}
+  },
+  {
+   "national_dex": 177,
+   "name": "Natu",
+   "compat": {}
+  },
+  {
+   "national_dex": 178,
+   "name": "Xatu",
+   "compat": {}
+  },
+  {
+   "national_dex": 179,
+   "name": "Mareep",
+   "compat": {}
+  },
+  {
+   "national_dex": 180,
+   "name": "Flaaffy",
+   "compat": {}
+  },
+  {
+   "national_dex": 181,
+   "name": "Ampharos",
+   "compat": {}
+  },
+  {
+   "national_dex": 182,
+   "name": "Bellossom",
+   "compat": {}
+  },
+  {
+   "national_dex": 183,
+   "name": "Marill",
+   "compat": {}
+  },
+  {
+   "national_dex": 184,
+   "name": "Azumarill",
+   "compat": {}
+  },
+  {
+   "national_dex": 185,
+   "name": "Sudowoodo",
+   "compat": {}
+  },
+  {
+   "national_dex": 186,
+   "name": "Politoed",
+   "compat": {}
+  },
+  {
+   "national_dex": 187,
+   "name": "Hoppip",
+   "compat": {}
+  },
+  {
+   "national_dex": 188,
+   "name": "Skiploom",
+   "compat": {}
+  },
+  {
+   "national_dex": 189,
+   "name": "Jumpluff",
+   "compat": {}
+  },
+  {
+   "national_dex": 190,
+   "name": "Aipom",
+   "compat": {}
+  },
+  {
+   "national_dex": 191,
+   "name": "Sunkern",
+   "compat": {}
+  },
+  {
+   "national_dex": 192,
+   "name": "Sunflora",
+   "compat": {}
+  },
+  {
+   "national_dex": 193,
+   "name": "Yanma",
+   "compat": {}
+  },
+  {
+   "national_dex": 194,
+   "name": "Wooper",
+   "compat": {}
+  },
+  {
+   "national_dex": 195,
+   "name": "Quagsire",
+   "compat": {}
+  },
+  {
+   "national_dex": 196,
+   "name": "Espeon",
+   "compat": {}
+  },
+  {
+   "national_dex": 197,
+   "name": "Umbreon",
+   "compat": {}
+  },
+  {
+   "national_dex": 198,
+   "name": "Murkrow",
+   "compat": {}
+  },
+  {
+   "national_dex": 199,
+   "name": "Slowking",
+   "compat": {}
+  },
+  {
+   "national_dex": 200,
+   "name": "Misdreavus",
+   "compat": {}
+  },
+  {
+   "national_dex": 201,
+   "name": "Unown",
+   "compat": {}
+  },
+  {
+   "national_dex": 202,
+   "name": "Wobbuffet",
+   "compat": {}
+  },
+  {
+   "national_dex": 203,
+   "name": "Girafarig",
+   "compat": {}
+  },
+  {
+   "national_dex": 204,
+   "name": "Pineco",
+   "compat": {}
+  },
+  {
+   "national_dex": 205,
+   "name": "Forretress",
+   "compat": {}
+  },
+  {
+   "national_dex": 206,
+   "name": "Dunsparce",
+   "compat": {}
+  },
+  {
+   "national_dex": 207,
+   "name": "Gligar",
+   "compat": {}
+  },
+  {
+   "national_dex": 208,
+   "name": "Steelix",
+   "compat": {}
+  },
+  {
+   "national_dex": 209,
+   "name": "Snubbull",
+   "compat": {}
+  },
+  {
+   "national_dex": 210,
+   "name": "Granbull",
+   "compat": {}
+  },
+  {
+   "national_dex": 211,
+   "name": "Qwilfish",
+   "compat": {}
+  },
+  {
+   "national_dex": 212,
+   "name": "Scizor",
+   "compat": {}
+  },
+  {
+   "national_dex": 213,
+   "name": "Shuckle",
+   "compat": {}
+  },
+  {
+   "national_dex": 214,
+   "name": "Heracross",
+   "compat": {}
+  },
+  {
+   "national_dex": 215,
+   "name": "Sneasel",
+   "compat": {}
+  },
+  {
+   "national_dex": 216,
+   "name": "Teddiursa",
+   "compat": {}
+  },
+  {
+   "national_dex": 217,
+   "name": "Ursaring",
+   "compat": {}
+  },
+  {
+   "national_dex": 218,
+   "name": "Slugma",
+   "compat": {}
+  },
+  {
+   "national_dex": 219,
+   "name": "Magcargo",
+   "compat": {}
+  },
+  {
+   "national_dex": 220,
+   "name": "Swinub",
+   "compat": {}
+  },
+  {
+   "national_dex": 221,
+   "name": "Piloswine",
+   "compat": {}
+  },
+  {
+   "national_dex": 222,
+   "name": "Corsola",
+   "compat": {}
+  },
+  {
+   "national_dex": 223,
+   "name": "Remoraid",
+   "compat": {}
+  },
+  {
+   "national_dex": 224,
+   "name": "Octillery",
+   "compat": {}
+  },
+  {
+   "national_dex": 225,
+   "name": "Delibird",
+   "compat": {}
+  },
+  {
+   "national_dex": 226,
+   "name": "Mantine",
+   "compat": {}
+  },
+  {
+   "national_dex": 227,
+   "name": "Skarmory",
+   "compat": {}
+  },
+  {
+   "national_dex": 228,
+   "name": "Houndour",
+   "compat": {}
+  },
+  {
+   "national_dex": 229,
+   "name": "Houndoom",
+   "compat": {}
+  },
+  {
+   "national_dex": 230,
+   "name": "Kingdra",
+   "compat": {}
+  },
+  {
+   "national_dex": 231,
+   "name": "Phanpy",
+   "compat": {}
+  },
+  {
+   "national_dex": 232,
+   "name": "Donphan",
+   "compat": {}
+  },
+  {
+   "national_dex": 233,
+   "name": "Porygon2",
+   "compat": {}
+  },
+  {
+   "national_dex": 234,
+   "name": "Stantler",
+   "compat": {}
+  },
+  {
+   "national_dex": 235,
+   "name": "Smeargle",
+   "compat": {}
+  },
+  {
+   "national_dex": 236,
+   "name": "Tyrogue",
+   "compat": {}
+  },
+  {
+   "national_dex": 237,
+   "name": "Hitmontop",
+   "compat": {}
+  },
+  {
+   "national_dex": 238,
+   "name": "Smoochum",
+   "compat": {}
+  },
+  {
+   "national_dex": 239,
+   "name": "Elekid",
+   "compat": {}
+  },
+  {
+   "national_dex": 240,
+   "name": "Magby",
+   "compat": {}
+  },
+  {
+   "national_dex": 241,
+   "name": "Miltank",
+   "compat": {}
+  },
+  {
+   "national_dex": 242,
+   "name": "Blissey",
+   "compat": {}
+  },
+  {
+   "national_dex": 243,
+   "name": "Raikou",
+   "compat": {}
+  },
+  {
+   "national_dex": 244,
+   "name": "Entei",
+   "compat": {}
+  },
+  {
+   "national_dex": 245,
+   "name": "Suicune",
+   "compat": {}
+  },
+  {
+   "national_dex": 246,
+   "name": "Larvitar",
+   "compat": {}
+  },
+  {
+   "national_dex": 247,
+   "name": "Pupitar",
+   "compat": {}
+  },
+  {
+   "national_dex": 248,
+   "name": "Tyranitar",
+   "compat": {}
+  },
+  {
+   "national_dex": 249,
+   "name": "Lugia",
+   "compat": {}
+  },
+  {
+   "national_dex": 250,
+   "name": "Ho-Oh",
+   "compat": {}
+  },
+  {
+   "national_dex": 251,
+   "name": "Celebi",
+   "compat": {}
+  },
+  {
+   "national_dex": 252,
+   "name": "Treecko",
+   "compat": {}
+  },
+  {
+   "national_dex": 253,
+   "name": "Grovyle",
+   "compat": {}
+  },
+  {
+   "national_dex": 254,
+   "name": "Sceptile",
+   "compat": {}
+  },
+  {
+   "national_dex": 255,
+   "name": "Torchic",
+   "compat": {}
+  },
+  {
+   "national_dex": 256,
+   "name": "Combusken",
+   "compat": {}
+  },
+  {
+   "national_dex": 257,
+   "name": "Blaziken",
+   "compat": {}
+  },
+  {
+   "national_dex": 258,
+   "name": "Mudkip",
+   "compat": {}
+  },
+  {
+   "national_dex": 259,
+   "name": "Marshtomp",
+   "compat": {}
+  },
+  {
+   "national_dex": 260,
+   "name": "Swampert",
+   "compat": {}
+  },
+  {
+   "national_dex": 261,
+   "name": "Poochyena",
+   "compat": {}
+  },
+  {
+   "national_dex": 262,
+   "name": "Mightyena",
+   "compat": {}
+  },
+  {
+   "national_dex": 263,
+   "name": "Zigzagoon",
+   "compat": {}
+  },
+  {
+   "national_dex": 264,
+   "name": "Linoone",
+   "compat": {}
+  },
+  {
+   "national_dex": 265,
+   "name": "Wurmple",
+   "compat": {}
+  },
+  {
+   "national_dex": 266,
+   "name": "Silcoon",
+   "compat": {}
+  },
+  {
+   "national_dex": 267,
+   "name": "Cascoon",
+   "compat": {}
+  },
+  {
+   "national_dex": 268,
+   "name": "Beautifly",
+   "compat": {}
+  },
+  {
+   "national_dex": 269,
+   "name": "Dustox",
+   "compat": {}
+  },
+  {
+   "national_dex": 270,
+   "name": "Lotad",
+   "compat": {}
+  },
+  {
+   "national_dex": 271,
+   "name": "Lombre",
+   "compat": {}
+  },
+  {
+   "national_dex": 272,
+   "name": "Ludicolo",
+   "compat": {}
+  },
+  {
+   "national_dex": 273,
+   "name": "Seedot",
+   "compat": {}
+  },
+  {
+   "national_dex": 274,
+   "name": "Nuzleaf",
+   "compat": {}
+  },
+  {
+   "national_dex": 275,
+   "name": "Shiftry",
+   "compat": {}
+  },
+  {
+   "national_dex": 276,
+   "name": "Taillow",
+   "compat": {}
+  },
+  {
+   "national_dex": 277,
+   "name": "Swellow",
+   "compat": {}
+  },
+  {
+   "national_dex": 278,
+   "name": "Wingull",
+   "compat": {}
+  },
+  {
+   "national_dex": 279,
+   "name": "Pelipper",
+   "compat": {}
+  },
+  {
+   "national_dex": 280,
+   "name": "Ralts",
+   "compat": {}
+  },
+  {
+   "national_dex": 281,
+   "name": "Kirlia",
+   "compat": {}
+  },
+  {
+   "national_dex": 282,
+   "name": "Gardevoir",
+   "compat": {}
+  },
+  {
+   "national_dex": 283,
+   "name": "Surskit",
+   "compat": {}
+  },
+  {
+   "national_dex": 284,
+   "name": "Masquerain",
+   "compat": {}
+  },
+  {
+   "national_dex": 285,
+   "name": "Shroomish",
+   "compat": {}
+  },
+  {
+   "national_dex": 286,
+   "name": "Breloom",
+   "compat": {}
+  },
+  {
+   "national_dex": 287,
+   "name": "Slakoth",
+   "compat": {}
+  },
+  {
+   "national_dex": 288,
+   "name": "Vigoroth",
+   "compat": {}
+  },
+  {
+   "national_dex": 289,
+   "name": "Slaking",
+   "compat": {}
+  },
+  {
+   "national_dex": 290,
+   "name": "Nincada",
+   "compat": {}
+  },
+  {
+   "national_dex": 291,
+   "name": "Ninjask",
+   "compat": {}
+  },
+  {
+   "national_dex": 292,
+   "name": "Shedinja",
+   "compat": {}
+  },
+  {
+   "national_dex": 293,
+   "name": "Whismur",
+   "compat": {}
+  },
+  {
+   "national_dex": 294,
+   "name": "Loudred",
+   "compat": {}
+  },
+  {
+   "national_dex": 295,
+   "name": "Exploud",
+   "compat": {}
+  },
+  {
+   "national_dex": 296,
+   "name": "Makuhita",
+   "compat": {}
+  },
+  {
+   "national_dex": 297,
+   "name": "Hariyama",
+   "compat": {}
+  },
+  {
+   "national_dex": 298,
+   "name": "Azurill",
+   "compat": {}
+  },
+  {
+   "national_dex": 299,
+   "name": "Nosepass",
+   "compat": {}
+  },
+  {
+   "national_dex": 300,
+   "name": "Skitty",
+   "compat": {}
+  },
+  {
+   "national_dex": 301,
+   "name": "Delcatty",
+   "compat": {}
+  },
+  {
+   "national_dex": 302,
+   "name": "Sableye",
+   "compat": {}
+  },
+  {
+   "national_dex": 303,
+   "name": "Mawile",
+   "compat": {}
+  },
+  {
+   "national_dex": 304,
+   "name": "Aron",
+   "compat": {}
+  },
+  {
+   "national_dex": 305,
+   "name": "Lairon",
+   "compat": {}
+  },
+  {
+   "national_dex": 306,
+   "name": "Aggron",
+   "compat": {}
+  },
+  {
+   "national_dex": 307,
+   "name": "Meditite",
+   "compat": {}
+  },
+  {
+   "national_dex": 308,
+   "name": "Medicham",
+   "compat": {}
+  },
+  {
+   "national_dex": 309,
+   "name": "Electrike",
+   "compat": {}
+  },
+  {
+   "national_dex": 310,
+   "name": "Manectric",
+   "compat": {}
+  },
+  {
+   "national_dex": 311,
+   "name": "Plusle",
+   "compat": {}
+  },
+  {
+   "national_dex": 312,
+   "name": "Minun",
+   "compat": {}
+  },
+  {
+   "national_dex": 313,
+   "name": "Volbeat",
+   "compat": {}
+  },
+  {
+   "national_dex": 314,
+   "name": "Illumise",
+   "compat": {}
+  },
+  {
+   "national_dex": 315,
+   "name": "Roselia",
+   "compat": {}
+  },
+  {
+   "national_dex": 316,
+   "name": "Gulpin",
+   "compat": {}
+  },
+  {
+   "national_dex": 317,
+   "name": "Swalot",
+   "compat": {}
+  },
+  {
+   "national_dex": 318,
+   "name": "Carvanha",
+   "compat": {}
+  },
+  {
+   "national_dex": 319,
+   "name": "Sharpedo",
+   "compat": {}
+  },
+  {
+   "national_dex": 320,
+   "name": "Wailmer",
+   "compat": {}
+  },
+  {
+   "national_dex": 321,
+   "name": "Wailord",
+   "compat": {}
+  },
+  {
+   "national_dex": 322,
+   "name": "Numel",
+   "compat": {}
+  },
+  {
+   "national_dex": 323,
+   "name": "Camerupt",
+   "compat": {}
+  },
+  {
+   "national_dex": 324,
+   "name": "Torkoal",
+   "compat": {}
+  },
+  {
+   "national_dex": 325,
+   "name": "Spoink",
+   "compat": {}
+  },
+  {
+   "national_dex": 326,
+   "name": "Grumpig",
+   "compat": {}
+  },
+  {
+   "national_dex": 327,
+   "name": "Spinda",
+   "compat": {}
+  },
+  {
+   "national_dex": 328,
+   "name": "Trapinch",
+   "compat": {}
+  },
+  {
+   "national_dex": 329,
+   "name": "Vibrava",
+   "compat": {}
+  },
+  {
+   "national_dex": 330,
+   "name": "Flygon",
+   "compat": {}
+  },
+  {
+   "national_dex": 331,
+   "name": "Cacnea",
+   "compat": {}
+  },
+  {
+   "national_dex": 332,
+   "name": "Cacturne",
+   "compat": {}
+  },
+  {
+   "national_dex": 333,
+   "name": "Swablu",
+   "compat": {}
+  },
+  {
+   "national_dex": 334,
+   "name": "Altaria",
+   "compat": {}
+  },
+  {
+   "national_dex": 335,
+   "name": "Zangoose",
+   "compat": {}
+  },
+  {
+   "national_dex": 336,
+   "name": "Seviper",
+   "compat": {}
+  },
+  {
+   "national_dex": 337,
+   "name": "Lunatone",
+   "compat": {}
+  },
+  {
+   "national_dex": 338,
+   "name": "Solrock",
+   "compat": {}
+  },
+  {
+   "national_dex": 339,
+   "name": "Barboach",
+   "compat": {}
+  },
+  {
+   "national_dex": 340,
+   "name": "Whiscash",
+   "compat": {}
+  },
+  {
+   "national_dex": 341,
+   "name": "Corphish",
+   "compat": {}
+  },
+  {
+   "national_dex": 342,
+   "name": "Crawdaunt",
+   "compat": {}
+  },
+  {
+   "national_dex": 343,
+   "name": "Baltoy",
+   "compat": {}
+  },
+  {
+   "national_dex": 344,
+   "name": "Claydol",
+   "compat": {}
+  },
+  {
+   "national_dex": 345,
+   "name": "Lileep",
+   "compat": {}
+  },
+  {
+   "national_dex": 346,
+   "name": "Cradily",
+   "compat": {}
+  },
+  {
+   "national_dex": 347,
+   "name": "Anorith",
+   "compat": {}
+  },
+  {
+   "national_dex": 348,
+   "name": "Armaldo",
+   "compat": {}
+  },
+  {
+   "national_dex": 349,
+   "name": "Feebas",
+   "compat": {}
+  },
+  {
+   "national_dex": 350,
+   "name": "Milotic",
+   "compat": {}
+  },
+  {
+   "national_dex": 351,
+   "name": "Castform",
+   "compat": {}
+  },
+  {
+   "national_dex": 352,
+   "name": "Kecleon",
+   "compat": {}
+  },
+  {
+   "national_dex": 353,
+   "name": "Shuppet",
+   "compat": {}
+  },
+  {
+   "national_dex": 354,
+   "name": "Banette",
+   "compat": {}
+  },
+  {
+   "national_dex": 355,
+   "name": "Duskull",
+   "compat": {}
+  },
+  {
+   "national_dex": 356,
+   "name": "Dusclops",
+   "compat": {}
+  },
+  {
+   "national_dex": 357,
+   "name": "Tropius",
+   "compat": {}
+  },
+  {
+   "national_dex": 358,
+   "name": "Chimecho",
+   "compat": {}
+  },
+  {
+   "national_dex": 359,
+   "name": "Absol",
+   "compat": {}
+  },
+  {
+   "national_dex": 360,
+   "name": "Wynaut",
+   "compat": {}
+  },
+  {
+   "national_dex": 361,
+   "name": "Snorunt",
+   "compat": {}
+  },
+  {
+   "national_dex": 362,
+   "name": "Glalie",
+   "compat": {}
+  },
+  {
+   "national_dex": 363,
+   "name": "Spheal",
+   "compat": {}
+  },
+  {
+   "national_dex": 364,
+   "name": "Sealeo",
+   "compat": {}
+  },
+  {
+   "national_dex": 365,
+   "name": "Walrein",
+   "compat": {}
+  },
+  {
+   "national_dex": 366,
+   "name": "Clamperl",
+   "compat": {}
+  },
+  {
+   "national_dex": 367,
+   "name": "Huntail",
+   "compat": {}
+  },
+  {
+   "national_dex": 368,
+   "name": "Gorebyss",
+   "compat": {}
+  },
+  {
+   "national_dex": 369,
+   "name": "Relicanth",
+   "compat": {}
+  },
+  {
+   "national_dex": 370,
+   "name": "Luvdisc",
+   "compat": {}
+  },
+  {
+   "national_dex": 371,
+   "name": "Bagon",
+   "compat": {}
+  },
+  {
+   "national_dex": 372,
+   "name": "Shelgon",
+   "compat": {}
+  },
+  {
+   "national_dex": 373,
+   "name": "Salamence",
+   "compat": {}
+  },
+  {
+   "national_dex": 374,
+   "name": "Beldum",
+   "compat": {}
+  },
+  {
+   "national_dex": 375,
+   "name": "Metang",
+   "compat": {}
+  },
+  {
+   "national_dex": 376,
+   "name": "Metagross",
+   "compat": {}
+  },
+  {
+   "national_dex": 377,
+   "name": "Regirock",
+   "compat": {}
+  },
+  {
+   "national_dex": 378,
+   "name": "Regice",
+   "compat": {}
+  },
+  {
+   "national_dex": 379,
+   "name": "Registeel",
+   "compat": {}
+  },
+  {
+   "national_dex": 380,
+   "name": "Latias",
+   "compat": {}
+  },
+  {
+   "national_dex": 381,
+   "name": "Latios",
+   "compat": {}
+  },
+  {
+   "national_dex": 382,
+   "name": "Kyogre",
+   "compat": {}
+  },
+  {
+   "national_dex": 383,
+   "name": "Groudon",
+   "compat": {}
+  },
+  {
+   "national_dex": 384,
+   "name": "Rayquaza",
+   "compat": {}
+  },
+  {
+   "national_dex": 385,
+   "name": "Jirachi",
+   "compat": {}
+  },
+  {
+   "national_dex": 386,
+   "name": "Deoxys",
+   "compat": {}
+  },
+  {
+   "national_dex": 387,
+   "name": "Turtwig",
+   "compat": {}
+  },
+  {
+   "national_dex": 388,
+   "name": "Grotle",
+   "compat": {}
+  },
+  {
+   "national_dex": 389,
+   "name": "Torterra",
+   "compat": {}
+  },
+  {
+   "national_dex": 390,
+   "name": "Chimchar",
+   "compat": {}
+  },
+  {
+   "national_dex": 391,
+   "name": "Monferno",
+   "compat": {}
+  },
+  {
+   "national_dex": 392,
+   "name": "Infernape",
+   "compat": {}
+  },
+  {
+   "national_dex": 393,
+   "name": "Piplup",
+   "compat": {}
+  },
+  {
+   "national_dex": 394,
+   "name": "Prinplup",
+   "compat": {}
+  },
+  {
+   "national_dex": 395,
+   "name": "Empoleon",
+   "compat": {}
+  },
+  {
+   "national_dex": 396,
+   "name": "Starly",
+   "compat": {}
+  },
+  {
+   "national_dex": 397,
+   "name": "Staravia",
+   "compat": {}
+  },
+  {
+   "national_dex": 398,
+   "name": "Staraptor",
+   "compat": {}
+  },
+  {
+   "national_dex": 399,
+   "name": "Bidoof",
+   "compat": {}
+  },
+  {
+   "national_dex": 400,
+   "name": "Bibarel",
+   "compat": {}
+  },
+  {
+   "national_dex": 401,
+   "name": "Kricketot",
+   "compat": {}
+  },
+  {
+   "national_dex": 402,
+   "name": "Kricketune",
+   "compat": {}
+  },
+  {
+   "national_dex": 403,
+   "name": "Shinx",
+   "compat": {}
+  },
+  {
+   "national_dex": 404,
+   "name": "Luxio",
+   "compat": {}
+  },
+  {
+   "national_dex": 405,
+   "name": "Luxray",
+   "compat": {}
+  },
+  {
+   "national_dex": 406,
+   "name": "Budew",
+   "compat": {}
+  },
+  {
+   "national_dex": 407,
+   "name": "Roserade",
+   "compat": {}
+  },
+  {
+   "national_dex": 408,
+   "name": "Cranidos",
+   "compat": {}
+  },
+  {
+   "national_dex": 409,
+   "name": "Rampardos",
+   "compat": {}
+  },
+  {
+   "national_dex": 410,
+   "name": "Shieldon",
+   "compat": {}
+  },
+  {
+   "national_dex": 411,
+   "name": "Bastiodon",
+   "compat": {}
+  },
+  {
+   "national_dex": 412,
+   "name": "Burmy",
+   "compat": {}
+  },
+  {
+   "national_dex": 413,
+   "name": "Wormadam",
+   "compat": {}
+  },
+  {
+   "national_dex": 414,
+   "name": "Mothim",
+   "compat": {}
+  },
+  {
+   "national_dex": 415,
+   "name": "Combee",
+   "compat": {}
+  },
+  {
+   "national_dex": 416,
+   "name": "Vespiquen",
+   "compat": {}
+  },
+  {
+   "national_dex": 417,
+   "name": "Pachirisu",
+   "compat": {}
+  },
+  {
+   "national_dex": 418,
+   "name": "Buizel",
+   "compat": {}
+  },
+  {
+   "national_dex": 419,
+   "name": "Floatzel",
+   "compat": {}
+  },
+  {
+   "national_dex": 420,
+   "name": "Cherubi",
+   "compat": {}
+  },
+  {
+   "national_dex": 421,
+   "name": "Cherrim",
+   "compat": {}
+  },
+  {
+   "national_dex": 422,
+   "name": "Shellos",
+   "compat": {}
+  },
+  {
+   "national_dex": 423,
+   "name": "Gastrodon",
+   "compat": {}
+  },
+  {
+   "national_dex": 424,
+   "name": "Ambipom",
+   "compat": {}
+  },
+  {
+   "national_dex": 425,
+   "name": "Drifloon",
+   "compat": {}
+  },
+  {
+   "national_dex": 426,
+   "name": "Drifblim",
+   "compat": {}
+  },
+  {
+   "national_dex": 427,
+   "name": "Buneary",
+   "compat": {}
+  },
+  {
+   "national_dex": 428,
+   "name": "Lopunny",
+   "compat": {}
+  },
+  {
+   "national_dex": 429,
+   "name": "Mismagius",
+   "compat": {}
+  },
+  {
+   "national_dex": 430,
+   "name": "Honchkrow",
+   "compat": {}
+  },
+  {
+   "national_dex": 431,
+   "name": "Glameow",
+   "compat": {}
+  },
+  {
+   "national_dex": 432,
+   "name": "Purugly",
+   "compat": {}
+  },
+  {
+   "national_dex": 433,
+   "name": "Chingling",
+   "compat": {}
+  },
+  {
+   "national_dex": 434,
+   "name": "Stunky",
+   "compat": {}
+  },
+  {
+   "national_dex": 435,
+   "name": "Skuntank",
+   "compat": {}
+  },
+  {
+   "national_dex": 436,
+   "name": "Bronzor",
+   "compat": {}
+  },
+  {
+   "national_dex": 437,
+   "name": "Bronzong",
+   "compat": {}
+  },
+  {
+   "national_dex": 438,
+   "name": "Bonsly",
+   "compat": {}
+  },
+  {
+   "national_dex": 439,
+   "name": "Mime Jr.",
+   "compat": {}
+  },
+  {
+   "national_dex": 440,
+   "name": "Happiny",
+   "compat": {}
+  },
+  {
+   "national_dex": 441,
+   "name": "Chatot",
+   "compat": {}
+  },
+  {
+   "national_dex": 442,
+   "name": "Spiritomb",
+   "compat": {}
+  },
+  {
+   "national_dex": 443,
+   "name": "Gible",
+   "compat": {}
+  },
+  {
+   "national_dex": 444,
+   "name": "Gabite",
+   "compat": {}
+  },
+  {
+   "national_dex": 445,
+   "name": "Garchomp",
+   "compat": {}
+  },
+  {
+   "national_dex": 446,
+   "name": "Munchlax",
+   "compat": {}
+  },
+  {
+   "national_dex": 447,
+   "name": "Riolu",
+   "compat": {}
+  },
+  {
+   "national_dex": 448,
+   "name": "Lucario",
+   "compat": {}
+  },
+  {
+   "national_dex": 449,
+   "name": "Hippopotas",
+   "compat": {}
+  },
+  {
+   "national_dex": 450,
+   "name": "Hippowdon",
+   "compat": {}
+  },
+  {
+   "national_dex": 451,
+   "name": "Skorupi",
+   "compat": {}
+  },
+  {
+   "national_dex": 452,
+   "name": "Drapion",
+   "compat": {}
+  },
+  {
+   "national_dex": 453,
+   "name": "Croagunk",
+   "compat": {}
+  },
+  {
+   "national_dex": 454,
+   "name": "Toxicroak",
+   "compat": {}
+  },
+  {
+   "national_dex": 455,
+   "name": "Carnivine",
+   "compat": {}
+  },
+  {
+   "national_dex": 456,
+   "name": "Finneon",
+   "compat": {}
+  },
+  {
+   "national_dex": 457,
+   "name": "Lumineon",
+   "compat": {}
+  },
+  {
+   "national_dex": 458,
+   "name": "Mantyke",
+   "compat": {}
+  },
+  {
+   "national_dex": 459,
+   "name": "Snover",
+   "compat": {}
+  },
+  {
+   "national_dex": 460,
+   "name": "Abomasnow",
+   "compat": {}
+  },
+  {
+   "national_dex": 461,
+   "name": "Weavile",
+   "compat": {}
+  },
+  {
+   "national_dex": 462,
+   "name": "Magnezone",
+   "compat": {}
+  },
+  {
+   "national_dex": 463,
+   "name": "Lickilicky",
+   "compat": {}
+  },
+  {
+   "national_dex": 464,
+   "name": "Rhyperior",
+   "compat": {}
+  },
+  {
+   "national_dex": 465,
+   "name": "Tangrowth",
+   "compat": {}
+  },
+  {
+   "national_dex": 466,
+   "name": "Electivire",
+   "compat": {}
+  },
+  {
+   "national_dex": 467,
+   "name": "Magmortar",
+   "compat": {}
+  },
+  {
+   "national_dex": 468,
+   "name": "Togekiss",
+   "compat": {}
+  },
+  {
+   "national_dex": 469,
+   "name": "Yanmega",
+   "compat": {}
+  },
+  {
+   "national_dex": 470,
+   "name": "Leafeon",
+   "compat": {}
+  },
+  {
+   "national_dex": 471,
+   "name": "Glaceon",
+   "compat": {}
+  },
+  {
+   "national_dex": 472,
+   "name": "Gliscor",
+   "compat": {}
+  },
+  {
+   "national_dex": 473,
+   "name": "Mamoswine",
+   "compat": {}
+  },
+  {
+   "national_dex": 474,
+   "name": "Porygon-Z",
+   "compat": {}
+  },
+  {
+   "national_dex": 475,
+   "name": "Gallade",
+   "compat": {}
+  },
+  {
+   "national_dex": 476,
+   "name": "Probopass",
+   "compat": {}
+  },
+  {
+   "national_dex": 477,
+   "name": "Dusknoir",
+   "compat": {}
+  },
+  {
+   "national_dex": 478,
+   "name": "Froslass",
+   "compat": {}
+  },
+  {
+   "national_dex": 479,
+   "name": "Rotom",
+   "compat": {}
+  },
+  {
+   "national_dex": 480,
+   "name": "Uxie",
+   "compat": {}
+  },
+  {
+   "national_dex": 481,
+   "name": "Mesprit",
+   "compat": {}
+  },
+  {
+   "national_dex": 482,
+   "name": "Azelf",
+   "compat": {}
+  },
+  {
+   "national_dex": 483,
+   "name": "Dialga",
+   "compat": {}
+  },
+  {
+   "national_dex": 484,
+   "name": "Palkia",
+   "compat": {}
+  },
+  {
+   "national_dex": 485,
+   "name": "Giratina",
+   "compat": {}
+  },
+  {
+   "national_dex": 486,
+   "name": "Heatran",
+   "compat": {}
+  },
+  {
+   "national_dex": 487,
+   "name": "Regigigas",
+   "compat": {}
+  },
+  {
+   "national_dex": 488,
+   "name": "Cresselia",
+   "compat": {}
+  },
+  {
+   "national_dex": 489,
+   "name": "Phione",
+   "compat": {}
+  },
+  {
+   "national_dex": 490,
+   "name": "Manaphy",
+   "compat": {}
+  },
+  {
+   "national_dex": 491,
+   "name": "Darkrai",
+   "compat": {}
+  },
+  {
+   "national_dex": 492,
+   "name": "Shaymin",
+   "compat": {}
+  },
+  {
+   "national_dex": 493,
+   "name": "Arceus",
+   "compat": {}
+  },
+  {
+   "national_dex": 494,
+   "name": "Victini",
+   "compat": {}
+  },
+  {
+   "national_dex": 495,
+   "name": "Snivy",
+   "compat": {}
+  },
+  {
+   "national_dex": 496,
+   "name": "Servine",
+   "compat": {}
+  },
+  {
+   "national_dex": 497,
+   "name": "Serperior",
+   "compat": {}
+  },
+  {
+   "national_dex": 498,
+   "name": "Tepig",
+   "compat": {}
+  },
+  {
+   "national_dex": 499,
+   "name": "Pignite",
+   "compat": {}
+  },
+  {
+   "national_dex": 500,
+   "name": "Emboar",
+   "compat": {}
+  },
+  {
+   "national_dex": 501,
+   "name": "Oshawott",
+   "compat": {}
+  },
+  {
+   "national_dex": 502,
+   "name": "Dewott",
+   "compat": {}
+  },
+  {
+   "national_dex": 503,
+   "name": "Samurott",
+   "compat": {}
+  },
+  {
+   "national_dex": 504,
+   "name": "Patrat",
+   "compat": {}
+  },
+  {
+   "national_dex": 505,
+   "name": "Watchog",
+   "compat": {}
+  },
+  {
+   "national_dex": 506,
+   "name": "Lillipup",
+   "compat": {}
+  },
+  {
+   "national_dex": 507,
+   "name": "Herdier",
+   "compat": {}
+  },
+  {
+   "national_dex": 508,
+   "name": "Stoutland",
+   "compat": {}
+  },
+  {
+   "national_dex": 509,
+   "name": "Purrloin",
+   "compat": {}
+  },
+  {
+   "national_dex": 510,
+   "name": "Liepard",
+   "compat": {}
+  },
+  {
+   "national_dex": 511,
+   "name": "Pansage",
+   "compat": {}
+  },
+  {
+   "national_dex": 512,
+   "name": "Simisage",
+   "compat": {}
+  },
+  {
+   "national_dex": 513,
+   "name": "Pansear",
+   "compat": {}
+  },
+  {
+   "national_dex": 514,
+   "name": "Simisear",
+   "compat": {}
+  },
+  {
+   "national_dex": 515,
+   "name": "Panpour",
+   "compat": {}
+  },
+  {
+   "national_dex": 516,
+   "name": "Simipour",
+   "compat": {}
+  },
+  {
+   "national_dex": 517,
+   "name": "Munna",
+   "compat": {}
+  },
+  {
+   "national_dex": 518,
+   "name": "Musharna",
+   "compat": {}
+  },
+  {
+   "national_dex": 519,
+   "name": "Pidove",
+   "compat": {}
+  },
+  {
+   "national_dex": 520,
+   "name": "Tranquill",
+   "compat": {}
+  },
+  {
+   "national_dex": 521,
+   "name": "Unfezant",
+   "compat": {}
+  },
+  {
+   "national_dex": 522,
+   "name": "Blitzle",
+   "compat": {}
+  },
+  {
+   "national_dex": 523,
+   "name": "Zebstrika",
+   "compat": {}
+  },
+  {
+   "national_dex": 524,
+   "name": "Roggenrola",
+   "compat": {}
+  },
+  {
+   "national_dex": 525,
+   "name": "Boldore",
+   "compat": {}
+  },
+  {
+   "national_dex": 526,
+   "name": "Gigalith",
+   "compat": {}
+  },
+  {
+   "national_dex": 527,
+   "name": "Woobat",
+   "compat": {}
+  },
+  {
+   "national_dex": 528,
+   "name": "Swoobat",
+   "compat": {}
+  },
+  {
+   "national_dex": 529,
+   "name": "Drilbur",
+   "compat": {}
+  },
+  {
+   "national_dex": 530,
+   "name": "Excadrill",
+   "compat": {}
+  },
+  {
+   "national_dex": 531,
+   "name": "Audino",
+   "compat": {}
+  },
+  {
+   "national_dex": 532,
+   "name": "Timburr",
+   "compat": {}
+  },
+  {
+   "national_dex": 533,
+   "name": "Gurdurr",
+   "compat": {}
+  },
+  {
+   "national_dex": 534,
+   "name": "Conkeldurr",
+   "compat": {}
+  },
+  {
+   "national_dex": 535,
+   "name": "Tympole",
+   "compat": {}
+  },
+  {
+   "national_dex": 536,
+   "name": "Palpitoad",
+   "compat": {}
+  },
+  {
+   "national_dex": 537,
+   "name": "Seismitoad",
+   "compat": {}
+  },
+  {
+   "national_dex": 538,
+   "name": "Throh",
+   "compat": {}
+  },
+  {
+   "national_dex": 539,
+   "name": "Sawk",
+   "compat": {}
+  },
+  {
+   "national_dex": 540,
+   "name": "Sewaddle",
+   "compat": {}
+  },
+  {
+   "national_dex": 541,
+   "name": "Leavanny",
+   "compat": {}
+  },
+  {
+   "national_dex": 542,
+   "name": "Swadloon",
+   "compat": {}
+  },
+  {
+   "national_dex": 543,
+   "name": "Venipede",
+   "compat": {}
+  },
+  {
+   "national_dex": 544,
+   "name": "Whirlipede",
+   "compat": {}
+  },
+  {
+   "national_dex": 545,
+   "name": "Scolipede",
+   "compat": {}
+  },
+  {
+   "national_dex": 546,
+   "name": "Cottonee",
+   "compat": {}
+  },
+  {
+   "national_dex": 547,
+   "name": "Whimsicott",
+   "compat": {}
+  },
+  {
+   "national_dex": 548,
+   "name": "Petilil",
+   "compat": {}
+  },
+  {
+   "national_dex": 549,
+   "name": "Lilligant",
+   "compat": {}
+  },
+  {
+   "national_dex": 550,
+   "name": "Basculin",
+   "compat": {}
+  },
+  {
+   "national_dex": 551,
+   "name": "Sandile",
+   "compat": {}
+  },
+  {
+   "national_dex": 552,
+   "name": "Krokorok",
+   "compat": {}
+  },
+  {
+   "national_dex": 553,
+   "name": "Krookodile",
+   "compat": {}
+  },
+  {
+   "national_dex": 554,
+   "name": "Darumaka",
+   "compat": {}
+  },
+  {
+   "national_dex": 555,
+   "name": "Darmanitan",
+   "compat": {}
+  },
+  {
+   "national_dex": 556,
+   "name": "Maractus",
+   "compat": {}
+  },
+  {
+   "national_dex": 557,
+   "name": "Dwebble",
+   "compat": {}
+  },
+  {
+   "national_dex": 558,
+   "name": "Crustle",
+   "compat": {}
+  },
+  {
+   "national_dex": 559,
+   "name": "Scraggy",
+   "compat": {}
+  },
+  {
+   "national_dex": 560,
+   "name": "Scrafty",
+   "compat": {}
+  },
+  {
+   "national_dex": 561,
+   "name": "Sigilyph",
+   "compat": {}
+  },
+  {
+   "national_dex": 562,
+   "name": "Yamask",
+   "compat": {}
+  },
+  {
+   "national_dex": 563,
+   "name": "Cofagrigus",
+   "compat": {}
+  },
+  {
+   "national_dex": 564,
+   "name": "Tirtouga",
+   "compat": {}
+  },
+  {
+   "national_dex": 565,
+   "name": "Carracosta",
+   "compat": {}
+  },
+  {
+   "national_dex": 566,
+   "name": "Archen",
+   "compat": {}
+  },
+  {
+   "national_dex": 567,
+   "name": "Archeops",
+   "compat": {}
+  },
+  {
+   "national_dex": 568,
+   "name": "Trubbish",
+   "compat": {}
+  },
+  {
+   "national_dex": 569,
+   "name": "Garbodor",
+   "compat": {}
+  },
+  {
+   "national_dex": 570,
+   "name": "Zorua",
+   "compat": {}
+  },
+  {
+   "national_dex": 571,
+   "name": "Zoroark",
+   "compat": {}
+  },
+  {
+   "national_dex": 572,
+   "name": "Minccino",
+   "compat": {}
+  },
+  {
+   "national_dex": 573,
+   "name": "Cinccino",
+   "compat": {}
+  },
+  {
+   "national_dex": 574,
+   "name": "Gothita",
+   "compat": {}
+  },
+  {
+   "national_dex": 575,
+   "name": "Gothorita",
+   "compat": {}
+  },
+  {
+   "national_dex": 576,
+   "name": "Gothitelle",
+   "compat": {}
+  },
+  {
+   "national_dex": 577,
+   "name": "Solosis",
+   "compat": {}
+  },
+  {
+   "national_dex": 578,
+   "name": "Duosion",
+   "compat": {}
+  },
+  {
+   "national_dex": 579,
+   "name": "Reuniclus",
+   "compat": {}
+  },
+  {
+   "national_dex": 580,
+   "name": "Ducklett",
+   "compat": {}
+  },
+  {
+   "national_dex": 581,
+   "name": "Swanna",
+   "compat": {}
+  },
+  {
+   "national_dex": 582,
+   "name": "Vanillite",
+   "compat": {}
+  },
+  {
+   "national_dex": 583,
+   "name": "Vanillish",
+   "compat": {}
+  },
+  {
+   "national_dex": 584,
+   "name": "Vanilluxe",
+   "compat": {}
+  },
+  {
+   "national_dex": 585,
+   "name": "Deerling",
+   "compat": {}
+  },
+  {
+   "national_dex": 586,
+   "name": "Sawsbuck",
+   "compat": {}
+  },
+  {
+   "national_dex": 587,
+   "name": "Emolga",
+   "compat": {}
+  },
+  {
+   "national_dex": 588,
+   "name": "Karrablast",
+   "compat": {}
+  },
+  {
+   "national_dex": 589,
+   "name": "Escavalier",
+   "compat": {}
+  },
+  {
+   "national_dex": 590,
+   "name": "Foongus",
+   "compat": {}
+  },
+  {
+   "national_dex": 591,
+   "name": "Amoonguss",
+   "compat": {}
+  },
+  {
+   "national_dex": 592,
+   "name": "Frillish",
+   "compat": {}
+  },
+  {
+   "national_dex": 593,
+   "name": "Jellicent",
+   "compat": {}
+  },
+  {
+   "national_dex": 594,
+   "name": "Alomomola",
+   "compat": {}
+  },
+  {
+   "national_dex": 595,
+   "name": "Joltik",
+   "compat": {}
+  },
+  {
+   "national_dex": 596,
+   "name": "Galvantula",
+   "compat": {}
+  },
+  {
+   "national_dex": 597,
+   "name": "Ferroseed",
+   "compat": {}
+  },
+  {
+   "national_dex": 598,
+   "name": "Ferrothorn",
+   "compat": {}
+  },
+  {
+   "national_dex": 599,
+   "name": "Klink",
+   "compat": {}
+  },
+  {
+   "national_dex": 600,
+   "name": "Klang",
+   "compat": {}
+  },
+  {
+   "national_dex": 601,
+   "name": "Klinklang",
+   "compat": {}
+  },
+  {
+   "national_dex": 602,
+   "name": "Tynamo",
+   "compat": {}
+  },
+  {
+   "national_dex": 603,
+   "name": "Eelektrik",
+   "compat": {}
+  },
+  {
+   "national_dex": 604,
+   "name": "Eelektross",
+   "compat": {}
+  },
+  {
+   "national_dex": 605,
+   "name": "Elgyem",
+   "compat": {}
+  },
+  {
+   "national_dex": 606,
+   "name": "Beheeyem",
+   "compat": {}
+  },
+  {
+   "national_dex": 607,
+   "name": "Litwick",
+   "compat": {}
+  },
+  {
+   "national_dex": 608,
+   "name": "Lampent",
+   "compat": {}
+  },
+  {
+   "national_dex": 609,
+   "name": "Chandelure",
+   "compat": {}
+  },
+  {
+   "national_dex": 610,
+   "name": "Axew",
+   "compat": {}
+  },
+  {
+   "national_dex": 611,
+   "name": "Fraxure",
+   "compat": {}
+  },
+  {
+   "national_dex": 612,
+   "name": "Haxorus",
+   "compat": {}
+  },
+  {
+   "national_dex": 613,
+   "name": "Cubchoo",
+   "compat": {}
+  },
+  {
+   "national_dex": 614,
+   "name": "Beartic",
+   "compat": {}
+  },
+  {
+   "national_dex": 615,
+   "name": "Cryogonal",
+   "compat": {}
+  },
+  {
+   "national_dex": 616,
+   "name": "Shelmet",
+   "compat": {}
+  },
+  {
+   "national_dex": 617,
+   "name": "Accelgor",
+   "compat": {}
+  },
+  {
+   "national_dex": 618,
+   "name": "Stunfisk",
+   "compat": {}
+  },
+  {
+   "national_dex": 619,
+   "name": "Mienfoo",
+   "compat": {}
+  },
+  {
+   "national_dex": 620,
+   "name": "Mienshao",
+   "compat": {}
+  },
+  {
+   "national_dex": 621,
+   "name": "Druddigon",
+   "compat": {}
+  },
+  {
+   "national_dex": 622,
+   "name": "Golett",
+   "compat": {}
+  },
+  {
+   "national_dex": 623,
+   "name": "Golurk",
+   "compat": {}
+  },
+  {
+   "national_dex": 624,
+   "name": "Pawniard",
+   "compat": {}
+  },
+  {
+   "national_dex": 625,
+   "name": "Bisharp",
+   "compat": {}
+  },
+  {
+   "national_dex": 626,
+   "name": "Bouffalant",
+   "compat": {}
+  },
+  {
+   "national_dex": 627,
+   "name": "Rufflet",
+   "compat": {}
+  },
+  {
+   "national_dex": 628,
+   "name": "Braviary",
+   "compat": {}
+  },
+  {
+   "national_dex": 629,
+   "name": "Vullaby",
+   "compat": {}
+  },
+  {
+   "national_dex": 630,
+   "name": "Mandibuzz",
+   "compat": {}
+  },
+  {
+   "national_dex": 631,
+   "name": "Heatmor",
+   "compat": {}
+  },
+  {
+   "national_dex": 632,
+   "name": "Durant",
+   "compat": {}
+  },
+  {
+   "national_dex": 633,
+   "name": "Deino",
+   "compat": {}
+  },
+  {
+   "national_dex": 634,
+   "name": "Zweilous",
+   "compat": {}
+  },
+  {
+   "national_dex": 635,
+   "name": "Hydreigon",
+   "compat": {}
+  },
+  {
+   "national_dex": 636,
+   "name": "Larvesta",
+   "compat": {}
+  },
+  {
+   "national_dex": 637,
+   "name": "Volcarona",
+   "compat": {}
+  },
+  {
+   "national_dex": 638,
+   "name": "Cobalion",
+   "compat": {}
+  },
+  {
+   "national_dex": 639,
+   "name": "Terrakion",
+   "compat": {}
+  },
+  {
+   "national_dex": 640,
+   "name": "Virizion",
+   "compat": {}
+  },
+  {
+   "national_dex": 641,
+   "name": "Tornadus",
+   "compat": {}
+  },
+  {
+   "national_dex": 642,
+   "name": "Thundurus",
+   "compat": {}
+  },
+  {
+   "national_dex": 643,
+   "name": "Reshiram",
+   "compat": {}
+  },
+  {
+   "national_dex": 644,
+   "name": "Zekrom",
+   "compat": {}
+  },
+  {
+   "national_dex": 645,
+   "name": "Landorus",
+   "compat": {}
+  },
+  {
+   "national_dex": 646,
+   "name": "Kyurem",
+   "compat": {}
+  },
+  {
+   "national_dex": 647,
+   "name": "Keldeo",
+   "compat": {}
+  },
+  {
+   "national_dex": 648,
+   "name": "Meloetta",
+   "compat": {}
+  },
+  {
+   "national_dex": 649,
+   "name": "Genesect",
+   "compat": {}
+  },
+  {
+   "national_dex": 650,
+   "name": "Chespin",
+   "compat": {}
+  },
+  {
+   "national_dex": 651,
+   "name": "Quilladin",
+   "compat": {}
+  },
+  {
+   "national_dex": 652,
+   "name": "Chesnaught",
+   "compat": {}
+  },
+  {
+   "national_dex": 653,
+   "name": "Fennekin",
+   "compat": {}
+  },
+  {
+   "national_dex": 654,
+   "name": "Braixen",
+   "compat": {}
+  },
+  {
+   "national_dex": 655,
+   "name": "Delphox",
+   "compat": {}
+  },
+  {
+   "national_dex": 656,
+   "name": "Froakie",
+   "compat": {}
+  },
+  {
+   "national_dex": 657,
+   "name": "Frogadier",
+   "compat": {}
+  },
+  {
+   "national_dex": 658,
+   "name": "Greninja",
+   "compat": {}
+  },
+  {
+   "national_dex": 659,
+   "name": "Bunnelby",
+   "compat": {}
+  },
+  {
+   "national_dex": 660,
+   "name": "Diggersby",
+   "compat": {}
+  },
+  {
+   "national_dex": 661,
+   "name": "Fletchling",
+   "compat": {}
+  },
+  {
+   "national_dex": 662,
+   "name": "Fletchinder",
+   "compat": {}
+  },
+  {
+   "national_dex": 663,
+   "name": "Talonflame",
+   "compat": {}
+  },
+  {
+   "national_dex": 664,
+   "name": "Scatterbug",
+   "compat": {}
+  },
+  {
+   "national_dex": 665,
+   "name": "Vivillon",
+   "compat": {}
+  },
+  {
+   "national_dex": 666,
+   "name": "Spewpa",
+   "compat": {}
+  },
+  {
+   "national_dex": 667,
+   "name": "Litleo",
+   "compat": {}
+  },
+  {
+   "national_dex": 668,
+   "name": "Pyroar",
+   "compat": {}
+  },
+  {
+   "national_dex": 669,
+   "name": "Flabébé",
+   "compat": {}
+  },
+  {
+   "national_dex": 670,
+   "name": "Floette",
+   "compat": {}
+  },
+  {
+   "national_dex": 671,
+   "name": "Florges",
+   "compat": {}
+  },
+  {
+   "national_dex": 672,
+   "name": "Skiddo",
+   "compat": {}
+  },
+  {
+   "national_dex": 673,
+   "name": "Gogoat",
+   "compat": {}
+  },
+  {
+   "national_dex": 674,
+   "name": "Pancham",
+   "compat": {}
+  },
+  {
+   "national_dex": 675,
+   "name": "Pangoro",
+   "compat": {}
+  },
+  {
+   "national_dex": 676,
+   "name": "Furfrou",
+   "compat": {}
+  },
+  {
+   "national_dex": 677,
+   "name": "Espurr",
+   "compat": {}
+  },
+  {
+   "national_dex": 678,
+   "name": "Meowstic",
+   "compat": {}
+  },
+  {
+   "national_dex": 679,
+   "name": "Honedge",
+   "compat": {}
+  },
+  {
+   "national_dex": 680,
+   "name": "Doublade",
+   "compat": {}
+  },
+  {
+   "national_dex": 681,
+   "name": "Aegislash",
+   "compat": {}
+  },
+  {
+   "national_dex": 682,
+   "name": "Spritzee",
+   "compat": {}
+  },
+  {
+   "national_dex": 683,
+   "name": "Aromatisse",
+   "compat": {}
+  },
+  {
+   "national_dex": 684,
+   "name": "Swirlix",
+   "compat": {}
+  },
+  {
+   "national_dex": 685,
+   "name": "Slurpuff",
+   "compat": {}
+  },
+  {
+   "national_dex": 686,
+   "name": "Inkay",
+   "compat": {}
+  },
+  {
+   "national_dex": 687,
+   "name": "Malamar",
+   "compat": {}
+  },
+  {
+   "national_dex": 688,
+   "name": "Binacle",
+   "compat": {}
+  },
+  {
+   "national_dex": 689,
+   "name": "Barbaracle",
+   "compat": {}
+  },
+  {
+   "national_dex": 690,
+   "name": "Skrelp",
+   "compat": {}
+  },
+  {
+   "national_dex": 691,
+   "name": "Dragalge",
+   "compat": {}
+  },
+  {
+   "national_dex": 692,
+   "name": "Clauncher",
+   "compat": {}
+  },
+  {
+   "national_dex": 693,
+   "name": "Clawitzer",
+   "compat": {}
+  },
+  {
+   "national_dex": 694,
+   "name": "Helioptile",
+   "compat": {}
+  },
+  {
+   "national_dex": 695,
+   "name": "Heliolisk",
+   "compat": {}
+  },
+  {
+   "national_dex": 696,
+   "name": "Tyrunt",
+   "compat": {}
+  },
+  {
+   "national_dex": 697,
+   "name": "Tyrantrum",
+   "compat": {}
+  },
+  {
+   "national_dex": 698,
+   "name": "Amaura",
+   "compat": {}
+  },
+  {
+   "national_dex": 699,
+   "name": "Aurorus",
+   "compat": {}
+  },
+  {
+   "national_dex": 700,
+   "name": "Sylveon",
+   "compat": {}
+  },
+  {
+   "national_dex": 701,
+   "name": "Hawlucha",
+   "compat": {}
+  },
+  {
+   "national_dex": 702,
+   "name": "Dedenne",
+   "compat": {}
+  },
+  {
+   "national_dex": 703,
+   "name": "Carbink",
+   "compat": {}
+  },
+  {
+   "national_dex": 704,
+   "name": "Goomy",
+   "compat": {}
+  },
+  {
+   "national_dex": 705,
+   "name": "Sliggoo",
+   "compat": {}
+  },
+  {
+   "national_dex": 706,
+   "name": "Goodra",
+   "compat": {}
+  },
+  {
+   "national_dex": 707,
+   "name": "Klefki",
+   "compat": {}
+  },
+  {
+   "national_dex": 708,
+   "name": "Phantump",
+   "compat": {}
+  },
+  {
+   "national_dex": 709,
+   "name": "Trevenant",
+   "compat": {}
+  },
+  {
+   "national_dex": 710,
+   "name": "Pumpkaboo",
+   "compat": {}
+  },
+  {
+   "national_dex": 711,
+   "name": "Gourgeist",
+   "compat": {}
+  },
+  {
+   "national_dex": 712,
+   "name": "Bergmite",
+   "compat": {}
+  },
+  {
+   "national_dex": 713,
+   "name": "Avalugg",
+   "compat": {}
+  },
+  {
+   "national_dex": 714,
+   "name": "Noibat",
+   "compat": {}
+  },
+  {
+   "national_dex": 715,
+   "name": "Noivern",
+   "compat": {}
+  },
+  {
+   "national_dex": 716,
+   "name": "Xerneas",
+   "compat": {}
+  },
+  {
+   "national_dex": 717,
+   "name": "Yveltal",
+   "compat": {}
+  },
+  {
+   "national_dex": 718,
+   "name": "Zygarde",
+   "compat": {}
+  },
+  {
+   "national_dex": 719,
+   "name": "Diancie",
+   "compat": {}
+  },
+  {
+   "national_dex": 720,
+   "name": "Hoopa",
+   "compat": {}
+  },
+  {
+   "national_dex": 721,
+   "name": "Volcanion",
+   "compat": {}
+  },
+  {
+   "national_dex": 722,
+   "name": "Rowlet",
+   "compat": {}
+  },
+  {
+   "national_dex": 723,
+   "name": "Dartrix",
+   "compat": {}
+  },
+  {
+   "national_dex": 724,
+   "name": "Decidueye",
+   "compat": {}
+  },
+  {
+   "national_dex": 725,
+   "name": "Litten",
+   "compat": {}
+  },
+  {
+   "national_dex": 726,
+   "name": "Torracat",
+   "compat": {}
+  },
+  {
+   "national_dex": 727,
+   "name": "Incineroar",
+   "compat": {}
+  },
+  {
+   "national_dex": 728,
+   "name": "Popplio",
+   "compat": {}
+  },
+  {
+   "national_dex": 729,
+   "name": "Brionne",
+   "compat": {}
+  },
+  {
+   "national_dex": 730,
+   "name": "Primarina",
+   "compat": {}
+  },
+  {
+   "national_dex": 731,
+   "name": "Pikipek",
+   "compat": {}
+  },
+  {
+   "national_dex": 732,
+   "name": "Trumbeak",
+   "compat": {}
+  },
+  {
+   "national_dex": 733,
+   "name": "Toucannon",
+   "compat": {}
+  },
+  {
+   "national_dex": 734,
+   "name": "Yungoos",
+   "compat": {}
+  },
+  {
+   "national_dex": 735,
+   "name": "Gumshoos",
+   "compat": {}
+  },
+  {
+   "national_dex": 736,
+   "name": "Grubbin",
+   "compat": {}
+  },
+  {
+   "national_dex": 737,
+   "name": "Charjabug",
+   "compat": {}
+  },
+  {
+   "national_dex": 738,
+   "name": "Vikavolt",
+   "compat": {}
+  },
+  {
+   "national_dex": 739,
+   "name": "Crabrawler",
+   "compat": {}
+  },
+  {
+   "national_dex": 740,
+   "name": "Crabominable",
+   "compat": {}
+  },
+  {
+   "national_dex": 741,
+   "name": "Oricorio",
+   "compat": {}
+  },
+  {
+   "national_dex": 742,
+   "name": "Cutiefly",
+   "compat": {}
+  },
+  {
+   "national_dex": 743,
+   "name": "Ribombee",
+   "compat": {}
+  },
+  {
+   "national_dex": 744,
+   "name": "Rockruff",
+   "compat": {}
+  },
+  {
+   "national_dex": 745,
+   "name": "Lycanroc",
+   "compat": {}
+  },
+  {
+   "national_dex": 746,
+   "name": "Wishiwashi",
+   "compat": {}
+  },
+  {
+   "national_dex": 747,
+   "name": "Mareanie",
+   "compat": {}
+  },
+  {
+   "national_dex": 748,
+   "name": "Toxapex",
+   "compat": {}
+  },
+  {
+   "national_dex": 749,
+   "name": "Mudbray",
+   "compat": {}
+  },
+  {
+   "national_dex": 750,
+   "name": "Mudsdale",
+   "compat": {}
+  },
+  {
+   "national_dex": 751,
+   "name": "Dewpider",
+   "compat": {}
+  },
+  {
+   "national_dex": 752,
+   "name": "Araquanid",
+   "compat": {}
+  },
+  {
+   "national_dex": 753,
+   "name": "Fomantis",
+   "compat": {}
+  },
+  {
+   "national_dex": 754,
+   "name": "Lurantis",
+   "compat": {}
+  },
+  {
+   "national_dex": 755,
+   "name": "Morelull",
+   "compat": {}
+  },
+  {
+   "national_dex": 756,
+   "name": "Shiinotic",
+   "compat": {}
+  },
+  {
+   "national_dex": 757,
+   "name": "Salandit",
+   "compat": {}
+  },
+  {
+   "national_dex": 758,
+   "name": "Salazzle",
+   "compat": {}
+  },
+  {
+   "national_dex": 759,
+   "name": "Stufful",
+   "compat": {}
+  },
+  {
+   "national_dex": 760,
+   "name": "Bewear",
+   "compat": {}
+  },
+  {
+   "national_dex": 761,
+   "name": "Bounsweet",
+   "compat": {}
+  },
+  {
+   "national_dex": 762,
+   "name": "Steenee",
+   "compat": {}
+  },
+  {
+   "national_dex": 763,
+   "name": "Tsareena",
+   "compat": {}
+  },
+  {
+   "national_dex": 764,
+   "name": "Comfey",
+   "compat": {}
+  },
+  {
+   "national_dex": 765,
+   "name": "Oranguru",
+   "compat": {}
+  },
+  {
+   "national_dex": 766,
+   "name": "Passimian",
+   "compat": {}
+  },
+  {
+   "national_dex": 767,
+   "name": "Wimpod",
+   "compat": {}
+  },
+  {
+   "national_dex": 768,
+   "name": "Golisopod",
+   "compat": {}
+  },
+  {
+   "national_dex": 769,
+   "name": "Sandygast",
+   "compat": {}
+  },
+  {
+   "national_dex": 770,
+   "name": "Palossand",
+   "compat": {}
+  },
+  {
+   "national_dex": 771,
+   "name": "Pyukumuku",
+   "compat": {}
+  },
+  {
+   "national_dex": 772,
+   "name": "Type: Null",
+   "compat": {}
+  },
+  {
+   "national_dex": 773,
+   "name": "Silvally",
+   "compat": {}
+  },
+  {
+   "national_dex": 774,
+   "name": "Minior",
+   "compat": {}
+  },
+  {
+   "national_dex": 775,
+   "name": "Komala",
+   "compat": {}
+  },
+  {
+   "national_dex": 776,
+   "name": "Turtonator",
+   "compat": {}
+  },
+  {
+   "national_dex": 777,
+   "name": "Togedemaru",
+   "compat": {}
+  },
+  {
+   "national_dex": 778,
+   "name": "Mimikyu",
+   "compat": {}
+  },
+  {
+   "national_dex": 779,
+   "name": "Bruxish",
+   "compat": {}
+  },
+  {
+   "national_dex": 780,
+   "name": "Drampa",
+   "compat": {}
+  },
+  {
+   "national_dex": 781,
+   "name": "Dhelmise",
+   "compat": {}
+  },
+  {
+   "national_dex": 782,
+   "name": "Jangmo-o",
+   "compat": {}
+  },
+  {
+   "national_dex": 783,
+   "name": "Hakamo-o",
+   "compat": {}
+  },
+  {
+   "national_dex": 784,
+   "name": "Kommo-o",
+   "compat": {}
+  },
+  {
+   "national_dex": 785,
+   "name": "Tapu Koko",
+   "compat": {}
+  },
+  {
+   "national_dex": 786,
+   "name": "Tapu Lele",
+   "compat": {}
+  },
+  {
+   "national_dex": 787,
+   "name": "Tapu Bulu",
+   "compat": {}
+  },
+  {
+   "national_dex": 788,
+   "name": "Tapu Fini",
+   "compat": {}
+  },
+  {
+   "national_dex": 789,
+   "name": "Cosmog",
+   "compat": {}
+  },
+  {
+   "national_dex": 790,
+   "name": "Cosmoem",
+   "compat": {}
+  },
+  {
+   "national_dex": 791,
+   "name": "Solgaleo",
+   "compat": {}
+  },
+  {
+   "national_dex": 792,
+   "name": "Lunala",
+   "compat": {}
+  },
+  {
+   "national_dex": 793,
+   "name": "Nihilego",
+   "compat": {}
+  },
+  {
+   "national_dex": 794,
+   "name": "Buzzwole",
+   "compat": {}
+  },
+  {
+   "national_dex": 795,
+   "name": "Pheromosa",
+   "compat": {}
+  },
+  {
+   "national_dex": 796,
+   "name": "Xurkitree",
+   "compat": {}
+  },
+  {
+   "national_dex": 797,
+   "name": "Celesteela",
+   "compat": {}
+  },
+  {
+   "national_dex": 798,
+   "name": "Kartana",
+   "compat": {}
+  },
+  {
+   "national_dex": 799,
+   "name": "Guzzlord",
+   "compat": {}
+  },
+  {
+   "national_dex": 800,
+   "name": "Necrozma",
+   "compat": {}
+  },
+  {
+   "national_dex": 801,
+   "name": "Magearna",
+   "compat": {}
+  },
+  {
+   "national_dex": 802,
+   "name": "Marshadow",
+   "compat": {}
+  },
+  {
+   "national_dex": 803,
+   "name": "Poipole",
+   "compat": {}
+  },
+  {
+   "national_dex": 804,
+   "name": "Naganadel",
+   "compat": {}
+  },
+  {
+   "national_dex": 805,
+   "name": "Stakataka",
+   "compat": {}
+  },
+  {
+   "national_dex": 806,
+   "name": "Blacephalon",
+   "compat": {}
+  },
+  {
+   "national_dex": 807,
+   "name": "Zeraora",
+   "compat": {}
+  },
+  {
+   "national_dex": 808,
+   "name": "Meltan",
+   "compat": {}
+  },
+  {
+   "national_dex": 809,
+   "name": "Melmetal",
+   "compat": {}
+  },
+  {
+   "national_dex": 810,
+   "name": "Grookey",
+   "compat": {}
+  },
+  {
+   "national_dex": 811,
+   "name": "Thwackey",
+   "compat": {}
+  },
+  {
+   "national_dex": 812,
+   "name": "Rillaboom",
+   "compat": {}
+  },
+  {
+   "national_dex": 813,
+   "name": "Scorbunny",
+   "compat": {}
+  },
+  {
+   "national_dex": 814,
+   "name": "Raboot",
+   "compat": {}
+  },
+  {
+   "national_dex": 815,
+   "name": "Cinderace",
+   "compat": {}
+  },
+  {
+   "national_dex": 816,
+   "name": "Sobble",
+   "compat": {}
+  },
+  {
+   "national_dex": 817,
+   "name": "Drizzile",
+   "compat": {}
+  },
+  {
+   "national_dex": 818,
+   "name": "Inteleon",
+   "compat": {}
+  },
+  {
+   "national_dex": 819,
+   "name": "Skwovet",
+   "compat": {}
+  },
+  {
+   "national_dex": 820,
+   "name": "Greedent",
+   "compat": {}
+  },
+  {
+   "national_dex": 821,
+   "name": "Rookidee",
+   "compat": {}
+  },
+  {
+   "national_dex": 822,
+   "name": "Corvisquire",
+   "compat": {}
+  },
+  {
+   "national_dex": 823,
+   "name": "Corviknight",
+   "compat": {}
+  },
+  {
+   "national_dex": 824,
+   "name": "Blipbug",
+   "compat": {}
+  },
+  {
+   "national_dex": 825,
+   "name": "Dottler",
+   "compat": {}
+  },
+  {
+   "national_dex": 826,
+   "name": "Orbeetle",
+   "compat": {}
+  },
+  {
+   "national_dex": 827,
+   "name": "Nickit",
+   "compat": {}
+  },
+  {
+   "national_dex": 828,
+   "name": "Thievul",
+   "compat": {}
+  },
+  {
+   "national_dex": 829,
+   "name": "Gossifleur",
+   "compat": {}
+  },
+  {
+   "national_dex": 830,
+   "name": "Eldegoss",
+   "compat": {}
+  },
+  {
+   "national_dex": 831,
+   "name": "Wooloo",
+   "compat": {}
+  },
+  {
+   "national_dex": 832,
+   "name": "Dubwool",
+   "compat": {}
+  },
+  {
+   "national_dex": 833,
+   "name": "Chewtle",
+   "compat": {}
+  },
+  {
+   "national_dex": 834,
+   "name": "Drednaw",
+   "compat": {}
+  },
+  {
+   "national_dex": 835,
+   "name": "Yamper",
+   "compat": {}
+  },
+  {
+   "national_dex": 836,
+   "name": "Boltund",
+   "compat": {}
+  },
+  {
+   "national_dex": 837,
+   "name": "Rolycoly",
+   "compat": {}
+  },
+  {
+   "national_dex": 838,
+   "name": "Carkol",
+   "compat": {}
+  },
+  {
+   "national_dex": 839,
+   "name": "Coalossal",
+   "compat": {}
+  },
+  {
+   "national_dex": 840,
+   "name": "Applin",
+   "compat": {}
+  },
+  {
+   "national_dex": 841,
+   "name": "Flapple",
+   "compat": {}
+  },
+  {
+   "national_dex": 842,
+   "name": "Appletun",
+   "compat": {}
+  },
+  {
+   "national_dex": 843,
+   "name": "Silicobra",
+   "compat": {}
+  },
+  {
+   "national_dex": 844,
+   "name": "Sandaconda",
+   "compat": {}
+  },
+  {
+   "national_dex": 845,
+   "name": "Cramorant",
+   "compat": {}
+  },
+  {
+   "national_dex": 846,
+   "name": "Arrokuda",
+   "compat": {}
+  },
+  {
+   "national_dex": 847,
+   "name": "Barraskewda",
+   "compat": {}
+  },
+  {
+   "national_dex": 848,
+   "name": "Toxel",
+   "compat": {}
+  },
+  {
+   "national_dex": 849,
+   "name": "Toxtricity",
+   "compat": {}
+  },
+  {
+   "national_dex": 850,
+   "name": "Sizzlipede",
+   "compat": {}
+  },
+  {
+   "national_dex": 851,
+   "name": "Centiskorch",
+   "compat": {}
+  },
+  {
+   "national_dex": 852,
+   "name": "Clobbopus",
+   "compat": {}
+  },
+  {
+   "national_dex": 853,
+   "name": "Grapploct",
+   "compat": {}
+  },
+  {
+   "national_dex": 854,
+   "name": "Sinistea",
+   "compat": {}
+  },
+  {
+   "national_dex": 855,
+   "name": "Polteageist",
+   "compat": {}
+  },
+  {
+   "national_dex": 856,
+   "name": "Hatenna",
+   "compat": {}
+  },
+  {
+   "national_dex": 857,
+   "name": "Hattrem",
+   "compat": {}
+  },
+  {
+   "national_dex": 858,
+   "name": "Hatterene",
+   "compat": {}
+  },
+  {
+   "national_dex": 859,
+   "name": "Impidimp",
+   "compat": {}
+  },
+  {
+   "national_dex": 860,
+   "name": "Morgrem",
+   "compat": {}
+  },
+  {
+   "national_dex": 861,
+   "name": "Grimmsnarl",
+   "compat": {}
+  },
+  {
+   "national_dex": 862,
+   "name": "Obstagoon",
+   "compat": {}
+  },
+  {
+   "national_dex": 863,
+   "name": "Perrserker",
+   "compat": {}
+  },
+  {
+   "national_dex": 864,
+   "name": "Cursola",
+   "compat": {}
+  },
+  {
+   "national_dex": 865,
+   "name": "Sirfetch'd",
+   "compat": {}
+  },
+  {
+   "national_dex": 866,
+   "name": "Mr. Rime",
+   "compat": {}
+  },
+  {
+   "national_dex": 867,
+   "name": "Runerigus",
+   "compat": {}
+  },
+  {
+   "national_dex": 868,
+   "name": "Milcery",
+   "compat": {}
+  },
+  {
+   "national_dex": 869,
+   "name": "Alcremie",
+   "compat": {}
+  },
+  {
+   "national_dex": 870,
+   "name": "Falinks",
+   "compat": {}
+  },
+  {
+   "national_dex": 871,
+   "name": "Pincurchin",
+   "compat": {}
+  },
+  {
+   "national_dex": 872,
+   "name": "Snom",
+   "compat": {}
+  },
+  {
+   "national_dex": 873,
+   "name": "Frosmoth",
+   "compat": {}
+  },
+  {
+   "national_dex": 874,
+   "name": "Stonjourner",
+   "compat": {}
+  },
+  {
+   "national_dex": 875,
+   "name": "Eiscue",
+   "compat": {}
+  },
+  {
+   "national_dex": 876,
+   "name": "Indeedee",
+   "compat": {}
+  },
+  {
+   "national_dex": 877,
+   "name": "Morpeko",
+   "compat": {}
+  },
+  {
+   "national_dex": 878,
+   "name": "Cufant",
+   "compat": {}
+  },
+  {
+   "national_dex": 879,
+   "name": "Copperajah",
+   "compat": {}
+  },
+  {
+   "national_dex": 880,
+   "name": "Dracozolt",
+   "compat": {}
+  },
+  {
+   "national_dex": 881,
+   "name": "Arctozolt",
+   "compat": {}
+  },
+  {
+   "national_dex": 882,
+   "name": "Dracovish",
+   "compat": {}
+  },
+  {
+   "national_dex": 883,
+   "name": "Arctovish",
+   "compat": {}
+  },
+  {
+   "national_dex": 884,
+   "name": "Duraludon",
+   "compat": {}
+  },
+  {
+   "national_dex": 885,
+   "name": "Dreepy",
+   "compat": {}
+  },
+  {
+   "national_dex": 886,
+   "name": "Drakloak",
+   "compat": {}
+  },
+  {
+   "national_dex": 887,
+   "name": "Dragapult",
+   "compat": {}
+  },
+  {
+   "national_dex": 888,
+   "name": "Zacian",
+   "compat": {}
+  },
+  {
+   "national_dex": 889,
+   "name": "Zamazenta",
+   "compat": {}
+  },
+  {
+   "national_dex": 890,
+   "name": "Eternatus",
+   "compat": {}
+  },
+  {
+   "national_dex": 891,
+   "name": "Kubfu",
+   "compat": {}
+  },
+  {
+   "national_dex": 892,
+   "name": "Urshifu",
+   "compat": {}
+  },
+  {
+   "national_dex": 893,
+   "name": "Zarude",
+   "compat": {}
+  },
+  {
+   "national_dex": 894,
+   "name": "Regieleki",
+   "compat": {}
+  },
+  {
+   "national_dex": 895,
+   "name": "Regidrago",
+   "compat": {}
+  },
+  {
+   "national_dex": 896,
+   "name": "Glastrier",
+   "compat": {}
+  },
+  {
+   "national_dex": 897,
+   "name": "Spectrier",
+   "compat": {}
+  },
+  {
+   "national_dex": 898,
+   "name": "Calyrex",
+   "compat": {}
+  },
+  {
+   "national_dex": 899,
+   "name": "Wyrdeer",
+   "compat": {}
+  },
+  {
+   "national_dex": 900,
+   "name": "Kleavor",
+   "compat": {}
+  },
+  {
+   "national_dex": 901,
+   "name": "Ursaluna",
+   "compat": {}
+  },
+  {
+   "national_dex": 902,
+   "name": "Basculegion",
+   "compat": {}
+  },
+  {
+   "national_dex": 903,
+   "name": "Sneasler",
+   "compat": {}
+  },
+  {
+   "national_dex": 904,
+   "name": "Overqwil",
+   "compat": {}
+  },
+  {
+   "national_dex": 905,
+   "name": "Enamorus",
+   "compat": {}
+  },
+  {
+   "national_dex": 906,
+   "name": "Sprigatito",
+   "compat": {}
+  },
+  {
+   "national_dex": 907,
+   "name": "Floragato",
+   "compat": {}
+  },
+  {
+   "national_dex": 908,
+   "name": "Meowscarada",
+   "compat": {}
+  },
+  {
+   "national_dex": 909,
+   "name": "Fuecoco",
+   "compat": {}
+  },
+  {
+   "national_dex": 910,
+   "name": "Crocalor",
+   "compat": {}
+  },
+  {
+   "national_dex": 911,
+   "name": "Skeledirge",
+   "compat": {}
+  },
+  {
+   "national_dex": 912,
+   "name": "Quaxly",
+   "compat": {}
+  },
+  {
+   "national_dex": 913,
+   "name": "Quaxwell",
+   "compat": {}
+  },
+  {
+   "national_dex": 914,
+   "name": "Quaquaval",
+   "compat": {}
+  },
+  {
+   "national_dex": 915,
+   "name": "Lechonk",
+   "compat": {}
+  },
+  {
+   "national_dex": 916,
+   "name": "Oinkologne",
+   "compat": {}
+  },
+  {
+   "national_dex": 917,
+   "name": "Tarountula",
+   "compat": {}
+  },
+  {
+   "national_dex": 918,
+   "name": "Spidops",
+   "compat": {}
+  },
+  {
+   "national_dex": 919,
+   "name": "Nymble",
+   "compat": {}
+  },
+  {
+   "national_dex": 920,
+   "name": "Lokix",
+   "compat": {}
+  },
+  {
+   "national_dex": 921,
+   "name": "Pawmi",
+   "compat": {}
+  },
+  {
+   "national_dex": 922,
+   "name": "Pawmo",
+   "compat": {}
+  },
+  {
+   "national_dex": 923,
+   "name": "Pawmot",
+   "compat": {}
+  },
+  {
+   "national_dex": 924,
+   "name": "Tandemaus",
+   "compat": {}
+  },
+  {
+   "national_dex": 925,
+   "name": "Maushold",
+   "compat": {}
+  },
+  {
+   "national_dex": 926,
+   "name": "Fidough",
+   "compat": {}
+  },
+  {
+   "national_dex": 927,
+   "name": "Dachsbun",
+   "compat": {}
+  },
+  {
+   "national_dex": 928,
+   "name": "Smoliv",
+   "compat": {}
+  },
+  {
+   "national_dex": 929,
+   "name": "Dolliv",
+   "compat": {}
+  },
+  {
+   "national_dex": 930,
+   "name": "Arboliva",
+   "compat": {}
+  },
+  {
+   "national_dex": 931,
+   "name": "Squawkabilly",
+   "compat": {}
+  },
+  {
+   "national_dex": 932,
+   "name": "Nacli",
+   "compat": {}
+  },
+  {
+   "national_dex": 933,
+   "name": "Naclstack",
+   "compat": {}
+  },
+  {
+   "national_dex": 934,
+   "name": "Garganacl",
+   "compat": {}
+  },
+  {
+   "national_dex": 935,
+   "name": "Charcadet",
+   "compat": {}
+  },
+  {
+   "national_dex": 936,
+   "name": "Armarouge",
+   "compat": {}
+  },
+  {
+   "national_dex": 937,
+   "name": "Ceruledge",
+   "compat": {}
+  },
+  {
+   "national_dex": 938,
+   "name": "Tadbulb",
+   "compat": {}
+  },
+  {
+   "national_dex": 939,
+   "name": "Bellibolt",
+   "compat": {}
+  },
+  {
+   "national_dex": 940,
+   "name": "Wattrel",
+   "compat": {}
+  },
+  {
+   "national_dex": 941,
+   "name": "Kilowattrel",
+   "compat": {}
+  },
+  {
+   "national_dex": 942,
+   "name": "Maschiff",
+   "compat": {}
+  },
+  {
+   "national_dex": 943,
+   "name": "Mabosstiff",
+   "compat": {}
+  },
+  {
+   "national_dex": 944,
+   "name": "Shroodle",
+   "compat": {}
+  },
+  {
+   "national_dex": 945,
+   "name": "Grafaiai",
+   "compat": {}
+  },
+  {
+   "national_dex": 946,
+   "name": "Bramblin",
+   "compat": {}
+  },
+  {
+   "national_dex": 947,
+   "name": "Brambleghast",
+   "compat": {}
+  },
+  {
+   "national_dex": 948,
+   "name": "Toedscool",
+   "compat": {}
+  },
+  {
+   "national_dex": 949,
+   "name": "Toedscruel",
+   "compat": {}
+  },
+  {
+   "national_dex": 950,
+   "name": "Klawf",
+   "compat": {}
+  },
+  {
+   "national_dex": 951,
+   "name": "Capsakid",
+   "compat": {}
+  },
+  {
+   "national_dex": 952,
+   "name": "Scovillain",
+   "compat": {}
+  },
+  {
+   "national_dex": 953,
+   "name": "Rellor",
+   "compat": {}
+  },
+  {
+   "national_dex": 954,
+   "name": "Rabsca",
+   "compat": {}
+  },
+  {
+   "national_dex": 955,
+   "name": "Flittle",
+   "compat": {}
+  },
+  {
+   "national_dex": 956,
+   "name": "Espathra",
+   "compat": {}
+  },
+  {
+   "national_dex": 957,
+   "name": "Tinkatink",
+   "compat": {}
+  },
+  {
+   "national_dex": 958,
+   "name": "Tinkatuff",
+   "compat": {}
+  },
+  {
+   "national_dex": 959,
+   "name": "Tinkaton",
+   "compat": {}
+  },
+  {
+   "national_dex": 960,
+   "name": "Wiglett",
+   "compat": {}
+  },
+  {
+   "national_dex": 961,
+   "name": "Wugtrio",
+   "compat": {}
+  },
+  {
+   "national_dex": 962,
+   "name": "Bombirdier",
+   "compat": {}
+  },
+  {
+   "national_dex": 963,
+   "name": "Finizen",
+   "compat": {}
+  },
+  {
+   "national_dex": 964,
+   "name": "Palafin",
+   "compat": {}
+  },
+  {
+   "national_dex": 965,
+   "name": "Varoom",
+   "compat": {}
+  },
+  {
+   "national_dex": 966,
+   "name": "Revavroom",
+   "compat": {}
+  },
+  {
+   "national_dex": 967,
+   "name": "Cyclizar",
+   "compat": {}
+  },
+  {
+   "national_dex": 968,
+   "name": "Orthworm",
+   "compat": {}
+  },
+  {
+   "national_dex": 969,
+   "name": "Glimmet",
+   "compat": {}
+  },
+  {
+   "national_dex": 970,
+   "name": "Glimmora",
+   "compat": {}
+  },
+  {
+   "national_dex": 971,
+   "name": "Greavard",
+   "compat": {}
+  },
+  {
+   "national_dex": 972,
+   "name": "Houndstone",
+   "compat": {}
+  },
+  {
+   "national_dex": 973,
+   "name": "Flamigo",
+   "compat": {}
+  },
+  {
+   "national_dex": 974,
+   "name": "Cetoddle",
+   "compat": {}
+  },
+  {
+   "national_dex": 975,
+   "name": "Cetitan",
+   "compat": {}
+  },
+  {
+   "national_dex": 976,
+   "name": "Veluza",
+   "compat": {}
+  },
+  {
+   "national_dex": 977,
+   "name": "Dondozo",
+   "compat": {}
+  },
+  {
+   "national_dex": 978,
+   "name": "Tatsugiri",
+   "compat": {}
+  },
+  {
+   "national_dex": 979,
+   "name": "Annihilape",
+   "compat": {}
+  },
+  {
+   "national_dex": 980,
+   "name": "Clodsire",
+   "compat": {}
+  },
+  {
+   "national_dex": 981,
+   "name": "Farigiraf",
+   "compat": {}
+  },
+  {
+   "national_dex": 982,
+   "name": "Dudunsparce",
+   "compat": {}
+  },
+  {
+   "national_dex": 983,
+   "name": "Kingambit",
+   "compat": {}
+  },
+  {
+   "national_dex": 984,
+   "name": "Great Tusk",
+   "compat": {}
+  },
+  {
+   "national_dex": 985,
+   "name": "Scream Tail",
+   "compat": {}
+  },
+  {
+   "national_dex": 986,
+   "name": "Brute Bonnet",
+   "compat": {}
+  },
+  {
+   "national_dex": 987,
+   "name": "Flutter Mane",
+   "compat": {}
+  },
+  {
+   "national_dex": 988,
+   "name": "Slither Wing",
+   "compat": {}
+  },
+  {
+   "national_dex": 989,
+   "name": "Sandy Shocks",
+   "compat": {}
+  },
+  {
+   "national_dex": 990,
+   "name": "Iron Treads",
+   "compat": {}
+  },
+  {
+   "national_dex": 991,
+   "name": "Iron Bundle",
+   "compat": {}
+  },
+  {
+   "national_dex": 992,
+   "name": "Iron Hands",
+   "compat": {}
+  },
+  {
+   "national_dex": 993,
+   "name": "Iron Jugulis",
+   "compat": {}
+  },
+  {
+   "national_dex": 994,
+   "name": "Iron Moth",
+   "compat": {}
+  },
+  {
+   "national_dex": 995,
+   "name": "Iron Thorns",
+   "compat": {}
+  },
+  {
+   "national_dex": 996,
+   "name": "Frigibax",
+   "compat": {}
+  },
+  {
+   "national_dex": 997,
+   "name": "Arctibax",
+   "compat": {}
+  },
+  {
+   "national_dex": 998,
+   "name": "Baxcalibur",
+   "compat": {}
+  },
+  {
+   "national_dex": 999,
+   "name": "Gimmighoul",
+   "compat": {}
+  },
+  {
+   "national_dex": 1000,
+   "name": "Gholdengo",
+   "compat": {}
+  },
+  {
+   "national_dex": 1001,
+   "name": "Wo-Chien",
+   "compat": {}
+  },
+  {
+   "national_dex": 1002,
+   "name": "Chien-Pao",
+   "compat": {}
+  },
+  {
+   "national_dex": 1003,
+   "name": "Ting-Lu",
+   "compat": {}
+  },
+  {
+   "national_dex": 1004,
+   "name": "Chi-Yu",
+   "compat": {}
+  },
+  {
+   "national_dex": 1005,
+   "name": "Roaring Moon",
+   "compat": {}
+  },
+  {
+   "national_dex": 1006,
+   "name": "Iron Valiant",
+   "compat": {}
+  },
+  {
+   "national_dex": 1007,
+   "name": "Koraidon",
+   "compat": {}
+  },
+  {
+   "national_dex": 1008,
+   "name": "Miraidon",
+   "compat": {}
+  },
+  {
+   "national_dex": 1009,
+   "name": "Walking Wake",
+   "compat": {}
+  },
+  {
+   "national_dex": 1010,
+   "name": "Iron Leaves",
+   "compat": {}
+  },
+  {
+   "national_dex": 1011,
+   "name": "Dipplin",
+   "compat": {}
+  },
+  {
+   "national_dex": 1012,
+   "name": "Poltchageist",
+   "compat": {}
+  },
+  {
+   "national_dex": 1013,
+   "name": "Sinistcha",
+   "compat": {}
+  },
+  {
+   "national_dex": 1014,
+   "name": "Okidogi",
+   "compat": {}
+  },
+  {
+   "national_dex": 1015,
+   "name": "Munkidori",
+   "compat": {}
+  },
+  {
+   "national_dex": 1016,
+   "name": "Fezandipiti",
+   "compat": {}
+  },
+  {
+   "national_dex": 1017,
+   "name": "Ogerpon",
+   "compat": {}
+  },
+  {
+   "national_dex": 1018,
+   "name": "Archaludon",
+   "compat": {}
+  },
+  {
+   "national_dex": 1019,
+   "name": "Hydrapple",
+   "compat": {}
+  },
+  {
+   "national_dex": 1020,
+   "name": "Gouging Fire",
+   "compat": {}
+  },
+  {
+   "national_dex": 1021,
+   "name": "Raging Bolt",
+   "compat": {}
+  },
+  {
+   "national_dex": 1022,
+   "name": "Iron Boulder",
+   "compat": {}
+  },
+  {
+   "national_dex": 1023,
+   "name": "Iron Crown",
+   "compat": {}
+  },
+  {
+   "national_dex": 1024,
+   "name": "Terapagos",
+   "compat": {}
+  },
+  {
+   "national_dex": 1025,
+   "name": "Pecharunt",
+   "compat": {}
+  }
+ ],
+ "progress": {
+  "done": [
+   "structure",
+   "1025 name skeleton",
+   "Gen 1 + Gen 3 TM/HM tables",
+   "sample Gen 1 compat (#1-3, #25-26)"
+  ],
+  "next": [
+   "TM/HM tables for remaining games",
+   "Gen 1 compat for the rest of #1-151",
+   "then gen by gen"
+  ]
+ }
+}

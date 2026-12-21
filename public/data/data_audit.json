@@ -1,0 +1,628 @@
+{
+  "generatedAt": "2026-12-17T11:34:28.292Z",
+  "sources": [
+    "Attached pokemon_battle_sheet_02f0b190.json",
+    "Attached pokemon_tm_hm_sheet_3d59ee59.json",
+    "Pokemon Showdown Data (play.pokemonshowdown.com/data/ + smogon/pokemon-showdown)",
+    "PokeAPI v2 (pokeapi.co/api/v2/)"
+  ],
+  "counts": {
+    "pokemonAndForms": 1328,
+    "baseSpecies": 1025,
+    "moves": 951,
+    "abilities": 319,
+    "itemsAndBerries": 587,
+    "natures": 25,
+    "learnsetEntries": 1102
+  },
+  "attachedSheetFindings": {
+    "dexMismatches": [
+      {
+        "name": "Beautifly",
+        "attachedDex": 268,
+        "verifiedDex": 267
+      },
+      {
+        "name": "Cascoon",
+        "attachedDex": 267,
+        "verifiedDex": 268
+      },
+      {
+        "name": "Heatran",
+        "attachedDex": 486,
+        "verifiedDex": 485
+      },
+      {
+        "name": "Regigigas",
+        "attachedDex": 487,
+        "verifiedDex": 486
+      },
+      {
+        "name": "Giratina",
+        "attachedDex": 485,
+        "verifiedDex": 487
+      },
+      {
+        "name": "Swadloon",
+        "attachedDex": 542,
+        "verifiedDex": 541
+      },
+      {
+        "name": "Leavanny",
+        "attachedDex": 541,
+        "verifiedDex": 542
+      },
+      {
+        "name": "Spewpa",
+        "attachedDex": 666,
+        "verifiedDex": 665
+      },
+      {
+        "name": "Vivillon",
+        "attachedDex": 665,
+        "verifiedDex": 666
+      }
+    ],
+    "abilityMismatches": [
+      {
+        "dex": 109,
+        "name": "Koffing",
+        "attached": {
+          "abilities": [
+            "Levitate"
+          ],
+          "hidden": "Neutralizing Gas"
+        },
+        "verified": {
+          "abilities": [
+            "Levitate",
+            "Neutralizing Gas"
+          ],
+          "hidden": "Stench"
+        }
+      },
+      {
+        "dex": 110,
+        "name": "Weezing",
+        "attached": {
+          "abilities": [
+            "Levitate"
+          ],
+          "hidden": "Neutralizing Gas"
+        },
+        "verified": {
+          "abilities": [
+            "Levitate",
+            "Neutralizing Gas"
+          ],
+          "hidden": "Stench"
+        }
+      },
+      {
+        "dex": 181,
+        "name": "Ampharos",
+        "attached": {
+          "abilities": [
+            "Static"
+          ],
+          "hidden": "Mold Breaker"
+        },
+        "verified": {
+          "abilities": [
+            "Static"
+          ],
+          "hidden": "Plus"
+        }
+      },
+      {
+        "dex": 210,
+        "name": "Granbull",
+        "attached": {
+          "abilities": [
+            "Intimidate",
+            "Run Away"
+          ],
+          "hidden": "Rattled"
+        },
+        "verified": {
+          "abilities": [
+            "Intimidate",
+            "Quick Feet"
+          ],
+          "hidden": "Rattled"
+        }
+      },
+      {
+        "dex": 278,
+        "name": "Wingull",
+        "attached": {
+          "abilities": [
+            "Keen Eye"
+          ],
+          "hidden": "Rain Dish"
+        },
+        "verified": {
+          "abilities": [
+            "Hydration",
+            "Keen Eye"
+          ],
+          "hidden": "Rain Dish"
+        }
+      },
+      {
+        "dex": 279,
+        "name": "Pelipper",
+        "attached": {
+          "abilities": [
+            "Keen Eye"
+          ],
+          "hidden": "Rain Dish"
+        },
+        "verified": {
+          "abilities": [
+            "Drizzle",
+            "Keen Eye"
+          ],
+          "hidden": "Rain Dish"
+        }
+      },
+      {
+        "dex": 286,
+        "name": "Breloom",
+        "attached": {
+          "abilities": [
+            "Effect Spore",
+            "Poison Heal"
+          ],
+          "hidden": "Quick Feet"
+        },
+        "verified": {
+          "abilities": [
+            "Effect Spore",
+            "Poison Heal"
+          ],
+          "hidden": "Technician"
+        }
+      },
+      {
+        "dex": 323,
+        "name": "Camerupt",
+        "attached": {
+          "abilities": [
+            "Magma Armor",
+            "Solid Rock"
+          ],
+          "hidden": "Anger Shell"
+        },
+        "verified": {
+          "abilities": [
+            "Magma Armor",
+            "Solid Rock"
+          ],
+          "hidden": "Anger Point"
+        }
+      },
+      {
+        "dex": 393,
+        "name": "Piplup",
+        "attached": {
+          "abilities": [
+            "Torrent"
+          ],
+          "hidden": "Defiant"
+        },
+        "verified": {
+          "abilities": [
+            "Torrent"
+          ],
+          "hidden": "Competitive"
+        }
+      },
+      {
+        "dex": 394,
+        "name": "Prinplup",
+        "attached": {
+          "abilities": [
+            "Torrent"
+          ],
+          "hidden": "Defiant"
+        },
+        "verified": {
+          "abilities": [
+            "Torrent"
+          ],
+          "hidden": "Competitive"
+        }
+      },
+      {
+        "dex": 395,
+        "name": "Empoleon",
+        "attached": {
+          "abilities": [
+            "Torrent"
+          ],
+          "hidden": "Defiant"
+        },
+        "verified": {
+          "abilities": [
+            "Torrent"
+          ],
+          "hidden": "Competitive"
+        }
+      },
+      {
+        "dex": 400,
+        "name": "Bibarel",
+        "attached": {
+          "abilities": [
+            "Simple",
+            "Unaware"
+          ],
+          "hidden": "Moxie"
+        },
+        "verified": {
+          "abilities": [
+            "Simple",
+            "Unaware"
+          ],
+          "hidden": "Moody"
+        }
+      },
+      {
+        "dex": 475,
+        "name": "Gallade",
+        "attached": {
+          "abilities": [
+            "Steadfast"
+          ],
+          "hidden": "Justified"
+        },
+        "verified": {
+          "abilities": [
+            "Sharpness",
+            "Steadfast"
+          ],
+          "hidden": "Justified"
+        }
+      },
+      {
+        "dex": 524,
+        "name": "Roggenrola",
+        "attached": {
+          "abilities": [
+            "Sturdy"
+          ],
+          "hidden": "Sand Force"
+        },
+        "verified": {
+          "abilities": [
+            "Sturdy",
+            "Weak Armor"
+          ],
+          "hidden": "Sand Force"
+        }
+      },
+      {
+        "dex": 525,
+        "name": "Boldore",
+        "attached": {
+          "abilities": [
+            "Sturdy"
+          ],
+          "hidden": "Sand Force"
+        },
+        "verified": {
+          "abilities": [
+            "Sturdy",
+            "Weak Armor"
+          ],
+          "hidden": "Sand Force"
+        }
+      },
+      {
+        "dex": 543,
+        "name": "Venipede",
+        "attached": {
+          "abilities": [
+            "Poison Point",
+            "Swarm"
+          ],
+          "hidden": "Quick Feet"
+        },
+        "verified": {
+          "abilities": [
+            "Poison Point",
+            "Swarm"
+          ],
+          "hidden": "Speed Boost"
+        }
+      },
+      {
+        "dex": 544,
+        "name": "Whirlipede",
+        "attached": {
+          "abilities": [
+            "Poison Point",
+            "Swarm"
+          ],
+          "hidden": "Quick Feet"
+        },
+        "verified": {
+          "abilities": [
+            "Poison Point",
+            "Swarm"
+          ],
+          "hidden": "Speed Boost"
+        }
+      },
+      {
+        "dex": 545,
+        "name": "Scolipede",
+        "attached": {
+          "abilities": [
+            "Poison Point",
+            "Swarm"
+          ],
+          "hidden": "Quick Feet"
+        },
+        "verified": {
+          "abilities": [
+            "Poison Point",
+            "Swarm"
+          ],
+          "hidden": "Speed Boost"
+        }
+      },
+      {
+        "dex": 597,
+        "name": "Ferroseed",
+        "attached": {
+          "abilities": [
+            "Iron Barbs"
+          ],
+          "hidden": "Anticipation"
+        },
+        "verified": {
+          "abilities": [
+            "Iron Barbs"
+          ],
+          "hidden": null
+        }
+      },
+      {
+        "dex": 614,
+        "name": "Beartic",
+        "attached": {
+          "abilities": [
+            "Slush Rush",
+            "Snow Cloak"
+          ],
+          "hidden": "Rattled"
+        },
+        "verified": {
+          "abilities": [
+            "Slush Rush",
+            "Snow Cloak"
+          ],
+          "hidden": "Swift Swim"
+        }
+      },
+      {
+        "dex": 718,
+        "name": "Zygarde",
+        "attached": {
+          "abilities": [
+            "Aura Break"
+          ],
+          "hidden": "Power Construct"
+        },
+        "verified": {
+          "abilities": [
+            "Aura Break"
+          ],
+          "hidden": null
+        }
+      },
+      {
+        "dex": 719,
+        "name": "Diancie",
+        "attached": {
+          "abilities": [
+            "Clear Body"
+          ],
+          "hidden": "Magic Bounce"
+        },
+        "verified": {
+          "abilities": [
+            "Clear Body"
+          ],
+          "hidden": null
+        }
+      },
+      {
+        "dex": 832,
+        "name": "Dubwool",
+        "attached": {
+          "abilities": [
+            "Fluffy",
+            "Steam Engine"
+          ],
+          "hidden": "Bulletproof"
+        },
+        "verified": {
+          "abilities": [
+            "Fluffy",
+            "Steadfast"
+          ],
+          "hidden": "Bulletproof"
+        }
+      },
+      {
+        "dex": 838,
+        "name": "Carkol",
+        "attached": {
+          "abilities": [
+            "Heatproof",
+            "Steam Engine"
+          ],
+          "hidden": "Flash Fire"
+        },
+        "verified": {
+          "abilities": [
+            "Flame Body",
+            "Steam Engine"
+          ],
+          "hidden": "Flash Fire"
+        }
+      },
+      {
+        "dex": 839,
+        "name": "Coalossal",
+        "attached": {
+          "abilities": [
+            "Heatproof",
+            "Steam Engine"
+          ],
+          "hidden": "Flash Fire"
+        },
+        "verified": {
+          "abilities": [
+            "Flame Body",
+            "Steam Engine"
+          ],
+          "hidden": "Flash Fire"
+        }
+      },
+      {
+        "dex": 922,
+        "name": "Pawmo",
+        "attached": {
+          "abilities": [
+            "Natural Cure",
+            "Static"
+          ],
+          "hidden": "Iron Fist"
+        },
+        "verified": {
+          "abilities": [
+            "Natural Cure",
+            "Volt Absorb"
+          ],
+          "hidden": "Iron Fist"
+        }
+      },
+      {
+        "dex": 923,
+        "name": "Pawmot",
+        "attached": {
+          "abilities": [
+            "Natural Cure",
+            "Static"
+          ],
+          "hidden": "Iron Fist"
+        },
+        "verified": {
+          "abilities": [
+            "Natural Cure",
+            "Volt Absorb"
+          ],
+          "hidden": "Iron Fist"
+        }
+      },
+      {
+        "dex": 965,
+        "name": "Varoom",
+        "attached": {
+          "abilities": [
+            "Overcoat"
+          ],
+          "hidden": "Slush Rush"
+        },
+        "verified": {
+          "abilities": [
+            "Overcoat"
+          ],
+          "hidden": "Slow Start"
+        }
+      },
+      {
+        "dex": 974,
+        "name": "Cetoddle",
+        "attached": {
+          "abilities": [
+            "Thick Fat"
+          ],
+          "hidden": "Sheer Force"
+        },
+        "verified": {
+          "abilities": [
+            "Snow Cloak",
+            "Thick Fat"
+          ],
+          "hidden": "Sheer Force"
+        }
+      },
+      {
+        "dex": 975,
+        "name": "Cetitan",
+        "attached": {
+          "abilities": [
+            "Thick Fat"
+          ],
+          "hidden": "Slush Rush"
+        },
+        "verified": {
+          "abilities": [
+            "Slush Rush",
+            "Thick Fat"
+          ],
+          "hidden": "Sheer Force"
+        }
+      },
+      {
+        "dex": 1015,
+        "name": "Munkidori",
+        "attached": {
+          "abilities": [
+            "Toxic Chain"
+          ],
+          "hidden": "Guard Dog"
+        },
+        "verified": {
+          "abilities": [
+            "Toxic Chain"
+          ],
+          "hidden": "Frisk"
+        }
+      }
+    ],
+    "tmSheetPopulatedPokemon": 5,
+    "tmSheetMissingGames": [
+      "gs",
+      "dppt",
+      "bw",
+      "hgss",
+      "b2w2",
+      "xy",
+      "oras",
+      "sm",
+      "usum",
+      "swsh",
+      "lgpe",
+      "sv",
+      "bdsp",
+      "pla",
+      "plza",
+      "champions",
+      "home",
+      "unbound",
+      "radical_red",
+      "quetzal"
+    ],
+    "unverifiedGames": [
+      "unbound",
+      "radical_red",
+      "quetzal"
+    ]
+  }
+}

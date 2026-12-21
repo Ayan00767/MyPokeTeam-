@@ -1,0 +1,10773 @@
+{
+ "meta": {
+  "title": "Pokemon Battle Sheet",
+  "status": "PART 4 - all 1025 Pokemon with abilities (incl. hidden), berries (Gen 2-6), battle items incl. Mega Stones/Z-Crystals/plates/gems, HM lists, Gen 1 TMs, G-Max moves. TM lists for other games pending.",
+  "scope": "Battle items, berries, moves (TM/HM/G-Max), Pokemon names + abilities incl. hidden. No gym leaders.",
+  "notes": [
+   "Abilities reflect the current (Gen 9) ability list; Gen 1-2 games had no abilities, and hidden abilities exist from Gen 5.",
+   "Berries and items are listed once with the generation introduced rather than duplicated per game.",
+   "Written from memory; verify before competitive or hack use."
+  ]
+ },
+ "games": [
+  "Red/Blue/Yellow",
+  "Gold/Silver",
+  "Ruby/Sapphire/Emerald",
+  "FireRed/LeafGreen",
+  "Diamond/Pearl/Platinum",
+  "Black/White",
+  "HeartGold/SoulSilver",
+  "Black 2/White 2",
+  "X/Y",
+  "Omega Ruby/Alpha Sapphire",
+  "Sun/Moon",
+  "Ultra Sun/Ultra Moon",
+  "Sword/Shield",
+  "Let's Go Pikachu/Eevee",
+  "Scarlet/Violet",
+  "Brilliant Diamond/Shining Pearl",
+  "Legends: Arceus",
+  "Legends: Z-A",
+  "Pokemon Champions",
+  "Pokemon Home",
+  "Pokemon Unbound",
+  "Pokemon Radical Red",
+  "Pokemon Quetzal"
+ ],
+ "pokemon": [
+  {
+   "national_dex": 1,
+   "name": "Bulbasaur",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Chlorophyll"
+  },
+  {
+   "national_dex": 2,
+   "name": "Ivysaur",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Chlorophyll"
+  },
+  {
+   "national_dex": 3,
+   "name": "Venusaur",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Chlorophyll"
+  },
+  {
+   "national_dex": 4,
+   "name": "Charmander",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Solar Power"
+  },
+  {
+   "national_dex": 5,
+   "name": "Charmeleon",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Solar Power"
+  },
+  {
+   "national_dex": 6,
+   "name": "Charizard",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Solar Power"
+  },
+  {
+   "national_dex": 7,
+   "name": "Squirtle",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Rain Dish"
+  },
+  {
+   "national_dex": 8,
+   "name": "Wartortle",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Rain Dish"
+  },
+  {
+   "national_dex": 9,
+   "name": "Blastoise",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Rain Dish"
+  },
+  {
+   "national_dex": 10,
+   "name": "Caterpie",
+   "abilities": [
+    "Shield Dust"
+   ],
+   "hidden_ability": "Run Away"
+  },
+  {
+   "national_dex": 11,
+   "name": "Metapod",
+   "abilities": [
+    "Shed Skin"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 12,
+   "name": "Butterfree",
+   "abilities": [
+    "Compound Eyes"
+   ],
+   "hidden_ability": "Tinted Lens"
+  },
+  {
+   "national_dex": 13,
+   "name": "Weedle",
+   "abilities": [
+    "Shield Dust"
+   ],
+   "hidden_ability": "Run Away"
+  },
+  {
+   "national_dex": 14,
+   "name": "Kakuna",
+   "abilities": [
+    "Shed Skin"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 15,
+   "name": "Beedrill",
+   "abilities": [
+    "Swarm"
+   ],
+   "hidden_ability": "Sniper"
+  },
+  {
+   "national_dex": 16,
+   "name": "Pidgey",
+   "abilities": [
+    "Keen Eye",
+    "Tangled Feet"
+   ],
+   "hidden_ability": "Big Pecks"
+  },
+  {
+   "national_dex": 17,
+   "name": "Pidgeotto",
+   "abilities": [
+    "Keen Eye",
+    "Tangled Feet"
+   ],
+   "hidden_ability": "Big Pecks"
+  },
+  {
+   "national_dex": 18,
+   "name": "Pidgeot",
+   "abilities": [
+    "Keen Eye",
+    "Tangled Feet"
+   ],
+   "hidden_ability": "Big Pecks"
+  },
+  {
+   "national_dex": 19,
+   "name": "Rattata",
+   "abilities": [
+    "Run Away",
+    "Guts"
+   ],
+   "hidden_ability": "Hustle"
+  },
+  {
+   "national_dex": 20,
+   "name": "Raticate",
+   "abilities": [
+    "Run Away",
+    "Guts"
+   ],
+   "hidden_ability": "Hustle"
+  },
+  {
+   "national_dex": 21,
+   "name": "Spearow",
+   "abilities": [
+    "Keen Eye"
+   ],
+   "hidden_ability": "Sniper"
+  },
+  {
+   "national_dex": 22,
+   "name": "Fearow",
+   "abilities": [
+    "Keen Eye"
+   ],
+   "hidden_ability": "Sniper"
+  },
+  {
+   "national_dex": 23,
+   "name": "Ekans",
+   "abilities": [
+    "Intimidate",
+    "Shed Skin"
+   ],
+   "hidden_ability": "Unnerve"
+  },
+  {
+   "national_dex": 24,
+   "name": "Arbok",
+   "abilities": [
+    "Intimidate",
+    "Shed Skin"
+   ],
+   "hidden_ability": "Unnerve"
+  },
+  {
+   "national_dex": 25,
+   "name": "Pikachu",
+   "abilities": [
+    "Static"
+   ],
+   "hidden_ability": "Lightning Rod"
+  },
+  {
+   "national_dex": 26,
+   "name": "Raichu",
+   "abilities": [
+    "Static"
+   ],
+   "hidden_ability": "Lightning Rod"
+  },
+  {
+   "national_dex": 27,
+   "name": "Sandshrew",
+   "abilities": [
+    "Sand Veil"
+   ],
+   "hidden_ability": "Sand Rush"
+  },
+  {
+   "national_dex": 28,
+   "name": "Sandslash",
+   "abilities": [
+    "Sand Veil"
+   ],
+   "hidden_ability": "Sand Rush"
+  },
+  {
+   "national_dex": 29,
+   "name": "Nidoran-F",
+   "abilities": [
+    "Poison Point",
+    "Rivalry"
+   ],
+   "hidden_ability": "Hustle"
+  },
+  {
+   "national_dex": 30,
+   "name": "Nidorina",
+   "abilities": [
+    "Poison Point",
+    "Rivalry"
+   ],
+   "hidden_ability": "Hustle"
+  },
+  {
+   "national_dex": 31,
+   "name": "Nidoqueen",
+   "abilities": [
+    "Poison Point",
+    "Rivalry"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 32,
+   "name": "Nidoran-M",
+   "abilities": [
+    "Poison Point",
+    "Rivalry"
+   ],
+   "hidden_ability": "Hustle"
+  },
+  {
+   "national_dex": 33,
+   "name": "Nidorino",
+   "abilities": [
+    "Poison Point",
+    "Rivalry"
+   ],
+   "hidden_ability": "Hustle"
+  },
+  {
+   "national_dex": 34,
+   "name": "Nidoking",
+   "abilities": [
+    "Poison Point",
+    "Rivalry"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 35,
+   "name": "Clefairy",
+   "abilities": [
+    "Cute Charm",
+    "Magic Guard"
+   ],
+   "hidden_ability": "Friend Guard"
+  },
+  {
+   "national_dex": 36,
+   "name": "Clefable",
+   "abilities": [
+    "Cute Charm",
+    "Magic Guard"
+   ],
+   "hidden_ability": "Unaware"
+  },
+  {
+   "national_dex": 37,
+   "name": "Vulpix",
+   "abilities": [
+    "Flash Fire"
+   ],
+   "hidden_ability": "Drought"
+  },
+  {
+   "national_dex": 38,
+   "name": "Ninetales",
+   "abilities": [
+    "Flash Fire"
+   ],
+   "hidden_ability": "Drought"
+  },
+  {
+   "national_dex": 39,
+   "name": "Jigglypuff",
+   "abilities": [
+    "Cute Charm",
+    "Competitive"
+   ],
+   "hidden_ability": "Friend Guard"
+  },
+  {
+   "national_dex": 40,
+   "name": "Wigglytuff",
+   "abilities": [
+    "Cute Charm",
+    "Competitive"
+   ],
+   "hidden_ability": "Frisk"
+  },
+  {
+   "national_dex": 41,
+   "name": "Zubat",
+   "abilities": [
+    "Inner Focus"
+   ],
+   "hidden_ability": "Infiltrator"
+  },
+  {
+   "national_dex": 42,
+   "name": "Golbat",
+   "abilities": [
+    "Inner Focus"
+   ],
+   "hidden_ability": "Infiltrator"
+  },
+  {
+   "national_dex": 43,
+   "name": "Oddish",
+   "abilities": [
+    "Chlorophyll"
+   ],
+   "hidden_ability": "Run Away"
+  },
+  {
+   "national_dex": 44,
+   "name": "Gloom",
+   "abilities": [
+    "Chlorophyll"
+   ],
+   "hidden_ability": "Stench"
+  },
+  {
+   "national_dex": 45,
+   "name": "Vileplume",
+   "abilities": [
+    "Chlorophyll"
+   ],
+   "hidden_ability": "Effect Spore"
+  },
+  {
+   "national_dex": 46,
+   "name": "Paras",
+   "abilities": [
+    "Effect Spore",
+    "Dry Skin"
+   ],
+   "hidden_ability": "Damp"
+  },
+  {
+   "national_dex": 47,
+   "name": "Parasect",
+   "abilities": [
+    "Effect Spore",
+    "Dry Skin"
+   ],
+   "hidden_ability": "Damp"
+  },
+  {
+   "national_dex": 48,
+   "name": "Venonat",
+   "abilities": [
+    "Compound Eyes",
+    "Tinted Lens"
+   ],
+   "hidden_ability": "Run Away"
+  },
+  {
+   "national_dex": 49,
+   "name": "Venomoth",
+   "abilities": [
+    "Shield Dust",
+    "Tinted Lens"
+   ],
+   "hidden_ability": "Wonder Skin"
+  },
+  {
+   "national_dex": 50,
+   "name": "Diglett",
+   "abilities": [
+    "Sand Veil",
+    "Arena Trap"
+   ],
+   "hidden_ability": "Sand Force"
+  },
+  {
+   "national_dex": 51,
+   "name": "Dugtrio",
+   "abilities": [
+    "Sand Veil",
+    "Arena Trap"
+   ],
+   "hidden_ability": "Sand Force"
+  },
+  {
+   "national_dex": 52,
+   "name": "Meowth",
+   "abilities": [
+    "Pickup",
+    "Technician"
+   ],
+   "hidden_ability": "Unnerve"
+  },
+  {
+   "national_dex": 53,
+   "name": "Persian",
+   "abilities": [
+    "Limber",
+    "Technician"
+   ],
+   "hidden_ability": "Unnerve"
+  },
+  {
+   "national_dex": 54,
+   "name": "Psyduck",
+   "abilities": [
+    "Damp",
+    "Cloud Nine"
+   ],
+   "hidden_ability": "Swift Swim"
+  },
+  {
+   "national_dex": 55,
+   "name": "Golduck",
+   "abilities": [
+    "Damp",
+    "Cloud Nine"
+   ],
+   "hidden_ability": "Swift Swim"
+  },
+  {
+   "national_dex": 56,
+   "name": "Mankey",
+   "abilities": [
+    "Vital Spirit",
+    "Anger Point"
+   ],
+   "hidden_ability": "Defiant"
+  },
+  {
+   "national_dex": 57,
+   "name": "Primeape",
+   "abilities": [
+    "Vital Spirit",
+    "Anger Point"
+   ],
+   "hidden_ability": "Defiant"
+  },
+  {
+   "national_dex": 58,
+   "name": "Growlithe",
+   "abilities": [
+    "Intimidate",
+    "Flash Fire"
+   ],
+   "hidden_ability": "Justified"
+  },
+  {
+   "national_dex": 59,
+   "name": "Arcanine",
+   "abilities": [
+    "Intimidate",
+    "Flash Fire"
+   ],
+   "hidden_ability": "Justified"
+  },
+  {
+   "national_dex": 60,
+   "name": "Poliwag",
+   "abilities": [
+    "Water Absorb",
+    "Damp"
+   ],
+   "hidden_ability": "Swift Swim"
+  },
+  {
+   "national_dex": 61,
+   "name": "Poliwhirl",
+   "abilities": [
+    "Water Absorb",
+    "Damp"
+   ],
+   "hidden_ability": "Swift Swim"
+  },
+  {
+   "national_dex": 62,
+   "name": "Poliwrath",
+   "abilities": [
+    "Water Absorb",
+    "Damp"
+   ],
+   "hidden_ability": "Swift Swim"
+  },
+  {
+   "national_dex": 63,
+   "name": "Abra",
+   "abilities": [
+    "Synchronize",
+    "Inner Focus"
+   ],
+   "hidden_ability": "Magic Guard"
+  },
+  {
+   "national_dex": 64,
+   "name": "Kadabra",
+   "abilities": [
+    "Synchronize",
+    "Inner Focus"
+   ],
+   "hidden_ability": "Magic Guard"
+  },
+  {
+   "national_dex": 65,
+   "name": "Alakazam",
+   "abilities": [
+    "Synchronize",
+    "Inner Focus"
+   ],
+   "hidden_ability": "Magic Guard"
+  },
+  {
+   "national_dex": 66,
+   "name": "Machop",
+   "abilities": [
+    "Guts",
+    "No Guard"
+   ],
+   "hidden_ability": "Steadfast"
+  },
+  {
+   "national_dex": 67,
+   "name": "Machoke",
+   "abilities": [
+    "Guts",
+    "No Guard"
+   ],
+   "hidden_ability": "Steadfast"
+  },
+  {
+   "national_dex": 68,
+   "name": "Machamp",
+   "abilities": [
+    "Guts",
+    "No Guard"
+   ],
+   "hidden_ability": "Steadfast"
+  },
+  {
+   "national_dex": 69,
+   "name": "Bellsprout",
+   "abilities": [
+    "Chlorophyll"
+   ],
+   "hidden_ability": "Gluttony"
+  },
+  {
+   "national_dex": 70,
+   "name": "Weepinbell",
+   "abilities": [
+    "Chlorophyll"
+   ],
+   "hidden_ability": "Gluttony"
+  },
+  {
+   "national_dex": 71,
+   "name": "Victreebel",
+   "abilities": [
+    "Chlorophyll"
+   ],
+   "hidden_ability": "Gluttony"
+  },
+  {
+   "national_dex": 72,
+   "name": "Tentacool",
+   "abilities": [
+    "Clear Body",
+    "Liquid Ooze"
+   ],
+   "hidden_ability": "Rain Dish"
+  },
+  {
+   "national_dex": 73,
+   "name": "Tentacruel",
+   "abilities": [
+    "Clear Body",
+    "Liquid Ooze"
+   ],
+   "hidden_ability": "Rain Dish"
+  },
+  {
+   "national_dex": 74,
+   "name": "Geodude",
+   "abilities": [
+    "Rock Head",
+    "Sturdy"
+   ],
+   "hidden_ability": "Sand Veil"
+  },
+  {
+   "national_dex": 75,
+   "name": "Graveler",
+   "abilities": [
+    "Rock Head",
+    "Sturdy"
+   ],
+   "hidden_ability": "Sand Veil"
+  },
+  {
+   "national_dex": 76,
+   "name": "Golem",
+   "abilities": [
+    "Rock Head",
+    "Sturdy"
+   ],
+   "hidden_ability": "Sand Veil"
+  },
+  {
+   "national_dex": 77,
+   "name": "Ponyta",
+   "abilities": [
+    "Run Away",
+    "Flash Fire"
+   ],
+   "hidden_ability": "Flame Body"
+  },
+  {
+   "national_dex": 78,
+   "name": "Rapidash",
+   "abilities": [
+    "Run Away",
+    "Flash Fire"
+   ],
+   "hidden_ability": "Flame Body"
+  },
+  {
+   "national_dex": 79,
+   "name": "Slowpoke",
+   "abilities": [
+    "Oblivious",
+    "Own Tempo"
+   ],
+   "hidden_ability": "Regenerator"
+  },
+  {
+   "national_dex": 80,
+   "name": "Slowbro",
+   "abilities": [
+    "Oblivious",
+    "Own Tempo"
+   ],
+   "hidden_ability": "Regenerator"
+  },
+  {
+   "national_dex": 81,
+   "name": "Magnemite",
+   "abilities": [
+    "Magnet Pull",
+    "Sturdy"
+   ],
+   "hidden_ability": "Analytic"
+  },
+  {
+   "national_dex": 82,
+   "name": "Magneton",
+   "abilities": [
+    "Magnet Pull",
+    "Sturdy"
+   ],
+   "hidden_ability": "Analytic"
+  },
+  {
+   "national_dex": 83,
+   "name": "Farfetch'd",
+   "abilities": [
+    "Keen Eye",
+    "Inner Focus"
+   ],
+   "hidden_ability": "Defiant"
+  },
+  {
+   "national_dex": 84,
+   "name": "Doduo",
+   "abilities": [
+    "Run Away",
+    "Early Bird"
+   ],
+   "hidden_ability": "Tangled Feet"
+  },
+  {
+   "national_dex": 85,
+   "name": "Dodrio",
+   "abilities": [
+    "Run Away",
+    "Early Bird"
+   ],
+   "hidden_ability": "Tangled Feet"
+  },
+  {
+   "national_dex": 86,
+   "name": "Seel",
+   "abilities": [
+    "Thick Fat",
+    "Hydration"
+   ],
+   "hidden_ability": "Ice Body"
+  },
+  {
+   "national_dex": 87,
+   "name": "Dewgong",
+   "abilities": [
+    "Thick Fat",
+    "Hydration"
+   ],
+   "hidden_ability": "Ice Body"
+  },
+  {
+   "national_dex": 88,
+   "name": "Grimer",
+   "abilities": [
+    "Stench",
+    "Sticky Hold"
+   ],
+   "hidden_ability": "Poison Touch"
+  },
+  {
+   "national_dex": 89,
+   "name": "Muk",
+   "abilities": [
+    "Stench",
+    "Sticky Hold"
+   ],
+   "hidden_ability": "Poison Touch"
+  },
+  {
+   "national_dex": 90,
+   "name": "Shellder",
+   "abilities": [
+    "Shell Armor",
+    "Skill Link"
+   ],
+   "hidden_ability": "Overcoat"
+  },
+  {
+   "national_dex": 91,
+   "name": "Cloyster",
+   "abilities": [
+    "Shell Armor",
+    "Skill Link"
+   ],
+   "hidden_ability": "Overcoat"
+  },
+  {
+   "national_dex": 92,
+   "name": "Gastly",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 93,
+   "name": "Haunter",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 94,
+   "name": "Gengar",
+   "abilities": [
+    "Cursed Body"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 95,
+   "name": "Onix",
+   "abilities": [
+    "Rock Head",
+    "Sturdy"
+   ],
+   "hidden_ability": "Weak Armor"
+  },
+  {
+   "national_dex": 96,
+   "name": "Drowzee",
+   "abilities": [
+    "Insomnia",
+    "Forewarn"
+   ],
+   "hidden_ability": "Inner Focus"
+  },
+  {
+   "national_dex": 97,
+   "name": "Hypno",
+   "abilities": [
+    "Insomnia",
+    "Forewarn"
+   ],
+   "hidden_ability": "Inner Focus"
+  },
+  {
+   "national_dex": 98,
+   "name": "Krabby",
+   "abilities": [
+    "Hyper Cutter",
+    "Shell Armor"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 99,
+   "name": "Kingler",
+   "abilities": [
+    "Hyper Cutter",
+    "Shell Armor"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 100,
+   "name": "Voltorb",
+   "abilities": [
+    "Soundproof",
+    "Static"
+   ],
+   "hidden_ability": "Aftermath"
+  },
+  {
+   "national_dex": 101,
+   "name": "Electrode",
+   "abilities": [
+    "Soundproof",
+    "Static"
+   ],
+   "hidden_ability": "Aftermath"
+  },
+  {
+   "national_dex": 102,
+   "name": "Exeggcute",
+   "abilities": [
+    "Chlorophyll"
+   ],
+   "hidden_ability": "Harvest"
+  },
+  {
+   "national_dex": 103,
+   "name": "Exeggutor",
+   "abilities": [
+    "Chlorophyll"
+   ],
+   "hidden_ability": "Harvest"
+  },
+  {
+   "national_dex": 104,
+   "name": "Cubone",
+   "abilities": [
+    "Rock Head",
+    "Lightning Rod"
+   ],
+   "hidden_ability": "Battle Armor"
+  },
+  {
+   "national_dex": 105,
+   "name": "Marowak",
+   "abilities": [
+    "Rock Head",
+    "Lightning Rod"
+   ],
+   "hidden_ability": "Battle Armor"
+  },
+  {
+   "national_dex": 106,
+   "name": "Hitmonlee",
+   "abilities": [
+    "Limber",
+    "Reckless"
+   ],
+   "hidden_ability": "Unburden"
+  },
+  {
+   "national_dex": 107,
+   "name": "Hitmonchan",
+   "abilities": [
+    "Keen Eye",
+    "Iron Fist"
+   ],
+   "hidden_ability": "Inner Focus"
+  },
+  {
+   "national_dex": 108,
+   "name": "Lickitung",
+   "abilities": [
+    "Own Tempo",
+    "Oblivious"
+   ],
+   "hidden_ability": "Cloud Nine"
+  },
+  {
+   "national_dex": 109,
+   "name": "Koffing",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": "Neutralizing Gas"
+  },
+  {
+   "national_dex": 110,
+   "name": "Weezing",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": "Neutralizing Gas"
+  },
+  {
+   "national_dex": 111,
+   "name": "Rhyhorn",
+   "abilities": [
+    "Lightning Rod",
+    "Rock Head"
+   ],
+   "hidden_ability": "Reckless"
+  },
+  {
+   "national_dex": 112,
+   "name": "Rhydon",
+   "abilities": [
+    "Lightning Rod",
+    "Rock Head"
+   ],
+   "hidden_ability": "Reckless"
+  },
+  {
+   "national_dex": 113,
+   "name": "Chansey",
+   "abilities": [
+    "Natural Cure",
+    "Serene Grace"
+   ],
+   "hidden_ability": "Healer"
+  },
+  {
+   "national_dex": 114,
+   "name": "Tangela",
+   "abilities": [
+    "Chlorophyll",
+    "Leaf Guard"
+   ],
+   "hidden_ability": "Regenerator"
+  },
+  {
+   "national_dex": 115,
+   "name": "Kangaskhan",
+   "abilities": [
+    "Early Bird",
+    "Scrappy"
+   ],
+   "hidden_ability": "Inner Focus"
+  },
+  {
+   "national_dex": 116,
+   "name": "Horsea",
+   "abilities": [
+    "Swift Swim",
+    "Sniper"
+   ],
+   "hidden_ability": "Damp"
+  },
+  {
+   "national_dex": 117,
+   "name": "Seadra",
+   "abilities": [
+    "Poison Point",
+    "Sniper"
+   ],
+   "hidden_ability": "Damp"
+  },
+  {
+   "national_dex": 118,
+   "name": "Goldeen",
+   "abilities": [
+    "Swift Swim",
+    "Water Veil"
+   ],
+   "hidden_ability": "Lightning Rod"
+  },
+  {
+   "national_dex": 119,
+   "name": "Seaking",
+   "abilities": [
+    "Swift Swim",
+    "Water Veil"
+   ],
+   "hidden_ability": "Lightning Rod"
+  },
+  {
+   "national_dex": 120,
+   "name": "Staryu",
+   "abilities": [
+    "Illuminate",
+    "Natural Cure"
+   ],
+   "hidden_ability": "Analytic"
+  },
+  {
+   "national_dex": 121,
+   "name": "Starmie",
+   "abilities": [
+    "Illuminate",
+    "Natural Cure"
+   ],
+   "hidden_ability": "Analytic"
+  },
+  {
+   "national_dex": 122,
+   "name": "Mr. Mime",
+   "abilities": [
+    "Soundproof",
+    "Filter"
+   ],
+   "hidden_ability": "Technician"
+  },
+  {
+   "national_dex": 123,
+   "name": "Scyther",
+   "abilities": [
+    "Swarm",
+    "Technician"
+   ],
+   "hidden_ability": "Steadfast"
+  },
+  {
+   "national_dex": 124,
+   "name": "Jynx",
+   "abilities": [
+    "Oblivious",
+    "Forewarn"
+   ],
+   "hidden_ability": "Dry Skin"
+  },
+  {
+   "national_dex": 125,
+   "name": "Electabuzz",
+   "abilities": [
+    "Static"
+   ],
+   "hidden_ability": "Vital Spirit"
+  },
+  {
+   "national_dex": 126,
+   "name": "Magmar",
+   "abilities": [
+    "Flame Body"
+   ],
+   "hidden_ability": "Vital Spirit"
+  },
+  {
+   "national_dex": 127,
+   "name": "Pinsir",
+   "abilities": [
+    "Hyper Cutter",
+    "Mold Breaker"
+   ],
+   "hidden_ability": "Moxie"
+  },
+  {
+   "national_dex": 128,
+   "name": "Tauros",
+   "abilities": [
+    "Intimidate",
+    "Anger Point"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 129,
+   "name": "Magikarp",
+   "abilities": [
+    "Swift Swim"
+   ],
+   "hidden_ability": "Rattled"
+  },
+  {
+   "national_dex": 130,
+   "name": "Gyarados",
+   "abilities": [
+    "Intimidate"
+   ],
+   "hidden_ability": "Moxie"
+  },
+  {
+   "national_dex": 131,
+   "name": "Lapras",
+   "abilities": [
+    "Water Absorb",
+    "Shell Armor"
+   ],
+   "hidden_ability": "Hydration"
+  },
+  {
+   "national_dex": 132,
+   "name": "Ditto",
+   "abilities": [
+    "Limber"
+   ],
+   "hidden_ability": "Imposter"
+  },
+  {
+   "national_dex": 133,
+   "name": "Eevee",
+   "abilities": [
+    "Run Away",
+    "Adaptability"
+   ],
+   "hidden_ability": "Anticipation"
+  },
+  {
+   "national_dex": 134,
+   "name": "Vaporeon",
+   "abilities": [
+    "Water Absorb"
+   ],
+   "hidden_ability": "Hydration"
+  },
+  {
+   "national_dex": 135,
+   "name": "Jolteon",
+   "abilities": [
+    "Volt Absorb"
+   ],
+   "hidden_ability": "Quick Feet"
+  },
+  {
+   "national_dex": 136,
+   "name": "Flareon",
+   "abilities": [
+    "Flash Fire"
+   ],
+   "hidden_ability": "Guts"
+  },
+  {
+   "national_dex": 137,
+   "name": "Porygon",
+   "abilities": [
+    "Trace",
+    "Download"
+   ],
+   "hidden_ability": "Analytic"
+  },
+  {
+   "national_dex": 138,
+   "name": "Omanyte",
+   "abilities": [
+    "Swift Swim",
+    "Shell Armor"
+   ],
+   "hidden_ability": "Weak Armor"
+  },
+  {
+   "national_dex": 139,
+   "name": "Omastar",
+   "abilities": [
+    "Swift Swim",
+    "Shell Armor"
+   ],
+   "hidden_ability": "Weak Armor"
+  },
+  {
+   "national_dex": 140,
+   "name": "Kabuto",
+   "abilities": [
+    "Swift Swim",
+    "Battle Armor"
+   ],
+   "hidden_ability": "Weak Armor"
+  },
+  {
+   "national_dex": 141,
+   "name": "Kabutops",
+   "abilities": [
+    "Swift Swim",
+    "Battle Armor"
+   ],
+   "hidden_ability": "Weak Armor"
+  },
+  {
+   "national_dex": 142,
+   "name": "Aerodactyl",
+   "abilities": [
+    "Rock Head",
+    "Pressure"
+   ],
+   "hidden_ability": "Unnerve"
+  },
+  {
+   "national_dex": 143,
+   "name": "Snorlax",
+   "abilities": [
+    "Immunity",
+    "Thick Fat"
+   ],
+   "hidden_ability": "Gluttony"
+  },
+  {
+   "national_dex": 144,
+   "name": "Articuno",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": "Snow Cloak"
+  },
+  {
+   "national_dex": 145,
+   "name": "Zapdos",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": "Static"
+  },
+  {
+   "national_dex": 146,
+   "name": "Moltres",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": "Flame Body"
+  },
+  {
+   "national_dex": 147,
+   "name": "Dratini",
+   "abilities": [
+    "Shed Skin"
+   ],
+   "hidden_ability": "Marvel Scale"
+  },
+  {
+   "national_dex": 148,
+   "name": "Dragonair",
+   "abilities": [
+    "Shed Skin"
+   ],
+   "hidden_ability": "Marvel Scale"
+  },
+  {
+   "national_dex": 149,
+   "name": "Dragonite",
+   "abilities": [
+    "Inner Focus"
+   ],
+   "hidden_ability": "Multiscale"
+  },
+  {
+   "national_dex": 150,
+   "name": "Mewtwo",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": "Unnerve"
+  },
+  {
+   "national_dex": 151,
+   "name": "Mew",
+   "abilities": [
+    "Synchronize"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 152,
+   "name": "Chikorita",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Leaf Guard"
+  },
+  {
+   "national_dex": 153,
+   "name": "Bayleef",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Leaf Guard"
+  },
+  {
+   "national_dex": 154,
+   "name": "Meganium",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Leaf Guard"
+  },
+  {
+   "national_dex": 155,
+   "name": "Cyndaquil",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Flash Fire"
+  },
+  {
+   "national_dex": 156,
+   "name": "Quilava",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Flash Fire"
+  },
+  {
+   "national_dex": 157,
+   "name": "Typhlosion",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Flash Fire"
+  },
+  {
+   "national_dex": 158,
+   "name": "Totodile",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 159,
+   "name": "Croconaw",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 160,
+   "name": "Feraligatr",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 161,
+   "name": "Sentret",
+   "abilities": [
+    "Run Away",
+    "Keen Eye"
+   ],
+   "hidden_ability": "Frisk"
+  },
+  {
+   "national_dex": 162,
+   "name": "Furret",
+   "abilities": [
+    "Run Away",
+    "Keen Eye"
+   ],
+   "hidden_ability": "Frisk"
+  },
+  {
+   "national_dex": 163,
+   "name": "Hoothoot",
+   "abilities": [
+    "Insomnia",
+    "Keen Eye"
+   ],
+   "hidden_ability": "Tinted Lens"
+  },
+  {
+   "national_dex": 164,
+   "name": "Noctowl",
+   "abilities": [
+    "Insomnia",
+    "Keen Eye"
+   ],
+   "hidden_ability": "Tinted Lens"
+  },
+  {
+   "national_dex": 165,
+   "name": "Ledyba",
+   "abilities": [
+    "Swarm",
+    "Early Bird"
+   ],
+   "hidden_ability": "Rattled"
+  },
+  {
+   "national_dex": 166,
+   "name": "Ledian",
+   "abilities": [
+    "Swarm",
+    "Early Bird"
+   ],
+   "hidden_ability": "Iron Fist"
+  },
+  {
+   "national_dex": 167,
+   "name": "Spinarak",
+   "abilities": [
+    "Swarm",
+    "Insomnia"
+   ],
+   "hidden_ability": "Sniper"
+  },
+  {
+   "national_dex": 168,
+   "name": "Ariados",
+   "abilities": [
+    "Swarm",
+    "Insomnia"
+   ],
+   "hidden_ability": "Sniper"
+  },
+  {
+   "national_dex": 169,
+   "name": "Crobat",
+   "abilities": [
+    "Inner Focus"
+   ],
+   "hidden_ability": "Infiltrator"
+  },
+  {
+   "national_dex": 170,
+   "name": "Chinchou",
+   "abilities": [
+    "Volt Absorb",
+    "Illuminate"
+   ],
+   "hidden_ability": "Water Absorb"
+  },
+  {
+   "national_dex": 171,
+   "name": "Lanturn",
+   "abilities": [
+    "Volt Absorb",
+    "Illuminate"
+   ],
+   "hidden_ability": "Water Absorb"
+  },
+  {
+   "national_dex": 172,
+   "name": "Pichu",
+   "abilities": [
+    "Static"
+   ],
+   "hidden_ability": "Lightning Rod"
+  },
+  {
+   "national_dex": 173,
+   "name": "Cleffa",
+   "abilities": [
+    "Cute Charm",
+    "Magic Guard"
+   ],
+   "hidden_ability": "Friend Guard"
+  },
+  {
+   "national_dex": 174,
+   "name": "Igglybuff",
+   "abilities": [
+    "Cute Charm",
+    "Competitive"
+   ],
+   "hidden_ability": "Friend Guard"
+  },
+  {
+   "national_dex": 175,
+   "name": "Togepi",
+   "abilities": [
+    "Hustle",
+    "Serene Grace"
+   ],
+   "hidden_ability": "Super Luck"
+  },
+  {
+   "national_dex": 176,
+   "name": "Togetic",
+   "abilities": [
+    "Hustle",
+    "Serene Grace"
+   ],
+   "hidden_ability": "Super Luck"
+  },
+  {
+   "national_dex": 177,
+   "name": "Natu",
+   "abilities": [
+    "Synchronize",
+    "Early Bird"
+   ],
+   "hidden_ability": "Magic Bounce"
+  },
+  {
+   "national_dex": 178,
+   "name": "Xatu",
+   "abilities": [
+    "Synchronize",
+    "Early Bird"
+   ],
+   "hidden_ability": "Magic Bounce"
+  },
+  {
+   "national_dex": 179,
+   "name": "Mareep",
+   "abilities": [
+    "Static"
+   ],
+   "hidden_ability": "Plus"
+  },
+  {
+   "national_dex": 180,
+   "name": "Flaaffy",
+   "abilities": [
+    "Static"
+   ],
+   "hidden_ability": "Plus"
+  },
+  {
+   "national_dex": 181,
+   "name": "Ampharos",
+   "abilities": [
+    "Static"
+   ],
+   "hidden_ability": "Mold Breaker"
+  },
+  {
+   "national_dex": 182,
+   "name": "Bellossom",
+   "abilities": [
+    "Chlorophyll"
+   ],
+   "hidden_ability": "Healer"
+  },
+  {
+   "national_dex": 183,
+   "name": "Marill",
+   "abilities": [
+    "Thick Fat",
+    "Huge Power"
+   ],
+   "hidden_ability": "Sap Sipper"
+  },
+  {
+   "national_dex": 184,
+   "name": "Azumarill",
+   "abilities": [
+    "Thick Fat",
+    "Huge Power"
+   ],
+   "hidden_ability": "Sap Sipper"
+  },
+  {
+   "national_dex": 185,
+   "name": "Sudowoodo",
+   "abilities": [
+    "Sturdy",
+    "Rock Head"
+   ],
+   "hidden_ability": "Rattled"
+  },
+  {
+   "national_dex": 186,
+   "name": "Politoed",
+   "abilities": [
+    "Water Absorb",
+    "Damp"
+   ],
+   "hidden_ability": "Drizzle"
+  },
+  {
+   "national_dex": 187,
+   "name": "Hoppip",
+   "abilities": [
+    "Chlorophyll",
+    "Leaf Guard"
+   ],
+   "hidden_ability": "Infiltrator"
+  },
+  {
+   "national_dex": 188,
+   "name": "Skiploom",
+   "abilities": [
+    "Chlorophyll",
+    "Leaf Guard"
+   ],
+   "hidden_ability": "Infiltrator"
+  },
+  {
+   "national_dex": 189,
+   "name": "Jumpluff",
+   "abilities": [
+    "Chlorophyll",
+    "Leaf Guard"
+   ],
+   "hidden_ability": "Infiltrator"
+  },
+  {
+   "national_dex": 190,
+   "name": "Aipom",
+   "abilities": [
+    "Run Away",
+    "Pickup"
+   ],
+   "hidden_ability": "Skill Link"
+  },
+  {
+   "national_dex": 191,
+   "name": "Sunkern",
+   "abilities": [
+    "Chlorophyll",
+    "Solar Power"
+   ],
+   "hidden_ability": "Early Bird"
+  },
+  {
+   "national_dex": 192,
+   "name": "Sunflora",
+   "abilities": [
+    "Chlorophyll",
+    "Solar Power"
+   ],
+   "hidden_ability": "Early Bird"
+  },
+  {
+   "national_dex": 193,
+   "name": "Yanma",
+   "abilities": [
+    "Speed Boost",
+    "Compound Eyes"
+   ],
+   "hidden_ability": "Frisk"
+  },
+  {
+   "national_dex": 194,
+   "name": "Wooper",
+   "abilities": [
+    "Damp",
+    "Water Absorb"
+   ],
+   "hidden_ability": "Unaware"
+  },
+  {
+   "national_dex": 195,
+   "name": "Quagsire",
+   "abilities": [
+    "Damp",
+    "Water Absorb"
+   ],
+   "hidden_ability": "Unaware"
+  },
+  {
+   "national_dex": 196,
+   "name": "Espeon",
+   "abilities": [
+    "Synchronize"
+   ],
+   "hidden_ability": "Magic Bounce"
+  },
+  {
+   "national_dex": 197,
+   "name": "Umbreon",
+   "abilities": [
+    "Synchronize"
+   ],
+   "hidden_ability": "Inner Focus"
+  },
+  {
+   "national_dex": 198,
+   "name": "Murkrow",
+   "abilities": [
+    "Insomnia",
+    "Super Luck"
+   ],
+   "hidden_ability": "Prankster"
+  },
+  {
+   "national_dex": 199,
+   "name": "Slowking",
+   "abilities": [
+    "Oblivious",
+    "Own Tempo"
+   ],
+   "hidden_ability": "Regenerator"
+  },
+  {
+   "national_dex": 200,
+   "name": "Misdreavus",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 201,
+   "name": "Unown",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 202,
+   "name": "Wobbuffet",
+   "abilities": [
+    "Shadow Tag"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 203,
+   "name": "Girafarig",
+   "abilities": [
+    "Inner Focus",
+    "Early Bird"
+   ],
+   "hidden_ability": "Sap Sipper"
+  },
+  {
+   "national_dex": 204,
+   "name": "Pineco",
+   "abilities": [
+    "Sturdy"
+   ],
+   "hidden_ability": "Overcoat"
+  },
+  {
+   "national_dex": 205,
+   "name": "Forretress",
+   "abilities": [
+    "Sturdy"
+   ],
+   "hidden_ability": "Overcoat"
+  },
+  {
+   "national_dex": 206,
+   "name": "Dunsparce",
+   "abilities": [
+    "Serene Grace",
+    "Run Away"
+   ],
+   "hidden_ability": "Rattled"
+  },
+  {
+   "national_dex": 207,
+   "name": "Gligar",
+   "abilities": [
+    "Hyper Cutter",
+    "Sand Veil"
+   ],
+   "hidden_ability": "Immunity"
+  },
+  {
+   "national_dex": 208,
+   "name": "Steelix",
+   "abilities": [
+    "Rock Head",
+    "Sturdy"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 209,
+   "name": "Snubbull",
+   "abilities": [
+    "Intimidate",
+    "Run Away"
+   ],
+   "hidden_ability": "Rattled"
+  },
+  {
+   "national_dex": 210,
+   "name": "Granbull",
+   "abilities": [
+    "Intimidate",
+    "Run Away"
+   ],
+   "hidden_ability": "Rattled"
+  },
+  {
+   "national_dex": 211,
+   "name": "Qwilfish",
+   "abilities": [
+    "Poison Point",
+    "Swift Swim"
+   ],
+   "hidden_ability": "Intimidate"
+  },
+  {
+   "national_dex": 212,
+   "name": "Scizor",
+   "abilities": [
+    "Swarm",
+    "Technician"
+   ],
+   "hidden_ability": "Light Metal"
+  },
+  {
+   "national_dex": 213,
+   "name": "Shuckle",
+   "abilities": [
+    "Sturdy",
+    "Gluttony"
+   ],
+   "hidden_ability": "Contrary"
+  },
+  {
+   "national_dex": 214,
+   "name": "Heracross",
+   "abilities": [
+    "Swarm",
+    "Guts"
+   ],
+   "hidden_ability": "Moxie"
+  },
+  {
+   "national_dex": 215,
+   "name": "Sneasel",
+   "abilities": [
+    "Inner Focus",
+    "Keen Eye"
+   ],
+   "hidden_ability": "Pickpocket"
+  },
+  {
+   "national_dex": 216,
+   "name": "Teddiursa",
+   "abilities": [
+    "Pickup",
+    "Quick Feet"
+   ],
+   "hidden_ability": "Honey Gather"
+  },
+  {
+   "national_dex": 217,
+   "name": "Ursaring",
+   "abilities": [
+    "Guts",
+    "Quick Feet"
+   ],
+   "hidden_ability": "Unnerve"
+  },
+  {
+   "national_dex": 218,
+   "name": "Slugma",
+   "abilities": [
+    "Magma Armor",
+    "Flame Body"
+   ],
+   "hidden_ability": "Weak Armor"
+  },
+  {
+   "national_dex": 219,
+   "name": "Magcargo",
+   "abilities": [
+    "Magma Armor",
+    "Flame Body"
+   ],
+   "hidden_ability": "Weak Armor"
+  },
+  {
+   "national_dex": 220,
+   "name": "Swinub",
+   "abilities": [
+    "Oblivious",
+    "Snow Cloak"
+   ],
+   "hidden_ability": "Thick Fat"
+  },
+  {
+   "national_dex": 221,
+   "name": "Piloswine",
+   "abilities": [
+    "Oblivious",
+    "Snow Cloak"
+   ],
+   "hidden_ability": "Thick Fat"
+  },
+  {
+   "national_dex": 222,
+   "name": "Corsola",
+   "abilities": [
+    "Hustle",
+    "Natural Cure"
+   ],
+   "hidden_ability": "Regenerator"
+  },
+  {
+   "national_dex": 223,
+   "name": "Remoraid",
+   "abilities": [
+    "Hustle",
+    "Sniper"
+   ],
+   "hidden_ability": "Moody"
+  },
+  {
+   "national_dex": 224,
+   "name": "Octillery",
+   "abilities": [
+    "Suction Cups",
+    "Sniper"
+   ],
+   "hidden_ability": "Moody"
+  },
+  {
+   "national_dex": 225,
+   "name": "Delibird",
+   "abilities": [
+    "Vital Spirit",
+    "Hustle"
+   ],
+   "hidden_ability": "Insomnia"
+  },
+  {
+   "national_dex": 226,
+   "name": "Mantine",
+   "abilities": [
+    "Swift Swim",
+    "Water Absorb"
+   ],
+   "hidden_ability": "Water Veil"
+  },
+  {
+   "national_dex": 227,
+   "name": "Skarmory",
+   "abilities": [
+    "Keen Eye",
+    "Sturdy"
+   ],
+   "hidden_ability": "Weak Armor"
+  },
+  {
+   "national_dex": 228,
+   "name": "Houndour",
+   "abilities": [
+    "Early Bird",
+    "Flash Fire"
+   ],
+   "hidden_ability": "Unnerve"
+  },
+  {
+   "national_dex": 229,
+   "name": "Houndoom",
+   "abilities": [
+    "Early Bird",
+    "Flash Fire"
+   ],
+   "hidden_ability": "Unnerve"
+  },
+  {
+   "national_dex": 230,
+   "name": "Kingdra",
+   "abilities": [
+    "Swift Swim",
+    "Sniper"
+   ],
+   "hidden_ability": "Damp"
+  },
+  {
+   "national_dex": 231,
+   "name": "Phanpy",
+   "abilities": [
+    "Pickup"
+   ],
+   "hidden_ability": "Sand Veil"
+  },
+  {
+   "national_dex": 232,
+   "name": "Donphan",
+   "abilities": [
+    "Sturdy"
+   ],
+   "hidden_ability": "Sand Veil"
+  },
+  {
+   "national_dex": 233,
+   "name": "Porygon2",
+   "abilities": [
+    "Trace",
+    "Download"
+   ],
+   "hidden_ability": "Analytic"
+  },
+  {
+   "national_dex": 234,
+   "name": "Stantler",
+   "abilities": [
+    "Intimidate",
+    "Frisk"
+   ],
+   "hidden_ability": "Sap Sipper"
+  },
+  {
+   "national_dex": 235,
+   "name": "Smeargle",
+   "abilities": [
+    "Own Tempo",
+    "Technician"
+   ],
+   "hidden_ability": "Moody"
+  },
+  {
+   "national_dex": 236,
+   "name": "Tyrogue",
+   "abilities": [
+    "Guts",
+    "Steadfast"
+   ],
+   "hidden_ability": "Vital Spirit"
+  },
+  {
+   "national_dex": 237,
+   "name": "Hitmontop",
+   "abilities": [
+    "Intimidate",
+    "Technician"
+   ],
+   "hidden_ability": "Steadfast"
+  },
+  {
+   "national_dex": 238,
+   "name": "Smoochum",
+   "abilities": [
+    "Oblivious",
+    "Forewarn"
+   ],
+   "hidden_ability": "Hydration"
+  },
+  {
+   "national_dex": 239,
+   "name": "Elekid",
+   "abilities": [
+    "Static"
+   ],
+   "hidden_ability": "Vital Spirit"
+  },
+  {
+   "national_dex": 240,
+   "name": "Magby",
+   "abilities": [
+    "Flame Body"
+   ],
+   "hidden_ability": "Vital Spirit"
+  },
+  {
+   "national_dex": 241,
+   "name": "Miltank",
+   "abilities": [
+    "Thick Fat",
+    "Scrappy"
+   ],
+   "hidden_ability": "Sap Sipper"
+  },
+  {
+   "national_dex": 242,
+   "name": "Blissey",
+   "abilities": [
+    "Natural Cure",
+    "Serene Grace"
+   ],
+   "hidden_ability": "Healer"
+  },
+  {
+   "national_dex": 243,
+   "name": "Raikou",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": "Inner Focus"
+  },
+  {
+   "national_dex": 244,
+   "name": "Entei",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": "Inner Focus"
+  },
+  {
+   "national_dex": 245,
+   "name": "Suicune",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": "Inner Focus"
+  },
+  {
+   "national_dex": 246,
+   "name": "Larvitar",
+   "abilities": [
+    "Guts"
+   ],
+   "hidden_ability": "Sand Veil"
+  },
+  {
+   "national_dex": 247,
+   "name": "Pupitar",
+   "abilities": [
+    "Shed Skin"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 248,
+   "name": "Tyranitar",
+   "abilities": [
+    "Sand Stream"
+   ],
+   "hidden_ability": "Unnerve"
+  },
+  {
+   "national_dex": 249,
+   "name": "Lugia",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": "Multiscale"
+  },
+  {
+   "national_dex": 250,
+   "name": "Ho-Oh",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": "Regenerator"
+  },
+  {
+   "national_dex": 251,
+   "name": "Celebi",
+   "abilities": [
+    "Natural Cure"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 252,
+   "name": "Treecko",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Unburden"
+  },
+  {
+   "national_dex": 253,
+   "name": "Grovyle",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Unburden"
+  },
+  {
+   "national_dex": 254,
+   "name": "Sceptile",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Unburden"
+  },
+  {
+   "national_dex": 255,
+   "name": "Torchic",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Speed Boost"
+  },
+  {
+   "national_dex": 256,
+   "name": "Combusken",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Speed Boost"
+  },
+  {
+   "national_dex": 257,
+   "name": "Blaziken",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Speed Boost"
+  },
+  {
+   "national_dex": 258,
+   "name": "Mudkip",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Damp"
+  },
+  {
+   "national_dex": 259,
+   "name": "Marshtomp",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Damp"
+  },
+  {
+   "national_dex": 260,
+   "name": "Swampert",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Damp"
+  },
+  {
+   "national_dex": 261,
+   "name": "Poochyena",
+   "abilities": [
+    "Run Away",
+    "Quick Feet"
+   ],
+   "hidden_ability": "Rattled"
+  },
+  {
+   "national_dex": 262,
+   "name": "Mightyena",
+   "abilities": [
+    "Intimidate",
+    "Quick Feet"
+   ],
+   "hidden_ability": "Moxie"
+  },
+  {
+   "national_dex": 263,
+   "name": "Zigzagoon",
+   "abilities": [
+    "Pickup",
+    "Gluttony"
+   ],
+   "hidden_ability": "Quick Feet"
+  },
+  {
+   "national_dex": 264,
+   "name": "Linoone",
+   "abilities": [
+    "Pickup",
+    "Gluttony"
+   ],
+   "hidden_ability": "Quick Feet"
+  },
+  {
+   "national_dex": 265,
+   "name": "Wurmple",
+   "abilities": [
+    "Shield Dust"
+   ],
+   "hidden_ability": "Run Away"
+  },
+  {
+   "national_dex": 266,
+   "name": "Silcoon",
+   "abilities": [
+    "Shed Skin"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 267,
+   "name": "Cascoon",
+   "abilities": [
+    "Shed Skin"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 268,
+   "name": "Beautifly",
+   "abilities": [
+    "Swarm"
+   ],
+   "hidden_ability": "Rivalry"
+  },
+  {
+   "national_dex": 269,
+   "name": "Dustox",
+   "abilities": [
+    "Shield Dust"
+   ],
+   "hidden_ability": "Compound Eyes"
+  },
+  {
+   "national_dex": 270,
+   "name": "Lotad",
+   "abilities": [
+    "Swift Swim",
+    "Rain Dish"
+   ],
+   "hidden_ability": "Own Tempo"
+  },
+  {
+   "national_dex": 271,
+   "name": "Lombre",
+   "abilities": [
+    "Swift Swim",
+    "Rain Dish"
+   ],
+   "hidden_ability": "Own Tempo"
+  },
+  {
+   "national_dex": 272,
+   "name": "Ludicolo",
+   "abilities": [
+    "Swift Swim",
+    "Rain Dish"
+   ],
+   "hidden_ability": "Own Tempo"
+  },
+  {
+   "national_dex": 273,
+   "name": "Seedot",
+   "abilities": [
+    "Chlorophyll",
+    "Early Bird"
+   ],
+   "hidden_ability": "Pickpocket"
+  },
+  {
+   "national_dex": 274,
+   "name": "Nuzleaf",
+   "abilities": [
+    "Chlorophyll",
+    "Early Bird"
+   ],
+   "hidden_ability": "Pickpocket"
+  },
+  {
+   "national_dex": 275,
+   "name": "Shiftry",
+   "abilities": [
+    "Chlorophyll",
+    "Wind Rider"
+   ],
+   "hidden_ability": "Pickpocket"
+  },
+  {
+   "national_dex": 276,
+   "name": "Taillow",
+   "abilities": [
+    "Guts"
+   ],
+   "hidden_ability": "Scrappy"
+  },
+  {
+   "national_dex": 277,
+   "name": "Swellow",
+   "abilities": [
+    "Guts"
+   ],
+   "hidden_ability": "Scrappy"
+  },
+  {
+   "national_dex": 278,
+   "name": "Wingull",
+   "abilities": [
+    "Keen Eye"
+   ],
+   "hidden_ability": "Rain Dish"
+  },
+  {
+   "national_dex": 279,
+   "name": "Pelipper",
+   "abilities": [
+    "Keen Eye"
+   ],
+   "hidden_ability": "Rain Dish"
+  },
+  {
+   "national_dex": 280,
+   "name": "Ralts",
+   "abilities": [
+    "Synchronize",
+    "Trace"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 281,
+   "name": "Kirlia",
+   "abilities": [
+    "Synchronize",
+    "Trace"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 282,
+   "name": "Gardevoir",
+   "abilities": [
+    "Synchronize",
+    "Trace"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 283,
+   "name": "Surskit",
+   "abilities": [
+    "Swift Swim"
+   ],
+   "hidden_ability": "Rain Dish"
+  },
+  {
+   "national_dex": 284,
+   "name": "Masquerain",
+   "abilities": [
+    "Intimidate"
+   ],
+   "hidden_ability": "Unnerve"
+  },
+  {
+   "national_dex": 285,
+   "name": "Shroomish",
+   "abilities": [
+    "Effect Spore",
+    "Poison Heal"
+   ],
+   "hidden_ability": "Quick Feet"
+  },
+  {
+   "national_dex": 286,
+   "name": "Breloom",
+   "abilities": [
+    "Effect Spore",
+    "Poison Heal"
+   ],
+   "hidden_ability": "Quick Feet"
+  },
+  {
+   "national_dex": 287,
+   "name": "Slakoth",
+   "abilities": [
+    "Truant"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 288,
+   "name": "Vigoroth",
+   "abilities": [
+    "Vital Spirit"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 289,
+   "name": "Slaking",
+   "abilities": [
+    "Truant"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 290,
+   "name": "Nincada",
+   "abilities": [
+    "Compound Eyes"
+   ],
+   "hidden_ability": "Run Away"
+  },
+  {
+   "national_dex": 291,
+   "name": "Ninjask",
+   "abilities": [
+    "Speed Boost"
+   ],
+   "hidden_ability": "Infiltrator"
+  },
+  {
+   "national_dex": 292,
+   "name": "Shedinja",
+   "abilities": [
+    "Wonder Guard"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 293,
+   "name": "Whismur",
+   "abilities": [
+    "Soundproof"
+   ],
+   "hidden_ability": "Rattled"
+  },
+  {
+   "national_dex": 294,
+   "name": "Loudred",
+   "abilities": [
+    "Soundproof"
+   ],
+   "hidden_ability": "Scrappy"
+  },
+  {
+   "national_dex": 295,
+   "name": "Exploud",
+   "abilities": [
+    "Soundproof"
+   ],
+   "hidden_ability": "Scrappy"
+  },
+  {
+   "national_dex": 296,
+   "name": "Makuhita",
+   "abilities": [
+    "Thick Fat",
+    "Guts"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 297,
+   "name": "Hariyama",
+   "abilities": [
+    "Thick Fat",
+    "Guts"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 298,
+   "name": "Azurill",
+   "abilities": [
+    "Thick Fat",
+    "Huge Power"
+   ],
+   "hidden_ability": "Sap Sipper"
+  },
+  {
+   "national_dex": 299,
+   "name": "Nosepass",
+   "abilities": [
+    "Sturdy",
+    "Magnet Pull"
+   ],
+   "hidden_ability": "Sand Force"
+  },
+  {
+   "national_dex": 300,
+   "name": "Skitty",
+   "abilities": [
+    "Cute Charm",
+    "Normalize"
+   ],
+   "hidden_ability": "Wonder Skin"
+  },
+  {
+   "national_dex": 301,
+   "name": "Delcatty",
+   "abilities": [
+    "Cute Charm",
+    "Normalize"
+   ],
+   "hidden_ability": "Wonder Skin"
+  },
+  {
+   "national_dex": 302,
+   "name": "Sableye",
+   "abilities": [
+    "Keen Eye",
+    "Stall"
+   ],
+   "hidden_ability": "Prankster"
+  },
+  {
+   "national_dex": 303,
+   "name": "Mawile",
+   "abilities": [
+    "Hyper Cutter",
+    "Intimidate"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 304,
+   "name": "Aron",
+   "abilities": [
+    "Sturdy",
+    "Rock Head"
+   ],
+   "hidden_ability": "Heavy Metal"
+  },
+  {
+   "national_dex": 305,
+   "name": "Lairon",
+   "abilities": [
+    "Sturdy",
+    "Rock Head"
+   ],
+   "hidden_ability": "Heavy Metal"
+  },
+  {
+   "national_dex": 306,
+   "name": "Aggron",
+   "abilities": [
+    "Sturdy",
+    "Rock Head"
+   ],
+   "hidden_ability": "Heavy Metal"
+  },
+  {
+   "national_dex": 307,
+   "name": "Meditite",
+   "abilities": [
+    "Pure Power"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 308,
+   "name": "Medicham",
+   "abilities": [
+    "Pure Power"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 309,
+   "name": "Electrike",
+   "abilities": [
+    "Static",
+    "Lightning Rod"
+   ],
+   "hidden_ability": "Minus"
+  },
+  {
+   "national_dex": 310,
+   "name": "Manectric",
+   "abilities": [
+    "Static",
+    "Lightning Rod"
+   ],
+   "hidden_ability": "Minus"
+  },
+  {
+   "national_dex": 311,
+   "name": "Plusle",
+   "abilities": [
+    "Plus"
+   ],
+   "hidden_ability": "Lightning Rod"
+  },
+  {
+   "national_dex": 312,
+   "name": "Minun",
+   "abilities": [
+    "Minus"
+   ],
+   "hidden_ability": "Volt Absorb"
+  },
+  {
+   "national_dex": 313,
+   "name": "Volbeat",
+   "abilities": [
+    "Illuminate",
+    "Swarm"
+   ],
+   "hidden_ability": "Prankster"
+  },
+  {
+   "national_dex": 314,
+   "name": "Illumise",
+   "abilities": [
+    "Oblivious",
+    "Tinted Lens"
+   ],
+   "hidden_ability": "Prankster"
+  },
+  {
+   "national_dex": 315,
+   "name": "Roselia",
+   "abilities": [
+    "Natural Cure",
+    "Poison Point"
+   ],
+   "hidden_ability": "Leaf Guard"
+  },
+  {
+   "national_dex": 316,
+   "name": "Gulpin",
+   "abilities": [
+    "Liquid Ooze",
+    "Sticky Hold"
+   ],
+   "hidden_ability": "Gluttony"
+  },
+  {
+   "national_dex": 317,
+   "name": "Swalot",
+   "abilities": [
+    "Liquid Ooze",
+    "Sticky Hold"
+   ],
+   "hidden_ability": "Gluttony"
+  },
+  {
+   "national_dex": 318,
+   "name": "Carvanha",
+   "abilities": [
+    "Rough Skin"
+   ],
+   "hidden_ability": "Speed Boost"
+  },
+  {
+   "national_dex": 319,
+   "name": "Sharpedo",
+   "abilities": [
+    "Rough Skin"
+   ],
+   "hidden_ability": "Speed Boost"
+  },
+  {
+   "national_dex": 320,
+   "name": "Wailmer",
+   "abilities": [
+    "Water Veil",
+    "Oblivious"
+   ],
+   "hidden_ability": "Pressure"
+  },
+  {
+   "national_dex": 321,
+   "name": "Wailord",
+   "abilities": [
+    "Water Veil",
+    "Oblivious"
+   ],
+   "hidden_ability": "Pressure"
+  },
+  {
+   "national_dex": 322,
+   "name": "Numel",
+   "abilities": [
+    "Oblivious",
+    "Simple"
+   ],
+   "hidden_ability": "Own Tempo"
+  },
+  {
+   "national_dex": 323,
+   "name": "Camerupt",
+   "abilities": [
+    "Magma Armor",
+    "Solid Rock"
+   ],
+   "hidden_ability": "Anger Shell"
+  },
+  {
+   "national_dex": 324,
+   "name": "Torkoal",
+   "abilities": [
+    "White Smoke",
+    "Drought"
+   ],
+   "hidden_ability": "Shell Armor"
+  },
+  {
+   "national_dex": 325,
+   "name": "Spoink",
+   "abilities": [
+    "Thick Fat",
+    "Own Tempo"
+   ],
+   "hidden_ability": "Gluttony"
+  },
+  {
+   "national_dex": 326,
+   "name": "Grumpig",
+   "abilities": [
+    "Thick Fat",
+    "Own Tempo"
+   ],
+   "hidden_ability": "Gluttony"
+  },
+  {
+   "national_dex": 327,
+   "name": "Spinda",
+   "abilities": [
+    "Own Tempo",
+    "Tangled Feet"
+   ],
+   "hidden_ability": "Contrary"
+  },
+  {
+   "national_dex": 328,
+   "name": "Trapinch",
+   "abilities": [
+    "Hyper Cutter",
+    "Arena Trap"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 329,
+   "name": "Vibrava",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 330,
+   "name": "Flygon",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 331,
+   "name": "Cacnea",
+   "abilities": [
+    "Sand Veil"
+   ],
+   "hidden_ability": "Water Absorb"
+  },
+  {
+   "national_dex": 332,
+   "name": "Cacturne",
+   "abilities": [
+    "Sand Veil"
+   ],
+   "hidden_ability": "Water Absorb"
+  },
+  {
+   "national_dex": 333,
+   "name": "Swablu",
+   "abilities": [
+    "Natural Cure"
+   ],
+   "hidden_ability": "Cloud Nine"
+  },
+  {
+   "national_dex": 334,
+   "name": "Altaria",
+   "abilities": [
+    "Natural Cure"
+   ],
+   "hidden_ability": "Cloud Nine"
+  },
+  {
+   "national_dex": 335,
+   "name": "Zangoose",
+   "abilities": [
+    "Immunity"
+   ],
+   "hidden_ability": "Toxic Boost"
+  },
+  {
+   "national_dex": 336,
+   "name": "Seviper",
+   "abilities": [
+    "Shed Skin"
+   ],
+   "hidden_ability": "Infiltrator"
+  },
+  {
+   "national_dex": 337,
+   "name": "Lunatone",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 338,
+   "name": "Solrock",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 339,
+   "name": "Barboach",
+   "abilities": [
+    "Oblivious",
+    "Anticipation"
+   ],
+   "hidden_ability": "Hydration"
+  },
+  {
+   "national_dex": 340,
+   "name": "Whiscash",
+   "abilities": [
+    "Oblivious",
+    "Anticipation"
+   ],
+   "hidden_ability": "Hydration"
+  },
+  {
+   "national_dex": 341,
+   "name": "Corphish",
+   "abilities": [
+    "Hyper Cutter",
+    "Shell Armor"
+   ],
+   "hidden_ability": "Adaptability"
+  },
+  {
+   "national_dex": 342,
+   "name": "Crawdaunt",
+   "abilities": [
+    "Hyper Cutter",
+    "Shell Armor"
+   ],
+   "hidden_ability": "Adaptability"
+  },
+  {
+   "national_dex": 343,
+   "name": "Baltoy",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 344,
+   "name": "Claydol",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 345,
+   "name": "Lileep",
+   "abilities": [
+    "Suction Cups"
+   ],
+   "hidden_ability": "Storm Drain"
+  },
+  {
+   "national_dex": 346,
+   "name": "Cradily",
+   "abilities": [
+    "Suction Cups"
+   ],
+   "hidden_ability": "Storm Drain"
+  },
+  {
+   "national_dex": 347,
+   "name": "Anorith",
+   "abilities": [
+    "Battle Armor"
+   ],
+   "hidden_ability": "Swift Swim"
+  },
+  {
+   "national_dex": 348,
+   "name": "Armaldo",
+   "abilities": [
+    "Battle Armor"
+   ],
+   "hidden_ability": "Swift Swim"
+  },
+  {
+   "national_dex": 349,
+   "name": "Feebas",
+   "abilities": [
+    "Swift Swim",
+    "Oblivious"
+   ],
+   "hidden_ability": "Adaptability"
+  },
+  {
+   "national_dex": 350,
+   "name": "Milotic",
+   "abilities": [
+    "Marvel Scale",
+    "Competitive"
+   ],
+   "hidden_ability": "Cute Charm"
+  },
+  {
+   "national_dex": 351,
+   "name": "Castform",
+   "abilities": [
+    "Forecast"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 352,
+   "name": "Kecleon",
+   "abilities": [
+    "Color Change"
+   ],
+   "hidden_ability": "Protean"
+  },
+  {
+   "national_dex": 353,
+   "name": "Shuppet",
+   "abilities": [
+    "Insomnia",
+    "Frisk"
+   ],
+   "hidden_ability": "Cursed Body"
+  },
+  {
+   "national_dex": 354,
+   "name": "Banette",
+   "abilities": [
+    "Insomnia",
+    "Frisk"
+   ],
+   "hidden_ability": "Cursed Body"
+  },
+  {
+   "national_dex": 355,
+   "name": "Duskull",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": "Frisk"
+  },
+  {
+   "national_dex": 356,
+   "name": "Dusclops",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": "Frisk"
+  },
+  {
+   "national_dex": 357,
+   "name": "Tropius",
+   "abilities": [
+    "Chlorophyll",
+    "Solar Power"
+   ],
+   "hidden_ability": "Harvest"
+  },
+  {
+   "national_dex": 358,
+   "name": "Chimecho",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 359,
+   "name": "Absol",
+   "abilities": [
+    "Pressure",
+    "Super Luck"
+   ],
+   "hidden_ability": "Justified"
+  },
+  {
+   "national_dex": 360,
+   "name": "Wynaut",
+   "abilities": [
+    "Shadow Tag"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 361,
+   "name": "Snorunt",
+   "abilities": [
+    "Inner Focus",
+    "Ice Body"
+   ],
+   "hidden_ability": "Moody"
+  },
+  {
+   "national_dex": 362,
+   "name": "Glalie",
+   "abilities": [
+    "Inner Focus",
+    "Ice Body"
+   ],
+   "hidden_ability": "Moody"
+  },
+  {
+   "national_dex": 363,
+   "name": "Spheal",
+   "abilities": [
+    "Thick Fat",
+    "Ice Body"
+   ],
+   "hidden_ability": "Oblivious"
+  },
+  {
+   "national_dex": 364,
+   "name": "Sealeo",
+   "abilities": [
+    "Thick Fat",
+    "Ice Body"
+   ],
+   "hidden_ability": "Oblivious"
+  },
+  {
+   "national_dex": 365,
+   "name": "Walrein",
+   "abilities": [
+    "Thick Fat",
+    "Ice Body"
+   ],
+   "hidden_ability": "Oblivious"
+  },
+  {
+   "national_dex": 366,
+   "name": "Clamperl",
+   "abilities": [
+    "Shell Armor"
+   ],
+   "hidden_ability": "Rattled"
+  },
+  {
+   "national_dex": 367,
+   "name": "Huntail",
+   "abilities": [
+    "Swift Swim"
+   ],
+   "hidden_ability": "Water Veil"
+  },
+  {
+   "national_dex": 368,
+   "name": "Gorebyss",
+   "abilities": [
+    "Swift Swim"
+   ],
+   "hidden_ability": "Hydration"
+  },
+  {
+   "national_dex": 369,
+   "name": "Relicanth",
+   "abilities": [
+    "Swift Swim",
+    "Rock Head"
+   ],
+   "hidden_ability": "Sturdy"
+  },
+  {
+   "national_dex": 370,
+   "name": "Luvdisc",
+   "abilities": [
+    "Swift Swim"
+   ],
+   "hidden_ability": "Hydration"
+  },
+  {
+   "national_dex": 371,
+   "name": "Bagon",
+   "abilities": [
+    "Rock Head"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 372,
+   "name": "Shelgon",
+   "abilities": [
+    "Rock Head"
+   ],
+   "hidden_ability": "Overcoat"
+  },
+  {
+   "national_dex": 373,
+   "name": "Salamence",
+   "abilities": [
+    "Intimidate"
+   ],
+   "hidden_ability": "Moxie"
+  },
+  {
+   "national_dex": 374,
+   "name": "Beldum",
+   "abilities": [
+    "Clear Body"
+   ],
+   "hidden_ability": "Light Metal"
+  },
+  {
+   "national_dex": 375,
+   "name": "Metang",
+   "abilities": [
+    "Clear Body"
+   ],
+   "hidden_ability": "Light Metal"
+  },
+  {
+   "national_dex": 376,
+   "name": "Metagross",
+   "abilities": [
+    "Clear Body"
+   ],
+   "hidden_ability": "Light Metal"
+  },
+  {
+   "national_dex": 377,
+   "name": "Regirock",
+   "abilities": [
+    "Clear Body"
+   ],
+   "hidden_ability": "Sturdy"
+  },
+  {
+   "national_dex": 378,
+   "name": "Regice",
+   "abilities": [
+    "Clear Body"
+   ],
+   "hidden_ability": "Ice Body"
+  },
+  {
+   "national_dex": 379,
+   "name": "Registeel",
+   "abilities": [
+    "Clear Body"
+   ],
+   "hidden_ability": "Light Metal"
+  },
+  {
+   "national_dex": 380,
+   "name": "Latias",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 381,
+   "name": "Latios",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 382,
+   "name": "Kyogre",
+   "abilities": [
+    "Drizzle"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 383,
+   "name": "Groudon",
+   "abilities": [
+    "Drought"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 384,
+   "name": "Rayquaza",
+   "abilities": [
+    "Air Lock"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 385,
+   "name": "Jirachi",
+   "abilities": [
+    "Serene Grace"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 386,
+   "name": "Deoxys",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 387,
+   "name": "Turtwig",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Shell Armor"
+  },
+  {
+   "national_dex": 388,
+   "name": "Grotle",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Shell Armor"
+  },
+  {
+   "national_dex": 389,
+   "name": "Torterra",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Shell Armor"
+  },
+  {
+   "national_dex": 390,
+   "name": "Chimchar",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Iron Fist"
+  },
+  {
+   "national_dex": 391,
+   "name": "Monferno",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Iron Fist"
+  },
+  {
+   "national_dex": 392,
+   "name": "Infernape",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Iron Fist"
+  },
+  {
+   "national_dex": 393,
+   "name": "Piplup",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Defiant"
+  },
+  {
+   "national_dex": 394,
+   "name": "Prinplup",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Defiant"
+  },
+  {
+   "national_dex": 395,
+   "name": "Empoleon",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Defiant"
+  },
+  {
+   "national_dex": 396,
+   "name": "Starly",
+   "abilities": [
+    "Keen Eye"
+   ],
+   "hidden_ability": "Reckless"
+  },
+  {
+   "national_dex": 397,
+   "name": "Staravia",
+   "abilities": [
+    "Intimidate"
+   ],
+   "hidden_ability": "Reckless"
+  },
+  {
+   "national_dex": 398,
+   "name": "Staraptor",
+   "abilities": [
+    "Intimidate"
+   ],
+   "hidden_ability": "Reckless"
+  },
+  {
+   "national_dex": 399,
+   "name": "Bidoof",
+   "abilities": [
+    "Simple",
+    "Unaware"
+   ],
+   "hidden_ability": "Moody"
+  },
+  {
+   "national_dex": 400,
+   "name": "Bibarel",
+   "abilities": [
+    "Simple",
+    "Unaware"
+   ],
+   "hidden_ability": "Moxie"
+  },
+  {
+   "national_dex": 401,
+   "name": "Kricketot",
+   "abilities": [
+    "Shed Skin"
+   ],
+   "hidden_ability": "Run Away"
+  },
+  {
+   "national_dex": 402,
+   "name": "Kricketune",
+   "abilities": [
+    "Swarm"
+   ],
+   "hidden_ability": "Technician"
+  },
+  {
+   "national_dex": 403,
+   "name": "Shinx",
+   "abilities": [
+    "Rivalry",
+    "Intimidate"
+   ],
+   "hidden_ability": "Guts"
+  },
+  {
+   "national_dex": 404,
+   "name": "Luxio",
+   "abilities": [
+    "Rivalry",
+    "Intimidate"
+   ],
+   "hidden_ability": "Guts"
+  },
+  {
+   "national_dex": 405,
+   "name": "Luxray",
+   "abilities": [
+    "Rivalry",
+    "Intimidate"
+   ],
+   "hidden_ability": "Guts"
+  },
+  {
+   "national_dex": 406,
+   "name": "Budew",
+   "abilities": [
+    "Natural Cure",
+    "Poison Point"
+   ],
+   "hidden_ability": "Leaf Guard"
+  },
+  {
+   "national_dex": 407,
+   "name": "Roserade",
+   "abilities": [
+    "Natural Cure",
+    "Poison Point"
+   ],
+   "hidden_ability": "Technician"
+  },
+  {
+   "national_dex": 408,
+   "name": "Cranidos",
+   "abilities": [
+    "Mold Breaker"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 409,
+   "name": "Rampardos",
+   "abilities": [
+    "Mold Breaker"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 410,
+   "name": "Shieldon",
+   "abilities": [
+    "Sturdy"
+   ],
+   "hidden_ability": "Soundproof"
+  },
+  {
+   "national_dex": 411,
+   "name": "Bastiodon",
+   "abilities": [
+    "Sturdy"
+   ],
+   "hidden_ability": "Soundproof"
+  },
+  {
+   "national_dex": 412,
+   "name": "Burmy",
+   "abilities": [
+    "Shed Skin"
+   ],
+   "hidden_ability": "Overcoat"
+  },
+  {
+   "national_dex": 413,
+   "name": "Wormadam",
+   "abilities": [
+    "Anticipation"
+   ],
+   "hidden_ability": "Overcoat"
+  },
+  {
+   "national_dex": 414,
+   "name": "Mothim",
+   "abilities": [
+    "Swarm"
+   ],
+   "hidden_ability": "Tinted Lens"
+  },
+  {
+   "national_dex": 415,
+   "name": "Combee",
+   "abilities": [
+    "Honey Gather"
+   ],
+   "hidden_ability": "Hustle"
+  },
+  {
+   "national_dex": 416,
+   "name": "Vespiquen",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": "Unnerve"
+  },
+  {
+   "national_dex": 417,
+   "name": "Pachirisu",
+   "abilities": [
+    "Run Away",
+    "Pickup"
+   ],
+   "hidden_ability": "Volt Absorb"
+  },
+  {
+   "national_dex": 418,
+   "name": "Buizel",
+   "abilities": [
+    "Swift Swim"
+   ],
+   "hidden_ability": "Water Veil"
+  },
+  {
+   "national_dex": 419,
+   "name": "Floatzel",
+   "abilities": [
+    "Swift Swim"
+   ],
+   "hidden_ability": "Water Veil"
+  },
+  {
+   "national_dex": 420,
+   "name": "Cherubi",
+   "abilities": [
+    "Chlorophyll"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 421,
+   "name": "Cherrim",
+   "abilities": [
+    "Flower Gift"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 422,
+   "name": "Shellos",
+   "abilities": [
+    "Sticky Hold",
+    "Storm Drain"
+   ],
+   "hidden_ability": "Sand Force"
+  },
+  {
+   "national_dex": 423,
+   "name": "Gastrodon",
+   "abilities": [
+    "Sticky Hold",
+    "Storm Drain"
+   ],
+   "hidden_ability": "Sand Force"
+  },
+  {
+   "national_dex": 424,
+   "name": "Ambipom",
+   "abilities": [
+    "Technician",
+    "Pickup"
+   ],
+   "hidden_ability": "Skill Link"
+  },
+  {
+   "national_dex": 425,
+   "name": "Drifloon",
+   "abilities": [
+    "Aftermath",
+    "Unburden"
+   ],
+   "hidden_ability": "Flare Boost"
+  },
+  {
+   "national_dex": 426,
+   "name": "Drifblim",
+   "abilities": [
+    "Aftermath",
+    "Unburden"
+   ],
+   "hidden_ability": "Flare Boost"
+  },
+  {
+   "national_dex": 427,
+   "name": "Buneary",
+   "abilities": [
+    "Run Away",
+    "Klutz"
+   ],
+   "hidden_ability": "Limber"
+  },
+  {
+   "national_dex": 428,
+   "name": "Lopunny",
+   "abilities": [
+    "Cute Charm",
+    "Klutz"
+   ],
+   "hidden_ability": "Limber"
+  },
+  {
+   "national_dex": 429,
+   "name": "Mismagius",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 430,
+   "name": "Honchkrow",
+   "abilities": [
+    "Insomnia",
+    "Super Luck"
+   ],
+   "hidden_ability": "Moxie"
+  },
+  {
+   "national_dex": 431,
+   "name": "Glameow",
+   "abilities": [
+    "Limber",
+    "Own Tempo"
+   ],
+   "hidden_ability": "Keen Eye"
+  },
+  {
+   "national_dex": 432,
+   "name": "Purugly",
+   "abilities": [
+    "Thick Fat",
+    "Own Tempo"
+   ],
+   "hidden_ability": "Defiant"
+  },
+  {
+   "national_dex": 433,
+   "name": "Chingling",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 434,
+   "name": "Stunky",
+   "abilities": [
+    "Stench",
+    "Aftermath"
+   ],
+   "hidden_ability": "Keen Eye"
+  },
+  {
+   "national_dex": 435,
+   "name": "Skuntank",
+   "abilities": [
+    "Stench",
+    "Aftermath"
+   ],
+   "hidden_ability": "Keen Eye"
+  },
+  {
+   "national_dex": 436,
+   "name": "Bronzor",
+   "abilities": [
+    "Levitate",
+    "Heatproof"
+   ],
+   "hidden_ability": "Heavy Metal"
+  },
+  {
+   "national_dex": 437,
+   "name": "Bronzong",
+   "abilities": [
+    "Levitate",
+    "Heatproof"
+   ],
+   "hidden_ability": "Heavy Metal"
+  },
+  {
+   "national_dex": 438,
+   "name": "Bonsly",
+   "abilities": [
+    "Sturdy",
+    "Rock Head"
+   ],
+   "hidden_ability": "Rattled"
+  },
+  {
+   "national_dex": 439,
+   "name": "Mime Jr.",
+   "abilities": [
+    "Soundproof",
+    "Filter"
+   ],
+   "hidden_ability": "Technician"
+  },
+  {
+   "national_dex": 440,
+   "name": "Happiny",
+   "abilities": [
+    "Natural Cure",
+    "Serene Grace"
+   ],
+   "hidden_ability": "Friend Guard"
+  },
+  {
+   "national_dex": 441,
+   "name": "Chatot",
+   "abilities": [
+    "Keen Eye",
+    "Tangled Feet"
+   ],
+   "hidden_ability": "Big Pecks"
+  },
+  {
+   "national_dex": 442,
+   "name": "Spiritomb",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": "Infiltrator"
+  },
+  {
+   "national_dex": 443,
+   "name": "Gible",
+   "abilities": [
+    "Sand Veil"
+   ],
+   "hidden_ability": "Rough Skin"
+  },
+  {
+   "national_dex": 444,
+   "name": "Gabite",
+   "abilities": [
+    "Sand Veil"
+   ],
+   "hidden_ability": "Rough Skin"
+  },
+  {
+   "national_dex": 445,
+   "name": "Garchomp",
+   "abilities": [
+    "Sand Veil"
+   ],
+   "hidden_ability": "Rough Skin"
+  },
+  {
+   "national_dex": 446,
+   "name": "Munchlax",
+   "abilities": [
+    "Pickup",
+    "Thick Fat"
+   ],
+   "hidden_ability": "Gluttony"
+  },
+  {
+   "national_dex": 447,
+   "name": "Riolu",
+   "abilities": [
+    "Steadfast",
+    "Inner Focus"
+   ],
+   "hidden_ability": "Prankster"
+  },
+  {
+   "national_dex": 448,
+   "name": "Lucario",
+   "abilities": [
+    "Steadfast",
+    "Inner Focus"
+   ],
+   "hidden_ability": "Justified"
+  },
+  {
+   "national_dex": 449,
+   "name": "Hippopotas",
+   "abilities": [
+    "Sand Stream"
+   ],
+   "hidden_ability": "Sand Force"
+  },
+  {
+   "national_dex": 450,
+   "name": "Hippowdon",
+   "abilities": [
+    "Sand Stream"
+   ],
+   "hidden_ability": "Sand Force"
+  },
+  {
+   "national_dex": 451,
+   "name": "Skorupi",
+   "abilities": [
+    "Battle Armor",
+    "Sniper"
+   ],
+   "hidden_ability": "Keen Eye"
+  },
+  {
+   "national_dex": 452,
+   "name": "Drapion",
+   "abilities": [
+    "Battle Armor",
+    "Sniper"
+   ],
+   "hidden_ability": "Keen Eye"
+  },
+  {
+   "national_dex": 453,
+   "name": "Croagunk",
+   "abilities": [
+    "Anticipation",
+    "Dry Skin"
+   ],
+   "hidden_ability": "Poison Touch"
+  },
+  {
+   "national_dex": 454,
+   "name": "Toxicroak",
+   "abilities": [
+    "Anticipation",
+    "Dry Skin"
+   ],
+   "hidden_ability": "Poison Touch"
+  },
+  {
+   "national_dex": 455,
+   "name": "Carnivine",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 456,
+   "name": "Finneon",
+   "abilities": [
+    "Swift Swim",
+    "Storm Drain"
+   ],
+   "hidden_ability": "Water Veil"
+  },
+  {
+   "national_dex": 457,
+   "name": "Lumineon",
+   "abilities": [
+    "Swift Swim",
+    "Storm Drain"
+   ],
+   "hidden_ability": "Water Veil"
+  },
+  {
+   "national_dex": 458,
+   "name": "Mantyke",
+   "abilities": [
+    "Swift Swim",
+    "Water Absorb"
+   ],
+   "hidden_ability": "Water Veil"
+  },
+  {
+   "national_dex": 459,
+   "name": "Snover",
+   "abilities": [
+    "Snow Warning"
+   ],
+   "hidden_ability": "Soundproof"
+  },
+  {
+   "national_dex": 460,
+   "name": "Abomasnow",
+   "abilities": [
+    "Snow Warning"
+   ],
+   "hidden_ability": "Soundproof"
+  },
+  {
+   "national_dex": 461,
+   "name": "Weavile",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": "Pickpocket"
+  },
+  {
+   "national_dex": 462,
+   "name": "Magnezone",
+   "abilities": [
+    "Magnet Pull",
+    "Sturdy"
+   ],
+   "hidden_ability": "Analytic"
+  },
+  {
+   "national_dex": 463,
+   "name": "Lickilicky",
+   "abilities": [
+    "Own Tempo",
+    "Oblivious"
+   ],
+   "hidden_ability": "Cloud Nine"
+  },
+  {
+   "national_dex": 464,
+   "name": "Rhyperior",
+   "abilities": [
+    "Lightning Rod",
+    "Solid Rock"
+   ],
+   "hidden_ability": "Reckless"
+  },
+  {
+   "national_dex": 465,
+   "name": "Tangrowth",
+   "abilities": [
+    "Chlorophyll",
+    "Leaf Guard"
+   ],
+   "hidden_ability": "Regenerator"
+  },
+  {
+   "national_dex": 466,
+   "name": "Electivire",
+   "abilities": [
+    "Motor Drive"
+   ],
+   "hidden_ability": "Vital Spirit"
+  },
+  {
+   "national_dex": 467,
+   "name": "Magmortar",
+   "abilities": [
+    "Flame Body"
+   ],
+   "hidden_ability": "Vital Spirit"
+  },
+  {
+   "national_dex": 468,
+   "name": "Togekiss",
+   "abilities": [
+    "Hustle",
+    "Serene Grace"
+   ],
+   "hidden_ability": "Super Luck"
+  },
+  {
+   "national_dex": 469,
+   "name": "Yanmega",
+   "abilities": [
+    "Speed Boost",
+    "Tinted Lens"
+   ],
+   "hidden_ability": "Frisk"
+  },
+  {
+   "national_dex": 470,
+   "name": "Leafeon",
+   "abilities": [
+    "Leaf Guard"
+   ],
+   "hidden_ability": "Chlorophyll"
+  },
+  {
+   "national_dex": 471,
+   "name": "Glaceon",
+   "abilities": [
+    "Snow Cloak"
+   ],
+   "hidden_ability": "Ice Body"
+  },
+  {
+   "national_dex": 472,
+   "name": "Gliscor",
+   "abilities": [
+    "Hyper Cutter",
+    "Sand Veil"
+   ],
+   "hidden_ability": "Poison Heal"
+  },
+  {
+   "national_dex": 473,
+   "name": "Mamoswine",
+   "abilities": [
+    "Oblivious",
+    "Snow Cloak"
+   ],
+   "hidden_ability": "Thick Fat"
+  },
+  {
+   "national_dex": 474,
+   "name": "Porygon-Z",
+   "abilities": [
+    "Adaptability",
+    "Download"
+   ],
+   "hidden_ability": "Analytic"
+  },
+  {
+   "national_dex": 475,
+   "name": "Gallade",
+   "abilities": [
+    "Steadfast"
+   ],
+   "hidden_ability": "Justified"
+  },
+  {
+   "national_dex": 476,
+   "name": "Probopass",
+   "abilities": [
+    "Sturdy",
+    "Magnet Pull"
+   ],
+   "hidden_ability": "Sand Force"
+  },
+  {
+   "national_dex": 477,
+   "name": "Dusknoir",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": "Frisk"
+  },
+  {
+   "national_dex": 478,
+   "name": "Froslass",
+   "abilities": [
+    "Snow Cloak"
+   ],
+   "hidden_ability": "Cursed Body"
+  },
+  {
+   "national_dex": 479,
+   "name": "Rotom",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 480,
+   "name": "Uxie",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 481,
+   "name": "Mesprit",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 482,
+   "name": "Azelf",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 483,
+   "name": "Dialga",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 484,
+   "name": "Palkia",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 485,
+   "name": "Giratina",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 486,
+   "name": "Heatran",
+   "abilities": [
+    "Flash Fire"
+   ],
+   "hidden_ability": "Flame Body"
+  },
+  {
+   "national_dex": 487,
+   "name": "Regigigas",
+   "abilities": [
+    "Slow Start"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 488,
+   "name": "Cresselia",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 489,
+   "name": "Phione",
+   "abilities": [
+    "Hydration"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 490,
+   "name": "Manaphy",
+   "abilities": [
+    "Hydration"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 491,
+   "name": "Darkrai",
+   "abilities": [
+    "Bad Dreams"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 492,
+   "name": "Shaymin",
+   "abilities": [
+    "Natural Cure"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 493,
+   "name": "Arceus",
+   "abilities": [
+    "Multitype"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 494,
+   "name": "Victini",
+   "abilities": [
+    "Victory Star"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 495,
+   "name": "Snivy",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Contrary"
+  },
+  {
+   "national_dex": 496,
+   "name": "Servine",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Contrary"
+  },
+  {
+   "national_dex": 497,
+   "name": "Serperior",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Contrary"
+  },
+  {
+   "national_dex": 498,
+   "name": "Tepig",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Thick Fat"
+  },
+  {
+   "national_dex": 499,
+   "name": "Pignite",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Thick Fat"
+  },
+  {
+   "national_dex": 500,
+   "name": "Emboar",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Reckless"
+  },
+  {
+   "national_dex": 501,
+   "name": "Oshawott",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Shell Armor"
+  },
+  {
+   "national_dex": 502,
+   "name": "Dewott",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Shell Armor"
+  },
+  {
+   "national_dex": 503,
+   "name": "Samurott",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Shell Armor"
+  },
+  {
+   "national_dex": 504,
+   "name": "Patrat",
+   "abilities": [
+    "Run Away",
+    "Keen Eye"
+   ],
+   "hidden_ability": "Analytic"
+  },
+  {
+   "national_dex": 505,
+   "name": "Watchog",
+   "abilities": [
+    "Illuminate",
+    "Keen Eye"
+   ],
+   "hidden_ability": "Analytic"
+  },
+  {
+   "national_dex": 506,
+   "name": "Lillipup",
+   "abilities": [
+    "Vital Spirit",
+    "Pickup"
+   ],
+   "hidden_ability": "Run Away"
+  },
+  {
+   "national_dex": 507,
+   "name": "Herdier",
+   "abilities": [
+    "Intimidate",
+    "Sand Rush"
+   ],
+   "hidden_ability": "Scrappy"
+  },
+  {
+   "national_dex": 508,
+   "name": "Stoutland",
+   "abilities": [
+    "Intimidate",
+    "Sand Rush"
+   ],
+   "hidden_ability": "Scrappy"
+  },
+  {
+   "national_dex": 509,
+   "name": "Purrloin",
+   "abilities": [
+    "Limber",
+    "Unburden"
+   ],
+   "hidden_ability": "Prankster"
+  },
+  {
+   "national_dex": 510,
+   "name": "Liepard",
+   "abilities": [
+    "Limber",
+    "Unburden"
+   ],
+   "hidden_ability": "Prankster"
+  },
+  {
+   "national_dex": 511,
+   "name": "Pansage",
+   "abilities": [
+    "Gluttony"
+   ],
+   "hidden_ability": "Overgrow"
+  },
+  {
+   "national_dex": 512,
+   "name": "Simisage",
+   "abilities": [
+    "Gluttony"
+   ],
+   "hidden_ability": "Overgrow"
+  },
+  {
+   "national_dex": 513,
+   "name": "Pansear",
+   "abilities": [
+    "Gluttony"
+   ],
+   "hidden_ability": "Blaze"
+  },
+  {
+   "national_dex": 514,
+   "name": "Simisear",
+   "abilities": [
+    "Gluttony"
+   ],
+   "hidden_ability": "Blaze"
+  },
+  {
+   "national_dex": 515,
+   "name": "Panpour",
+   "abilities": [
+    "Gluttony"
+   ],
+   "hidden_ability": "Torrent"
+  },
+  {
+   "national_dex": 516,
+   "name": "Simipour",
+   "abilities": [
+    "Gluttony"
+   ],
+   "hidden_ability": "Torrent"
+  },
+  {
+   "national_dex": 517,
+   "name": "Munna",
+   "abilities": [
+    "Forewarn",
+    "Synchronize"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 518,
+   "name": "Musharna",
+   "abilities": [
+    "Forewarn",
+    "Synchronize"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 519,
+   "name": "Pidove",
+   "abilities": [
+    "Big Pecks",
+    "Super Luck"
+   ],
+   "hidden_ability": "Rivalry"
+  },
+  {
+   "national_dex": 520,
+   "name": "Tranquill",
+   "abilities": [
+    "Big Pecks",
+    "Super Luck"
+   ],
+   "hidden_ability": "Rivalry"
+  },
+  {
+   "national_dex": 521,
+   "name": "Unfezant",
+   "abilities": [
+    "Big Pecks",
+    "Super Luck"
+   ],
+   "hidden_ability": "Rivalry"
+  },
+  {
+   "national_dex": 522,
+   "name": "Blitzle",
+   "abilities": [
+    "Lightning Rod",
+    "Motor Drive"
+   ],
+   "hidden_ability": "Sap Sipper"
+  },
+  {
+   "national_dex": 523,
+   "name": "Zebstrika",
+   "abilities": [
+    "Lightning Rod",
+    "Motor Drive"
+   ],
+   "hidden_ability": "Sap Sipper"
+  },
+  {
+   "national_dex": 524,
+   "name": "Roggenrola",
+   "abilities": [
+    "Sturdy"
+   ],
+   "hidden_ability": "Sand Force"
+  },
+  {
+   "national_dex": 525,
+   "name": "Boldore",
+   "abilities": [
+    "Sturdy"
+   ],
+   "hidden_ability": "Sand Force"
+  },
+  {
+   "national_dex": 526,
+   "name": "Gigalith",
+   "abilities": [
+    "Sturdy",
+    "Sand Stream"
+   ],
+   "hidden_ability": "Sand Force"
+  },
+  {
+   "national_dex": 527,
+   "name": "Woobat",
+   "abilities": [
+    "Unaware",
+    "Klutz"
+   ],
+   "hidden_ability": "Simple"
+  },
+  {
+   "national_dex": 528,
+   "name": "Swoobat",
+   "abilities": [
+    "Unaware",
+    "Klutz"
+   ],
+   "hidden_ability": "Simple"
+  },
+  {
+   "national_dex": 529,
+   "name": "Drilbur",
+   "abilities": [
+    "Sand Rush",
+    "Sand Force"
+   ],
+   "hidden_ability": "Mold Breaker"
+  },
+  {
+   "national_dex": 530,
+   "name": "Excadrill",
+   "abilities": [
+    "Sand Rush",
+    "Sand Force"
+   ],
+   "hidden_ability": "Mold Breaker"
+  },
+  {
+   "national_dex": 531,
+   "name": "Audino",
+   "abilities": [
+    "Healer",
+    "Regenerator"
+   ],
+   "hidden_ability": "Klutz"
+  },
+  {
+   "national_dex": 532,
+   "name": "Timburr",
+   "abilities": [
+    "Guts",
+    "Sheer Force"
+   ],
+   "hidden_ability": "Iron Fist"
+  },
+  {
+   "national_dex": 533,
+   "name": "Gurdurr",
+   "abilities": [
+    "Guts",
+    "Sheer Force"
+   ],
+   "hidden_ability": "Iron Fist"
+  },
+  {
+   "national_dex": 534,
+   "name": "Conkeldurr",
+   "abilities": [
+    "Guts",
+    "Sheer Force"
+   ],
+   "hidden_ability": "Iron Fist"
+  },
+  {
+   "national_dex": 535,
+   "name": "Tympole",
+   "abilities": [
+    "Swift Swim",
+    "Hydration"
+   ],
+   "hidden_ability": "Water Absorb"
+  },
+  {
+   "national_dex": 536,
+   "name": "Palpitoad",
+   "abilities": [
+    "Swift Swim",
+    "Hydration"
+   ],
+   "hidden_ability": "Water Absorb"
+  },
+  {
+   "national_dex": 537,
+   "name": "Seismitoad",
+   "abilities": [
+    "Swift Swim",
+    "Poison Touch"
+   ],
+   "hidden_ability": "Water Absorb"
+  },
+  {
+   "national_dex": 538,
+   "name": "Throh",
+   "abilities": [
+    "Guts",
+    "Inner Focus"
+   ],
+   "hidden_ability": "Mold Breaker"
+  },
+  {
+   "national_dex": 539,
+   "name": "Sawk",
+   "abilities": [
+    "Sturdy",
+    "Inner Focus"
+   ],
+   "hidden_ability": "Mold Breaker"
+  },
+  {
+   "national_dex": 540,
+   "name": "Sewaddle",
+   "abilities": [
+    "Swarm",
+    "Chlorophyll"
+   ],
+   "hidden_ability": "Overcoat"
+  },
+  {
+   "national_dex": 541,
+   "name": "Leavanny",
+   "abilities": [
+    "Swarm",
+    "Chlorophyll"
+   ],
+   "hidden_ability": "Overcoat"
+  },
+  {
+   "national_dex": 542,
+   "name": "Swadloon",
+   "abilities": [
+    "Leaf Guard",
+    "Chlorophyll"
+   ],
+   "hidden_ability": "Overcoat"
+  },
+  {
+   "national_dex": 543,
+   "name": "Venipede",
+   "abilities": [
+    "Poison Point",
+    "Swarm"
+   ],
+   "hidden_ability": "Quick Feet"
+  },
+  {
+   "national_dex": 544,
+   "name": "Whirlipede",
+   "abilities": [
+    "Poison Point",
+    "Swarm"
+   ],
+   "hidden_ability": "Quick Feet"
+  },
+  {
+   "national_dex": 545,
+   "name": "Scolipede",
+   "abilities": [
+    "Poison Point",
+    "Swarm"
+   ],
+   "hidden_ability": "Quick Feet"
+  },
+  {
+   "national_dex": 546,
+   "name": "Cottonee",
+   "abilities": [
+    "Prankster",
+    "Infiltrator"
+   ],
+   "hidden_ability": "Chlorophyll"
+  },
+  {
+   "national_dex": 547,
+   "name": "Whimsicott",
+   "abilities": [
+    "Prankster",
+    "Infiltrator"
+   ],
+   "hidden_ability": "Chlorophyll"
+  },
+  {
+   "national_dex": 548,
+   "name": "Petilil",
+   "abilities": [
+    "Chlorophyll",
+    "Own Tempo"
+   ],
+   "hidden_ability": "Leaf Guard"
+  },
+  {
+   "national_dex": 549,
+   "name": "Lilligant",
+   "abilities": [
+    "Chlorophyll",
+    "Own Tempo"
+   ],
+   "hidden_ability": "Leaf Guard"
+  },
+  {
+   "national_dex": 550,
+   "name": "Basculin",
+   "abilities": [
+    "Reckless",
+    "Adaptability"
+   ],
+   "hidden_ability": "Mold Breaker"
+  },
+  {
+   "national_dex": 551,
+   "name": "Sandile",
+   "abilities": [
+    "Intimidate",
+    "Moxie"
+   ],
+   "hidden_ability": "Anger Point"
+  },
+  {
+   "national_dex": 552,
+   "name": "Krokorok",
+   "abilities": [
+    "Intimidate",
+    "Moxie"
+   ],
+   "hidden_ability": "Anger Point"
+  },
+  {
+   "national_dex": 553,
+   "name": "Krookodile",
+   "abilities": [
+    "Intimidate",
+    "Moxie"
+   ],
+   "hidden_ability": "Anger Point"
+  },
+  {
+   "national_dex": 554,
+   "name": "Darumaka",
+   "abilities": [
+    "Hustle"
+   ],
+   "hidden_ability": "Inner Focus"
+  },
+  {
+   "national_dex": 555,
+   "name": "Darmanitan",
+   "abilities": [
+    "Sheer Force"
+   ],
+   "hidden_ability": "Zen Mode"
+  },
+  {
+   "national_dex": 556,
+   "name": "Maractus",
+   "abilities": [
+    "Water Absorb",
+    "Chlorophyll"
+   ],
+   "hidden_ability": "Storm Drain"
+  },
+  {
+   "national_dex": 557,
+   "name": "Dwebble",
+   "abilities": [
+    "Sturdy",
+    "Shell Armor"
+   ],
+   "hidden_ability": "Weak Armor"
+  },
+  {
+   "national_dex": 558,
+   "name": "Crustle",
+   "abilities": [
+    "Sturdy",
+    "Shell Armor"
+   ],
+   "hidden_ability": "Weak Armor"
+  },
+  {
+   "national_dex": 559,
+   "name": "Scraggy",
+   "abilities": [
+    "Shed Skin",
+    "Moxie"
+   ],
+   "hidden_ability": "Intimidate"
+  },
+  {
+   "national_dex": 560,
+   "name": "Scrafty",
+   "abilities": [
+    "Shed Skin",
+    "Moxie"
+   ],
+   "hidden_ability": "Intimidate"
+  },
+  {
+   "national_dex": 561,
+   "name": "Sigilyph",
+   "abilities": [
+    "Wonder Skin",
+    "Magic Guard"
+   ],
+   "hidden_ability": "Tinted Lens"
+  },
+  {
+   "national_dex": 562,
+   "name": "Yamask",
+   "abilities": [
+    "Mummy"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 563,
+   "name": "Cofagrigus",
+   "abilities": [
+    "Mummy"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 564,
+   "name": "Tirtouga",
+   "abilities": [
+    "Solid Rock",
+    "Sturdy"
+   ],
+   "hidden_ability": "Swift Swim"
+  },
+  {
+   "national_dex": 565,
+   "name": "Carracosta",
+   "abilities": [
+    "Solid Rock",
+    "Sturdy"
+   ],
+   "hidden_ability": "Swift Swim"
+  },
+  {
+   "national_dex": 566,
+   "name": "Archen",
+   "abilities": [
+    "Defeatist"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 567,
+   "name": "Archeops",
+   "abilities": [
+    "Defeatist"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 568,
+   "name": "Trubbish",
+   "abilities": [
+    "Stench",
+    "Sticky Hold"
+   ],
+   "hidden_ability": "Aftermath"
+  },
+  {
+   "national_dex": 569,
+   "name": "Garbodor",
+   "abilities": [
+    "Stench",
+    "Weak Armor"
+   ],
+   "hidden_ability": "Aftermath"
+  },
+  {
+   "national_dex": 570,
+   "name": "Zorua",
+   "abilities": [
+    "Illusion"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 571,
+   "name": "Zoroark",
+   "abilities": [
+    "Illusion"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 572,
+   "name": "Minccino",
+   "abilities": [
+    "Cute Charm",
+    "Technician"
+   ],
+   "hidden_ability": "Skill Link"
+  },
+  {
+   "national_dex": 573,
+   "name": "Cinccino",
+   "abilities": [
+    "Cute Charm",
+    "Technician"
+   ],
+   "hidden_ability": "Skill Link"
+  },
+  {
+   "national_dex": 574,
+   "name": "Gothita",
+   "abilities": [
+    "Frisk",
+    "Competitive"
+   ],
+   "hidden_ability": "Shadow Tag"
+  },
+  {
+   "national_dex": 575,
+   "name": "Gothorita",
+   "abilities": [
+    "Frisk",
+    "Competitive"
+   ],
+   "hidden_ability": "Shadow Tag"
+  },
+  {
+   "national_dex": 576,
+   "name": "Gothitelle",
+   "abilities": [
+    "Frisk",
+    "Competitive"
+   ],
+   "hidden_ability": "Shadow Tag"
+  },
+  {
+   "national_dex": 577,
+   "name": "Solosis",
+   "abilities": [
+    "Overcoat",
+    "Magic Guard"
+   ],
+   "hidden_ability": "Regenerator"
+  },
+  {
+   "national_dex": 578,
+   "name": "Duosion",
+   "abilities": [
+    "Overcoat",
+    "Magic Guard"
+   ],
+   "hidden_ability": "Regenerator"
+  },
+  {
+   "national_dex": 579,
+   "name": "Reuniclus",
+   "abilities": [
+    "Overcoat",
+    "Magic Guard"
+   ],
+   "hidden_ability": "Regenerator"
+  },
+  {
+   "national_dex": 580,
+   "name": "Ducklett",
+   "abilities": [
+    "Keen Eye",
+    "Big Pecks"
+   ],
+   "hidden_ability": "Hydration"
+  },
+  {
+   "national_dex": 581,
+   "name": "Swanna",
+   "abilities": [
+    "Keen Eye",
+    "Big Pecks"
+   ],
+   "hidden_ability": "Hydration"
+  },
+  {
+   "national_dex": 582,
+   "name": "Vanillite",
+   "abilities": [
+    "Ice Body",
+    "Snow Cloak"
+   ],
+   "hidden_ability": "Weak Armor"
+  },
+  {
+   "national_dex": 583,
+   "name": "Vanillish",
+   "abilities": [
+    "Ice Body",
+    "Snow Cloak"
+   ],
+   "hidden_ability": "Weak Armor"
+  },
+  {
+   "national_dex": 584,
+   "name": "Vanilluxe",
+   "abilities": [
+    "Ice Body",
+    "Snow Warning"
+   ],
+   "hidden_ability": "Weak Armor"
+  },
+  {
+   "national_dex": 585,
+   "name": "Deerling",
+   "abilities": [
+    "Chlorophyll",
+    "Sap Sipper"
+   ],
+   "hidden_ability": "Serene Grace"
+  },
+  {
+   "national_dex": 586,
+   "name": "Sawsbuck",
+   "abilities": [
+    "Chlorophyll",
+    "Sap Sipper"
+   ],
+   "hidden_ability": "Serene Grace"
+  },
+  {
+   "national_dex": 587,
+   "name": "Emolga",
+   "abilities": [
+    "Static"
+   ],
+   "hidden_ability": "Motor Drive"
+  },
+  {
+   "national_dex": 588,
+   "name": "Karrablast",
+   "abilities": [
+    "Swarm",
+    "Shed Skin"
+   ],
+   "hidden_ability": "No Guard"
+  },
+  {
+   "national_dex": 589,
+   "name": "Escavalier",
+   "abilities": [
+    "Swarm",
+    "Shell Armor"
+   ],
+   "hidden_ability": "Overcoat"
+  },
+  {
+   "national_dex": 590,
+   "name": "Foongus",
+   "abilities": [
+    "Effect Spore"
+   ],
+   "hidden_ability": "Regenerator"
+  },
+  {
+   "national_dex": 591,
+   "name": "Amoonguss",
+   "abilities": [
+    "Effect Spore"
+   ],
+   "hidden_ability": "Regenerator"
+  },
+  {
+   "national_dex": 592,
+   "name": "Frillish",
+   "abilities": [
+    "Water Absorb",
+    "Cursed Body"
+   ],
+   "hidden_ability": "Damp"
+  },
+  {
+   "national_dex": 593,
+   "name": "Jellicent",
+   "abilities": [
+    "Water Absorb",
+    "Cursed Body"
+   ],
+   "hidden_ability": "Damp"
+  },
+  {
+   "national_dex": 594,
+   "name": "Alomomola",
+   "abilities": [
+    "Healer",
+    "Hydration"
+   ],
+   "hidden_ability": "Regenerator"
+  },
+  {
+   "national_dex": 595,
+   "name": "Joltik",
+   "abilities": [
+    "Compound Eyes",
+    "Unnerve"
+   ],
+   "hidden_ability": "Swarm"
+  },
+  {
+   "national_dex": 596,
+   "name": "Galvantula",
+   "abilities": [
+    "Compound Eyes",
+    "Unnerve"
+   ],
+   "hidden_ability": "Swarm"
+  },
+  {
+   "national_dex": 597,
+   "name": "Ferroseed",
+   "abilities": [
+    "Iron Barbs"
+   ],
+   "hidden_ability": "Anticipation"
+  },
+  {
+   "national_dex": 598,
+   "name": "Ferrothorn",
+   "abilities": [
+    "Iron Barbs"
+   ],
+   "hidden_ability": "Anticipation"
+  },
+  {
+   "national_dex": 599,
+   "name": "Klink",
+   "abilities": [
+    "Plus",
+    "Minus"
+   ],
+   "hidden_ability": "Clear Body"
+  },
+  {
+   "national_dex": 600,
+   "name": "Klang",
+   "abilities": [
+    "Plus",
+    "Minus"
+   ],
+   "hidden_ability": "Clear Body"
+  },
+  {
+   "national_dex": 601,
+   "name": "Klinklang",
+   "abilities": [
+    "Plus",
+    "Minus"
+   ],
+   "hidden_ability": "Clear Body"
+  },
+  {
+   "national_dex": 602,
+   "name": "Tynamo",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 603,
+   "name": "Eelektrik",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 604,
+   "name": "Eelektross",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 605,
+   "name": "Elgyem",
+   "abilities": [
+    "Telepathy",
+    "Synchronize"
+   ],
+   "hidden_ability": "Analytic"
+  },
+  {
+   "national_dex": 606,
+   "name": "Beheeyem",
+   "abilities": [
+    "Telepathy",
+    "Synchronize"
+   ],
+   "hidden_ability": "Analytic"
+  },
+  {
+   "national_dex": 607,
+   "name": "Litwick",
+   "abilities": [
+    "Flash Fire",
+    "Flame Body"
+   ],
+   "hidden_ability": "Infiltrator"
+  },
+  {
+   "national_dex": 608,
+   "name": "Lampent",
+   "abilities": [
+    "Flash Fire",
+    "Flame Body"
+   ],
+   "hidden_ability": "Infiltrator"
+  },
+  {
+   "national_dex": 609,
+   "name": "Chandelure",
+   "abilities": [
+    "Flash Fire",
+    "Flame Body"
+   ],
+   "hidden_ability": "Infiltrator"
+  },
+  {
+   "national_dex": 610,
+   "name": "Axew",
+   "abilities": [
+    "Rivalry",
+    "Mold Breaker"
+   ],
+   "hidden_ability": "Unnerve"
+  },
+  {
+   "national_dex": 611,
+   "name": "Fraxure",
+   "abilities": [
+    "Rivalry",
+    "Mold Breaker"
+   ],
+   "hidden_ability": "Unnerve"
+  },
+  {
+   "national_dex": 612,
+   "name": "Haxorus",
+   "abilities": [
+    "Rivalry",
+    "Mold Breaker"
+   ],
+   "hidden_ability": "Unnerve"
+  },
+  {
+   "national_dex": 613,
+   "name": "Cubchoo",
+   "abilities": [
+    "Snow Cloak",
+    "Slush Rush"
+   ],
+   "hidden_ability": "Rattled"
+  },
+  {
+   "national_dex": 614,
+   "name": "Beartic",
+   "abilities": [
+    "Snow Cloak",
+    "Slush Rush"
+   ],
+   "hidden_ability": "Rattled"
+  },
+  {
+   "national_dex": 615,
+   "name": "Cryogonal",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 616,
+   "name": "Shelmet",
+   "abilities": [
+    "Hydration",
+    "Shell Armor"
+   ],
+   "hidden_ability": "Overcoat"
+  },
+  {
+   "national_dex": 617,
+   "name": "Accelgor",
+   "abilities": [
+    "Hydration",
+    "Sticky Hold"
+   ],
+   "hidden_ability": "Unburden"
+  },
+  {
+   "national_dex": 618,
+   "name": "Stunfisk",
+   "abilities": [
+    "Static",
+    "Limber"
+   ],
+   "hidden_ability": "Sand Veil"
+  },
+  {
+   "national_dex": 619,
+   "name": "Mienfoo",
+   "abilities": [
+    "Inner Focus",
+    "Regenerator"
+   ],
+   "hidden_ability": "Reckless"
+  },
+  {
+   "national_dex": 620,
+   "name": "Mienshao",
+   "abilities": [
+    "Inner Focus",
+    "Regenerator"
+   ],
+   "hidden_ability": "Reckless"
+  },
+  {
+   "national_dex": 621,
+   "name": "Druddigon",
+   "abilities": [
+    "Rough Skin",
+    "Sheer Force"
+   ],
+   "hidden_ability": "Mold Breaker"
+  },
+  {
+   "national_dex": 622,
+   "name": "Golett",
+   "abilities": [
+    "Iron Fist",
+    "Klutz"
+   ],
+   "hidden_ability": "No Guard"
+  },
+  {
+   "national_dex": 623,
+   "name": "Golurk",
+   "abilities": [
+    "Iron Fist",
+    "Klutz"
+   ],
+   "hidden_ability": "No Guard"
+  },
+  {
+   "national_dex": 624,
+   "name": "Pawniard",
+   "abilities": [
+    "Defiant",
+    "Inner Focus"
+   ],
+   "hidden_ability": "Pressure"
+  },
+  {
+   "national_dex": 625,
+   "name": "Bisharp",
+   "abilities": [
+    "Defiant",
+    "Inner Focus"
+   ],
+   "hidden_ability": "Pressure"
+  },
+  {
+   "national_dex": 626,
+   "name": "Bouffalant",
+   "abilities": [
+    "Reckless",
+    "Sap Sipper"
+   ],
+   "hidden_ability": "Soundproof"
+  },
+  {
+   "national_dex": 627,
+   "name": "Rufflet",
+   "abilities": [
+    "Keen Eye",
+    "Sheer Force"
+   ],
+   "hidden_ability": "Hustle"
+  },
+  {
+   "national_dex": 628,
+   "name": "Braviary",
+   "abilities": [
+    "Keen Eye",
+    "Sheer Force"
+   ],
+   "hidden_ability": "Defiant"
+  },
+  {
+   "national_dex": 629,
+   "name": "Vullaby",
+   "abilities": [
+    "Big Pecks",
+    "Overcoat"
+   ],
+   "hidden_ability": "Weak Armor"
+  },
+  {
+   "national_dex": 630,
+   "name": "Mandibuzz",
+   "abilities": [
+    "Big Pecks",
+    "Overcoat"
+   ],
+   "hidden_ability": "Weak Armor"
+  },
+  {
+   "national_dex": 631,
+   "name": "Heatmor",
+   "abilities": [
+    "Gluttony",
+    "Flash Fire"
+   ],
+   "hidden_ability": "White Smoke"
+  },
+  {
+   "national_dex": 632,
+   "name": "Durant",
+   "abilities": [
+    "Swarm",
+    "Hustle"
+   ],
+   "hidden_ability": "Truant"
+  },
+  {
+   "national_dex": 633,
+   "name": "Deino",
+   "abilities": [
+    "Hustle"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 634,
+   "name": "Zweilous",
+   "abilities": [
+    "Hustle"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 635,
+   "name": "Hydreigon",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 636,
+   "name": "Larvesta",
+   "abilities": [
+    "Flame Body"
+   ],
+   "hidden_ability": "Swarm"
+  },
+  {
+   "national_dex": 637,
+   "name": "Volcarona",
+   "abilities": [
+    "Flame Body"
+   ],
+   "hidden_ability": "Swarm"
+  },
+  {
+   "national_dex": 638,
+   "name": "Cobalion",
+   "abilities": [
+    "Justified"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 639,
+   "name": "Terrakion",
+   "abilities": [
+    "Justified"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 640,
+   "name": "Virizion",
+   "abilities": [
+    "Justified"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 641,
+   "name": "Tornadus",
+   "abilities": [
+    "Prankster"
+   ],
+   "hidden_ability": "Defiant"
+  },
+  {
+   "national_dex": 642,
+   "name": "Thundurus",
+   "abilities": [
+    "Prankster"
+   ],
+   "hidden_ability": "Defiant"
+  },
+  {
+   "national_dex": 643,
+   "name": "Reshiram",
+   "abilities": [
+    "Turboblaze"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 644,
+   "name": "Zekrom",
+   "abilities": [
+    "Teravolt"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 645,
+   "name": "Landorus",
+   "abilities": [
+    "Sand Force"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 646,
+   "name": "Kyurem",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 647,
+   "name": "Keldeo",
+   "abilities": [
+    "Justified"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 648,
+   "name": "Meloetta",
+   "abilities": [
+    "Serene Grace"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 649,
+   "name": "Genesect",
+   "abilities": [
+    "Download"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 650,
+   "name": "Chespin",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Bulletproof"
+  },
+  {
+   "national_dex": 651,
+   "name": "Quilladin",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Bulletproof"
+  },
+  {
+   "national_dex": 652,
+   "name": "Chesnaught",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Bulletproof"
+  },
+  {
+   "national_dex": 653,
+   "name": "Fennekin",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Magician"
+  },
+  {
+   "national_dex": 654,
+   "name": "Braixen",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Magician"
+  },
+  {
+   "national_dex": 655,
+   "name": "Delphox",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Magician"
+  },
+  {
+   "national_dex": 656,
+   "name": "Froakie",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Protean"
+  },
+  {
+   "national_dex": 657,
+   "name": "Frogadier",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Protean"
+  },
+  {
+   "national_dex": 658,
+   "name": "Greninja",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Protean"
+  },
+  {
+   "national_dex": 659,
+   "name": "Bunnelby",
+   "abilities": [
+    "Pickup",
+    "Cheek Pouch"
+   ],
+   "hidden_ability": "Huge Power"
+  },
+  {
+   "national_dex": 660,
+   "name": "Diggersby",
+   "abilities": [
+    "Pickup",
+    "Cheek Pouch"
+   ],
+   "hidden_ability": "Huge Power"
+  },
+  {
+   "national_dex": 661,
+   "name": "Fletchling",
+   "abilities": [
+    "Big Pecks"
+   ],
+   "hidden_ability": "Gale Wings"
+  },
+  {
+   "national_dex": 662,
+   "name": "Fletchinder",
+   "abilities": [
+    "Flame Body"
+   ],
+   "hidden_ability": "Gale Wings"
+  },
+  {
+   "national_dex": 663,
+   "name": "Talonflame",
+   "abilities": [
+    "Flame Body"
+   ],
+   "hidden_ability": "Gale Wings"
+  },
+  {
+   "national_dex": 664,
+   "name": "Scatterbug",
+   "abilities": [
+    "Shield Dust",
+    "Compound Eyes"
+   ],
+   "hidden_ability": "Friend Guard"
+  },
+  {
+   "national_dex": 665,
+   "name": "Vivillon",
+   "abilities": [
+    "Shield Dust",
+    "Compound Eyes"
+   ],
+   "hidden_ability": "Friend Guard"
+  },
+  {
+   "national_dex": 666,
+   "name": "Spewpa",
+   "abilities": [
+    "Shed Skin"
+   ],
+   "hidden_ability": "Friend Guard"
+  },
+  {
+   "national_dex": 667,
+   "name": "Litleo",
+   "abilities": [
+    "Rivalry",
+    "Unnerve"
+   ],
+   "hidden_ability": "Moxie"
+  },
+  {
+   "national_dex": 668,
+   "name": "Pyroar",
+   "abilities": [
+    "Rivalry",
+    "Unnerve"
+   ],
+   "hidden_ability": "Moxie"
+  },
+  {
+   "national_dex": 669,
+   "name": "Flabébé",
+   "abilities": [
+    "Flower Veil"
+   ],
+   "hidden_ability": "Symbiosis"
+  },
+  {
+   "national_dex": 670,
+   "name": "Floette",
+   "abilities": [
+    "Flower Veil"
+   ],
+   "hidden_ability": "Symbiosis"
+  },
+  {
+   "national_dex": 671,
+   "name": "Florges",
+   "abilities": [
+    "Flower Veil"
+   ],
+   "hidden_ability": "Symbiosis"
+  },
+  {
+   "national_dex": 672,
+   "name": "Skiddo",
+   "abilities": [
+    "Sap Sipper"
+   ],
+   "hidden_ability": "Grass Pelt"
+  },
+  {
+   "national_dex": 673,
+   "name": "Gogoat",
+   "abilities": [
+    "Sap Sipper"
+   ],
+   "hidden_ability": "Grass Pelt"
+  },
+  {
+   "national_dex": 674,
+   "name": "Pancham",
+   "abilities": [
+    "Iron Fist",
+    "Mold Breaker"
+   ],
+   "hidden_ability": "Scrappy"
+  },
+  {
+   "national_dex": 675,
+   "name": "Pangoro",
+   "abilities": [
+    "Iron Fist",
+    "Mold Breaker"
+   ],
+   "hidden_ability": "Scrappy"
+  },
+  {
+   "national_dex": 676,
+   "name": "Furfrou",
+   "abilities": [
+    "Fur Coat"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 677,
+   "name": "Espurr",
+   "abilities": [
+    "Keen Eye",
+    "Infiltrator"
+   ],
+   "hidden_ability": "Own Tempo"
+  },
+  {
+   "national_dex": 678,
+   "name": "Meowstic",
+   "abilities": [
+    "Keen Eye",
+    "Infiltrator"
+   ],
+   "hidden_ability": "Prankster"
+  },
+  {
+   "national_dex": 679,
+   "name": "Honedge",
+   "abilities": [
+    "No Guard"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 680,
+   "name": "Doublade",
+   "abilities": [
+    "No Guard"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 681,
+   "name": "Aegislash",
+   "abilities": [
+    "Stance Change"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 682,
+   "name": "Spritzee",
+   "abilities": [
+    "Healer"
+   ],
+   "hidden_ability": "Aroma Veil"
+  },
+  {
+   "national_dex": 683,
+   "name": "Aromatisse",
+   "abilities": [
+    "Healer"
+   ],
+   "hidden_ability": "Aroma Veil"
+  },
+  {
+   "national_dex": 684,
+   "name": "Swirlix",
+   "abilities": [
+    "Sweet Veil"
+   ],
+   "hidden_ability": "Unburden"
+  },
+  {
+   "national_dex": 685,
+   "name": "Slurpuff",
+   "abilities": [
+    "Sweet Veil"
+   ],
+   "hidden_ability": "Unburden"
+  },
+  {
+   "national_dex": 686,
+   "name": "Inkay",
+   "abilities": [
+    "Contrary",
+    "Suction Cups"
+   ],
+   "hidden_ability": "Infiltrator"
+  },
+  {
+   "national_dex": 687,
+   "name": "Malamar",
+   "abilities": [
+    "Contrary",
+    "Suction Cups"
+   ],
+   "hidden_ability": "Infiltrator"
+  },
+  {
+   "national_dex": 688,
+   "name": "Binacle",
+   "abilities": [
+    "Sniper",
+    "Tough Claws"
+   ],
+   "hidden_ability": "Pickpocket"
+  },
+  {
+   "national_dex": 689,
+   "name": "Barbaracle",
+   "abilities": [
+    "Sniper",
+    "Tough Claws"
+   ],
+   "hidden_ability": "Pickpocket"
+  },
+  {
+   "national_dex": 690,
+   "name": "Skrelp",
+   "abilities": [
+    "Poison Point",
+    "Poison Touch"
+   ],
+   "hidden_ability": "Adaptability"
+  },
+  {
+   "national_dex": 691,
+   "name": "Dragalge",
+   "abilities": [
+    "Poison Point",
+    "Poison Touch"
+   ],
+   "hidden_ability": "Adaptability"
+  },
+  {
+   "national_dex": 692,
+   "name": "Clauncher",
+   "abilities": [
+    "Mega Launcher"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 693,
+   "name": "Clawitzer",
+   "abilities": [
+    "Mega Launcher"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 694,
+   "name": "Helioptile",
+   "abilities": [
+    "Dry Skin",
+    "Sand Veil"
+   ],
+   "hidden_ability": "Solar Power"
+  },
+  {
+   "national_dex": 695,
+   "name": "Heliolisk",
+   "abilities": [
+    "Dry Skin",
+    "Sand Veil"
+   ],
+   "hidden_ability": "Solar Power"
+  },
+  {
+   "national_dex": 696,
+   "name": "Tyrunt",
+   "abilities": [
+    "Strong Jaw"
+   ],
+   "hidden_ability": "Sturdy"
+  },
+  {
+   "national_dex": 697,
+   "name": "Tyrantrum",
+   "abilities": [
+    "Strong Jaw"
+   ],
+   "hidden_ability": "Rock Head"
+  },
+  {
+   "national_dex": 698,
+   "name": "Amaura",
+   "abilities": [
+    "Refrigerate"
+   ],
+   "hidden_ability": "Snow Warning"
+  },
+  {
+   "national_dex": 699,
+   "name": "Aurorus",
+   "abilities": [
+    "Refrigerate"
+   ],
+   "hidden_ability": "Snow Warning"
+  },
+  {
+   "national_dex": 700,
+   "name": "Sylveon",
+   "abilities": [
+    "Cute Charm"
+   ],
+   "hidden_ability": "Pixilate"
+  },
+  {
+   "national_dex": 701,
+   "name": "Hawlucha",
+   "abilities": [
+    "Limber",
+    "Unburden"
+   ],
+   "hidden_ability": "Mold Breaker"
+  },
+  {
+   "national_dex": 702,
+   "name": "Dedenne",
+   "abilities": [
+    "Cheek Pouch",
+    "Pickup"
+   ],
+   "hidden_ability": "Plus"
+  },
+  {
+   "national_dex": 703,
+   "name": "Carbink",
+   "abilities": [
+    "Clear Body"
+   ],
+   "hidden_ability": "Sturdy"
+  },
+  {
+   "national_dex": 704,
+   "name": "Goomy",
+   "abilities": [
+    "Sap Sipper",
+    "Hydration"
+   ],
+   "hidden_ability": "Gooey"
+  },
+  {
+   "national_dex": 705,
+   "name": "Sliggoo",
+   "abilities": [
+    "Sap Sipper",
+    "Hydration"
+   ],
+   "hidden_ability": "Gooey"
+  },
+  {
+   "national_dex": 706,
+   "name": "Goodra",
+   "abilities": [
+    "Sap Sipper",
+    "Hydration"
+   ],
+   "hidden_ability": "Gooey"
+  },
+  {
+   "national_dex": 707,
+   "name": "Klefki",
+   "abilities": [
+    "Prankster"
+   ],
+   "hidden_ability": "Magician"
+  },
+  {
+   "national_dex": 708,
+   "name": "Phantump",
+   "abilities": [
+    "Natural Cure",
+    "Frisk"
+   ],
+   "hidden_ability": "Harvest"
+  },
+  {
+   "national_dex": 709,
+   "name": "Trevenant",
+   "abilities": [
+    "Natural Cure",
+    "Frisk"
+   ],
+   "hidden_ability": "Harvest"
+  },
+  {
+   "national_dex": 710,
+   "name": "Pumpkaboo",
+   "abilities": [
+    "Pickup",
+    "Frisk"
+   ],
+   "hidden_ability": "Insomnia"
+  },
+  {
+   "national_dex": 711,
+   "name": "Gourgeist",
+   "abilities": [
+    "Pickup",
+    "Frisk"
+   ],
+   "hidden_ability": "Insomnia"
+  },
+  {
+   "national_dex": 712,
+   "name": "Bergmite",
+   "abilities": [
+    "Own Tempo",
+    "Ice Body"
+   ],
+   "hidden_ability": "Sturdy"
+  },
+  {
+   "national_dex": 713,
+   "name": "Avalugg",
+   "abilities": [
+    "Own Tempo",
+    "Ice Body"
+   ],
+   "hidden_ability": "Sturdy"
+  },
+  {
+   "national_dex": 714,
+   "name": "Noibat",
+   "abilities": [
+    "Frisk",
+    "Infiltrator"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 715,
+   "name": "Noivern",
+   "abilities": [
+    "Frisk",
+    "Infiltrator"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 716,
+   "name": "Xerneas",
+   "abilities": [
+    "Fairy Aura"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 717,
+   "name": "Yveltal",
+   "abilities": [
+    "Dark Aura"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 718,
+   "name": "Zygarde",
+   "abilities": [
+    "Aura Break"
+   ],
+   "hidden_ability": "Power Construct"
+  },
+  {
+   "national_dex": 719,
+   "name": "Diancie",
+   "abilities": [
+    "Clear Body"
+   ],
+   "hidden_ability": "Magic Bounce"
+  },
+  {
+   "national_dex": 720,
+   "name": "Hoopa",
+   "abilities": [
+    "Magician"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 721,
+   "name": "Volcanion",
+   "abilities": [
+    "Water Absorb"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 722,
+   "name": "Rowlet",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Long Reach"
+  },
+  {
+   "national_dex": 723,
+   "name": "Dartrix",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Long Reach"
+  },
+  {
+   "national_dex": 724,
+   "name": "Decidueye",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Long Reach"
+  },
+  {
+   "national_dex": 725,
+   "name": "Litten",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Intimidate"
+  },
+  {
+   "national_dex": 726,
+   "name": "Torracat",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Intimidate"
+  },
+  {
+   "national_dex": 727,
+   "name": "Incineroar",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Intimidate"
+  },
+  {
+   "national_dex": 728,
+   "name": "Popplio",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Liquid Voice"
+  },
+  {
+   "national_dex": 729,
+   "name": "Brionne",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Liquid Voice"
+  },
+  {
+   "national_dex": 730,
+   "name": "Primarina",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Liquid Voice"
+  },
+  {
+   "national_dex": 731,
+   "name": "Pikipek",
+   "abilities": [
+    "Keen Eye",
+    "Skill Link"
+   ],
+   "hidden_ability": "Pickup"
+  },
+  {
+   "national_dex": 732,
+   "name": "Trumbeak",
+   "abilities": [
+    "Keen Eye",
+    "Skill Link"
+   ],
+   "hidden_ability": "Pickup"
+  },
+  {
+   "national_dex": 733,
+   "name": "Toucannon",
+   "abilities": [
+    "Keen Eye",
+    "Skill Link"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 734,
+   "name": "Yungoos",
+   "abilities": [
+    "Stakeout",
+    "Strong Jaw"
+   ],
+   "hidden_ability": "Adaptability"
+  },
+  {
+   "national_dex": 735,
+   "name": "Gumshoos",
+   "abilities": [
+    "Stakeout",
+    "Strong Jaw"
+   ],
+   "hidden_ability": "Adaptability"
+  },
+  {
+   "national_dex": 736,
+   "name": "Grubbin",
+   "abilities": [
+    "Swarm"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 737,
+   "name": "Charjabug",
+   "abilities": [
+    "Battery"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 738,
+   "name": "Vikavolt",
+   "abilities": [
+    "Levitate"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 739,
+   "name": "Crabrawler",
+   "abilities": [
+    "Hyper Cutter",
+    "Iron Fist"
+   ],
+   "hidden_ability": "Anger Point"
+  },
+  {
+   "national_dex": 740,
+   "name": "Crabominable",
+   "abilities": [
+    "Hyper Cutter",
+    "Iron Fist"
+   ],
+   "hidden_ability": "Anger Point"
+  },
+  {
+   "national_dex": 741,
+   "name": "Oricorio",
+   "abilities": [
+    "Dancer"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 742,
+   "name": "Cutiefly",
+   "abilities": [
+    "Honey Gather",
+    "Shield Dust"
+   ],
+   "hidden_ability": "Sweet Veil"
+  },
+  {
+   "national_dex": 743,
+   "name": "Ribombee",
+   "abilities": [
+    "Honey Gather",
+    "Shield Dust"
+   ],
+   "hidden_ability": "Sweet Veil"
+  },
+  {
+   "national_dex": 744,
+   "name": "Rockruff",
+   "abilities": [
+    "Keen Eye",
+    "Vital Spirit"
+   ],
+   "hidden_ability": "Steadfast"
+  },
+  {
+   "national_dex": 745,
+   "name": "Lycanroc",
+   "abilities": [
+    "Keen Eye",
+    "Sand Rush"
+   ],
+   "hidden_ability": "Steadfast"
+  },
+  {
+   "national_dex": 746,
+   "name": "Wishiwashi",
+   "abilities": [
+    "Schooling"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 747,
+   "name": "Mareanie",
+   "abilities": [
+    "Merciless",
+    "Limber"
+   ],
+   "hidden_ability": "Regenerator"
+  },
+  {
+   "national_dex": 748,
+   "name": "Toxapex",
+   "abilities": [
+    "Merciless",
+    "Limber"
+   ],
+   "hidden_ability": "Regenerator"
+  },
+  {
+   "national_dex": 749,
+   "name": "Mudbray",
+   "abilities": [
+    "Own Tempo",
+    "Stamina"
+   ],
+   "hidden_ability": "Inner Focus"
+  },
+  {
+   "national_dex": 750,
+   "name": "Mudsdale",
+   "abilities": [
+    "Own Tempo",
+    "Stamina"
+   ],
+   "hidden_ability": "Inner Focus"
+  },
+  {
+   "national_dex": 751,
+   "name": "Dewpider",
+   "abilities": [
+    "Water Bubble"
+   ],
+   "hidden_ability": "Water Absorb"
+  },
+  {
+   "national_dex": 752,
+   "name": "Araquanid",
+   "abilities": [
+    "Water Bubble"
+   ],
+   "hidden_ability": "Water Absorb"
+  },
+  {
+   "national_dex": 753,
+   "name": "Fomantis",
+   "abilities": [
+    "Leaf Guard"
+   ],
+   "hidden_ability": "Contrary"
+  },
+  {
+   "national_dex": 754,
+   "name": "Lurantis",
+   "abilities": [
+    "Leaf Guard"
+   ],
+   "hidden_ability": "Contrary"
+  },
+  {
+   "national_dex": 755,
+   "name": "Morelull",
+   "abilities": [
+    "Illuminate",
+    "Effect Spore"
+   ],
+   "hidden_ability": "Rain Dish"
+  },
+  {
+   "national_dex": 756,
+   "name": "Shiinotic",
+   "abilities": [
+    "Illuminate",
+    "Effect Spore"
+   ],
+   "hidden_ability": "Rain Dish"
+  },
+  {
+   "national_dex": 757,
+   "name": "Salandit",
+   "abilities": [
+    "Corrosion"
+   ],
+   "hidden_ability": "Oblivious"
+  },
+  {
+   "national_dex": 758,
+   "name": "Salazzle",
+   "abilities": [
+    "Corrosion"
+   ],
+   "hidden_ability": "Oblivious"
+  },
+  {
+   "national_dex": 759,
+   "name": "Stufful",
+   "abilities": [
+    "Fluffy",
+    "Klutz"
+   ],
+   "hidden_ability": "Cute Charm"
+  },
+  {
+   "national_dex": 760,
+   "name": "Bewear",
+   "abilities": [
+    "Fluffy",
+    "Klutz"
+   ],
+   "hidden_ability": "Unnerve"
+  },
+  {
+   "national_dex": 761,
+   "name": "Bounsweet",
+   "abilities": [
+    "Leaf Guard",
+    "Oblivious"
+   ],
+   "hidden_ability": "Sweet Veil"
+  },
+  {
+   "national_dex": 762,
+   "name": "Steenee",
+   "abilities": [
+    "Leaf Guard",
+    "Oblivious"
+   ],
+   "hidden_ability": "Sweet Veil"
+  },
+  {
+   "national_dex": 763,
+   "name": "Tsareena",
+   "abilities": [
+    "Leaf Guard",
+    "Queenly Majesty"
+   ],
+   "hidden_ability": "Sweet Veil"
+  },
+  {
+   "national_dex": 764,
+   "name": "Comfey",
+   "abilities": [
+    "Flower Veil",
+    "Triage"
+   ],
+   "hidden_ability": "Natural Cure"
+  },
+  {
+   "national_dex": 765,
+   "name": "Oranguru",
+   "abilities": [
+    "Inner Focus",
+    "Telepathy"
+   ],
+   "hidden_ability": "Symbiosis"
+  },
+  {
+   "national_dex": 766,
+   "name": "Passimian",
+   "abilities": [
+    "Receiver"
+   ],
+   "hidden_ability": "Defiant"
+  },
+  {
+   "national_dex": 767,
+   "name": "Wimpod",
+   "abilities": [
+    "Wimp Out"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 768,
+   "name": "Golisopod",
+   "abilities": [
+    "Emergency Exit"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 769,
+   "name": "Sandygast",
+   "abilities": [
+    "Water Compaction"
+   ],
+   "hidden_ability": "Sand Veil"
+  },
+  {
+   "national_dex": 770,
+   "name": "Palossand",
+   "abilities": [
+    "Water Compaction"
+   ],
+   "hidden_ability": "Sand Veil"
+  },
+  {
+   "national_dex": 771,
+   "name": "Pyukumuku",
+   "abilities": [
+    "Innards Out"
+   ],
+   "hidden_ability": "Unaware"
+  },
+  {
+   "national_dex": 772,
+   "name": "Type: Null",
+   "abilities": [
+    "Battle Armor"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 773,
+   "name": "Silvally",
+   "abilities": [
+    "RKS System"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 774,
+   "name": "Minior",
+   "abilities": [
+    "Shields Down"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 775,
+   "name": "Komala",
+   "abilities": [
+    "Comatose"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 776,
+   "name": "Turtonator",
+   "abilities": [
+    "Shell Armor"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 777,
+   "name": "Togedemaru",
+   "abilities": [
+    "Iron Barbs",
+    "Lightning Rod"
+   ],
+   "hidden_ability": "Sturdy"
+  },
+  {
+   "national_dex": 778,
+   "name": "Mimikyu",
+   "abilities": [
+    "Disguise"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 779,
+   "name": "Bruxish",
+   "abilities": [
+    "Dazzling",
+    "Strong Jaw"
+   ],
+   "hidden_ability": "Wonder Skin"
+  },
+  {
+   "national_dex": 780,
+   "name": "Drampa",
+   "abilities": [
+    "Berserk",
+    "Sap Sipper"
+   ],
+   "hidden_ability": "Cloud Nine"
+  },
+  {
+   "national_dex": 781,
+   "name": "Dhelmise",
+   "abilities": [
+    "Steelworker"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 782,
+   "name": "Jangmo-o",
+   "abilities": [
+    "Bulletproof",
+    "Soundproof"
+   ],
+   "hidden_ability": "Overcoat"
+  },
+  {
+   "national_dex": 783,
+   "name": "Hakamo-o",
+   "abilities": [
+    "Bulletproof",
+    "Soundproof"
+   ],
+   "hidden_ability": "Overcoat"
+  },
+  {
+   "national_dex": 784,
+   "name": "Kommo-o",
+   "abilities": [
+    "Bulletproof",
+    "Soundproof"
+   ],
+   "hidden_ability": "Overcoat"
+  },
+  {
+   "national_dex": 785,
+   "name": "Tapu Koko",
+   "abilities": [
+    "Electric Surge"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 786,
+   "name": "Tapu Lele",
+   "abilities": [
+    "Psychic Surge"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 787,
+   "name": "Tapu Bulu",
+   "abilities": [
+    "Grassy Surge"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 788,
+   "name": "Tapu Fini",
+   "abilities": [
+    "Misty Surge"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 789,
+   "name": "Cosmog",
+   "abilities": [
+    "Unaware"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 790,
+   "name": "Cosmoem",
+   "abilities": [
+    "Sturdy"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 791,
+   "name": "Solgaleo",
+   "abilities": [
+    "Full Metal Body"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 792,
+   "name": "Lunala",
+   "abilities": [
+    "Shadow Shield"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 793,
+   "name": "Nihilego",
+   "abilities": [
+    "Beast Boost"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 794,
+   "name": "Buzzwole",
+   "abilities": [
+    "Beast Boost"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 795,
+   "name": "Pheromosa",
+   "abilities": [
+    "Beast Boost"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 796,
+   "name": "Xurkitree",
+   "abilities": [
+    "Beast Boost"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 797,
+   "name": "Celesteela",
+   "abilities": [
+    "Beast Boost"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 798,
+   "name": "Kartana",
+   "abilities": [
+    "Beast Boost"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 799,
+   "name": "Guzzlord",
+   "abilities": [
+    "Beast Boost"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 800,
+   "name": "Necrozma",
+   "abilities": [
+    "Prism Armor"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 801,
+   "name": "Magearna",
+   "abilities": [
+    "Soul-Heart"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 802,
+   "name": "Marshadow",
+   "abilities": [
+    "Technician"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 803,
+   "name": "Poipole",
+   "abilities": [
+    "Beast Boost"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 804,
+   "name": "Naganadel",
+   "abilities": [
+    "Beast Boost"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 805,
+   "name": "Stakataka",
+   "abilities": [
+    "Beast Boost"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 806,
+   "name": "Blacephalon",
+   "abilities": [
+    "Beast Boost"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 807,
+   "name": "Zeraora",
+   "abilities": [
+    "Volt Absorb"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 808,
+   "name": "Meltan",
+   "abilities": [
+    "Magnet Pull"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 809,
+   "name": "Melmetal",
+   "abilities": [
+    "Iron Fist"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 810,
+   "name": "Grookey",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Grassy Surge"
+  },
+  {
+   "national_dex": 811,
+   "name": "Thwackey",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Grassy Surge"
+  },
+  {
+   "national_dex": 812,
+   "name": "Rillaboom",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Grassy Surge"
+  },
+  {
+   "national_dex": 813,
+   "name": "Scorbunny",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Libero"
+  },
+  {
+   "national_dex": 814,
+   "name": "Raboot",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Libero"
+  },
+  {
+   "national_dex": 815,
+   "name": "Cinderace",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Libero"
+  },
+  {
+   "national_dex": 816,
+   "name": "Sobble",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Sniper"
+  },
+  {
+   "national_dex": 817,
+   "name": "Drizzile",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Sniper"
+  },
+  {
+   "national_dex": 818,
+   "name": "Inteleon",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Sniper"
+  },
+  {
+   "national_dex": 819,
+   "name": "Skwovet",
+   "abilities": [
+    "Cheek Pouch"
+   ],
+   "hidden_ability": "Gluttony"
+  },
+  {
+   "national_dex": 820,
+   "name": "Greedent",
+   "abilities": [
+    "Cheek Pouch"
+   ],
+   "hidden_ability": "Gluttony"
+  },
+  {
+   "national_dex": 821,
+   "name": "Rookidee",
+   "abilities": [
+    "Keen Eye",
+    "Unnerve"
+   ],
+   "hidden_ability": "Big Pecks"
+  },
+  {
+   "national_dex": 822,
+   "name": "Corvisquire",
+   "abilities": [
+    "Keen Eye",
+    "Unnerve"
+   ],
+   "hidden_ability": "Big Pecks"
+  },
+  {
+   "national_dex": 823,
+   "name": "Corviknight",
+   "abilities": [
+    "Pressure",
+    "Unnerve"
+   ],
+   "hidden_ability": "Mirror Armor"
+  },
+  {
+   "national_dex": 824,
+   "name": "Blipbug",
+   "abilities": [
+    "Swarm",
+    "Compound Eyes"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 825,
+   "name": "Dottler",
+   "abilities": [
+    "Swarm",
+    "Compound Eyes"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 826,
+   "name": "Orbeetle",
+   "abilities": [
+    "Swarm",
+    "Frisk"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 827,
+   "name": "Nickit",
+   "abilities": [
+    "Run Away",
+    "Unburden"
+   ],
+   "hidden_ability": "Stakeout"
+  },
+  {
+   "national_dex": 828,
+   "name": "Thievul",
+   "abilities": [
+    "Run Away",
+    "Unburden"
+   ],
+   "hidden_ability": "Stakeout"
+  },
+  {
+   "national_dex": 829,
+   "name": "Gossifleur",
+   "abilities": [
+    "Cotton Down",
+    "Regenerator"
+   ],
+   "hidden_ability": "Effect Spore"
+  },
+  {
+   "national_dex": 830,
+   "name": "Eldegoss",
+   "abilities": [
+    "Cotton Down",
+    "Regenerator"
+   ],
+   "hidden_ability": "Effect Spore"
+  },
+  {
+   "national_dex": 831,
+   "name": "Wooloo",
+   "abilities": [
+    "Fluffy",
+    "Run Away"
+   ],
+   "hidden_ability": "Bulletproof"
+  },
+  {
+   "national_dex": 832,
+   "name": "Dubwool",
+   "abilities": [
+    "Fluffy",
+    "Steam Engine"
+   ],
+   "hidden_ability": "Bulletproof"
+  },
+  {
+   "national_dex": 833,
+   "name": "Chewtle",
+   "abilities": [
+    "Strong Jaw",
+    "Shell Armor"
+   ],
+   "hidden_ability": "Swift Swim"
+  },
+  {
+   "national_dex": 834,
+   "name": "Drednaw",
+   "abilities": [
+    "Strong Jaw",
+    "Shell Armor"
+   ],
+   "hidden_ability": "Swift Swim"
+  },
+  {
+   "national_dex": 835,
+   "name": "Yamper",
+   "abilities": [
+    "Ball Fetch"
+   ],
+   "hidden_ability": "Rattled"
+  },
+  {
+   "national_dex": 836,
+   "name": "Boltund",
+   "abilities": [
+    "Strong Jaw"
+   ],
+   "hidden_ability": "Competitive"
+  },
+  {
+   "national_dex": 837,
+   "name": "Rolycoly",
+   "abilities": [
+    "Steam Engine",
+    "Heatproof"
+   ],
+   "hidden_ability": "Flash Fire"
+  },
+  {
+   "national_dex": 838,
+   "name": "Carkol",
+   "abilities": [
+    "Steam Engine",
+    "Heatproof"
+   ],
+   "hidden_ability": "Flash Fire"
+  },
+  {
+   "national_dex": 839,
+   "name": "Coalossal",
+   "abilities": [
+    "Steam Engine",
+    "Heatproof"
+   ],
+   "hidden_ability": "Flash Fire"
+  },
+  {
+   "national_dex": 840,
+   "name": "Applin",
+   "abilities": [
+    "Ripen",
+    "Gluttony"
+   ],
+   "hidden_ability": "Bulletproof"
+  },
+  {
+   "national_dex": 841,
+   "name": "Flapple",
+   "abilities": [
+    "Ripen",
+    "Gluttony"
+   ],
+   "hidden_ability": "Hustle"
+  },
+  {
+   "national_dex": 842,
+   "name": "Appletun",
+   "abilities": [
+    "Ripen",
+    "Gluttony"
+   ],
+   "hidden_ability": "Thick Fat"
+  },
+  {
+   "national_dex": 843,
+   "name": "Silicobra",
+   "abilities": [
+    "Shed Skin",
+    "Sand Spit"
+   ],
+   "hidden_ability": "Sand Veil"
+  },
+  {
+   "national_dex": 844,
+   "name": "Sandaconda",
+   "abilities": [
+    "Shed Skin",
+    "Sand Spit"
+   ],
+   "hidden_ability": "Sand Veil"
+  },
+  {
+   "national_dex": 845,
+   "name": "Cramorant",
+   "abilities": [
+    "Gulp Missile"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 846,
+   "name": "Arrokuda",
+   "abilities": [
+    "Swift Swim"
+   ],
+   "hidden_ability": "Propeller Tail"
+  },
+  {
+   "national_dex": 847,
+   "name": "Barraskewda",
+   "abilities": [
+    "Swift Swim"
+   ],
+   "hidden_ability": "Propeller Tail"
+  },
+  {
+   "national_dex": 848,
+   "name": "Toxel",
+   "abilities": [
+    "Rattled",
+    "Static"
+   ],
+   "hidden_ability": "Klutz"
+  },
+  {
+   "national_dex": 849,
+   "name": "Toxtricity",
+   "abilities": [
+    "Punk Rock",
+    "Plus"
+   ],
+   "hidden_ability": "Technician"
+  },
+  {
+   "national_dex": 850,
+   "name": "Sizzlipede",
+   "abilities": [
+    "Flash Fire",
+    "White Smoke"
+   ],
+   "hidden_ability": "Flame Body"
+  },
+  {
+   "national_dex": 851,
+   "name": "Centiskorch",
+   "abilities": [
+    "Flash Fire",
+    "White Smoke"
+   ],
+   "hidden_ability": "Flame Body"
+  },
+  {
+   "national_dex": 852,
+   "name": "Clobbopus",
+   "abilities": [
+    "Limber"
+   ],
+   "hidden_ability": "Technician"
+  },
+  {
+   "national_dex": 853,
+   "name": "Grapploct",
+   "abilities": [
+    "Limber"
+   ],
+   "hidden_ability": "Technician"
+  },
+  {
+   "national_dex": 854,
+   "name": "Sinistea",
+   "abilities": [
+    "Weak Armor"
+   ],
+   "hidden_ability": "Cursed Body"
+  },
+  {
+   "national_dex": 855,
+   "name": "Polteageist",
+   "abilities": [
+    "Weak Armor"
+   ],
+   "hidden_ability": "Cursed Body"
+  },
+  {
+   "national_dex": 856,
+   "name": "Hatenna",
+   "abilities": [
+    "Healer",
+    "Anticipation"
+   ],
+   "hidden_ability": "Magic Bounce"
+  },
+  {
+   "national_dex": 857,
+   "name": "Hattrem",
+   "abilities": [
+    "Healer",
+    "Anticipation"
+   ],
+   "hidden_ability": "Magic Bounce"
+  },
+  {
+   "national_dex": 858,
+   "name": "Hatterene",
+   "abilities": [
+    "Healer",
+    "Anticipation"
+   ],
+   "hidden_ability": "Magic Bounce"
+  },
+  {
+   "national_dex": 859,
+   "name": "Impidimp",
+   "abilities": [
+    "Prankster",
+    "Frisk"
+   ],
+   "hidden_ability": "Pickpocket"
+  },
+  {
+   "national_dex": 860,
+   "name": "Morgrem",
+   "abilities": [
+    "Prankster",
+    "Frisk"
+   ],
+   "hidden_ability": "Pickpocket"
+  },
+  {
+   "national_dex": 861,
+   "name": "Grimmsnarl",
+   "abilities": [
+    "Prankster",
+    "Frisk"
+   ],
+   "hidden_ability": "Pickpocket"
+  },
+  {
+   "national_dex": 862,
+   "name": "Obstagoon",
+   "abilities": [
+    "Reckless",
+    "Guts"
+   ],
+   "hidden_ability": "Defiant"
+  },
+  {
+   "national_dex": 863,
+   "name": "Perrserker",
+   "abilities": [
+    "Battle Armor",
+    "Tough Claws"
+   ],
+   "hidden_ability": "Steely Spirit"
+  },
+  {
+   "national_dex": 864,
+   "name": "Cursola",
+   "abilities": [
+    "Weak Armor"
+   ],
+   "hidden_ability": "Perish Body"
+  },
+  {
+   "national_dex": 865,
+   "name": "Sirfetch'd",
+   "abilities": [
+    "Steadfast"
+   ],
+   "hidden_ability": "Scrappy"
+  },
+  {
+   "national_dex": 866,
+   "name": "Mr. Rime",
+   "abilities": [
+    "Tangled Feet",
+    "Screen Cleaner"
+   ],
+   "hidden_ability": "Ice Body"
+  },
+  {
+   "national_dex": 867,
+   "name": "Runerigus",
+   "abilities": [
+    "Wandering Spirit"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 868,
+   "name": "Milcery",
+   "abilities": [
+    "Sweet Veil"
+   ],
+   "hidden_ability": "Aroma Veil"
+  },
+  {
+   "national_dex": 869,
+   "name": "Alcremie",
+   "abilities": [
+    "Sweet Veil"
+   ],
+   "hidden_ability": "Aroma Veil"
+  },
+  {
+   "national_dex": 870,
+   "name": "Falinks",
+   "abilities": [
+    "Battle Armor"
+   ],
+   "hidden_ability": "Defiant"
+  },
+  {
+   "national_dex": 871,
+   "name": "Pincurchin",
+   "abilities": [
+    "Lightning Rod"
+   ],
+   "hidden_ability": "Electric Surge"
+  },
+  {
+   "national_dex": 872,
+   "name": "Snom",
+   "abilities": [
+    "Shield Dust"
+   ],
+   "hidden_ability": "Ice Scales"
+  },
+  {
+   "national_dex": 873,
+   "name": "Frosmoth",
+   "abilities": [
+    "Shield Dust"
+   ],
+   "hidden_ability": "Ice Scales"
+  },
+  {
+   "national_dex": 874,
+   "name": "Stonjourner",
+   "abilities": [
+    "Power Spot"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 875,
+   "name": "Eiscue",
+   "abilities": [
+    "Ice Face"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 876,
+   "name": "Indeedee",
+   "abilities": [
+    "Inner Focus",
+    "Synchronize"
+   ],
+   "hidden_ability": "Psychic Surge"
+  },
+  {
+   "national_dex": 877,
+   "name": "Morpeko",
+   "abilities": [
+    "Hunger Switch"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 878,
+   "name": "Cufant",
+   "abilities": [
+    "Sheer Force"
+   ],
+   "hidden_ability": "Heavy Metal"
+  },
+  {
+   "national_dex": 879,
+   "name": "Copperajah",
+   "abilities": [
+    "Sheer Force"
+   ],
+   "hidden_ability": "Heavy Metal"
+  },
+  {
+   "national_dex": 880,
+   "name": "Dracozolt",
+   "abilities": [
+    "Volt Absorb",
+    "Hustle"
+   ],
+   "hidden_ability": "Sand Rush"
+  },
+  {
+   "national_dex": 881,
+   "name": "Arctozolt",
+   "abilities": [
+    "Volt Absorb",
+    "Static"
+   ],
+   "hidden_ability": "Slush Rush"
+  },
+  {
+   "national_dex": 882,
+   "name": "Dracovish",
+   "abilities": [
+    "Water Absorb",
+    "Strong Jaw"
+   ],
+   "hidden_ability": "Sand Rush"
+  },
+  {
+   "national_dex": 883,
+   "name": "Arctovish",
+   "abilities": [
+    "Water Absorb",
+    "Ice Body"
+   ],
+   "hidden_ability": "Slush Rush"
+  },
+  {
+   "national_dex": 884,
+   "name": "Duraludon",
+   "abilities": [
+    "Light Metal",
+    "Heavy Metal"
+   ],
+   "hidden_ability": "Stalwart"
+  },
+  {
+   "national_dex": 885,
+   "name": "Dreepy",
+   "abilities": [
+    "Clear Body",
+    "Infiltrator"
+   ],
+   "hidden_ability": "Cursed Body"
+  },
+  {
+   "national_dex": 886,
+   "name": "Drakloak",
+   "abilities": [
+    "Clear Body",
+    "Infiltrator"
+   ],
+   "hidden_ability": "Cursed Body"
+  },
+  {
+   "national_dex": 887,
+   "name": "Dragapult",
+   "abilities": [
+    "Clear Body",
+    "Infiltrator"
+   ],
+   "hidden_ability": "Cursed Body"
+  },
+  {
+   "national_dex": 888,
+   "name": "Zacian",
+   "abilities": [
+    "Intrepid Sword"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 889,
+   "name": "Zamazenta",
+   "abilities": [
+    "Dauntless Shield"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 890,
+   "name": "Eternatus",
+   "abilities": [
+    "Pressure"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 891,
+   "name": "Kubfu",
+   "abilities": [
+    "Inner Focus"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 892,
+   "name": "Urshifu",
+   "abilities": [
+    "Unseen Fist"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 893,
+   "name": "Zarude",
+   "abilities": [
+    "Leaf Guard"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 894,
+   "name": "Regieleki",
+   "abilities": [
+    "Transistor"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 895,
+   "name": "Regidrago",
+   "abilities": [
+    "Dragon's Maw"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 896,
+   "name": "Glastrier",
+   "abilities": [
+    "Chilling Neigh"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 897,
+   "name": "Spectrier",
+   "abilities": [
+    "Grim Neigh"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 898,
+   "name": "Calyrex",
+   "abilities": [
+    "Unnerve"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 899,
+   "name": "Wyrdeer",
+   "abilities": [
+    "Intimidate",
+    "Frisk"
+   ],
+   "hidden_ability": "Sap Sipper"
+  },
+  {
+   "national_dex": 900,
+   "name": "Kleavor",
+   "abilities": [
+    "Swarm",
+    "Sheer Force"
+   ],
+   "hidden_ability": "Sharpness"
+  },
+  {
+   "national_dex": 901,
+   "name": "Ursaluna",
+   "abilities": [
+    "Guts",
+    "Bulletproof"
+   ],
+   "hidden_ability": "Unnerve"
+  },
+  {
+   "national_dex": 902,
+   "name": "Basculegion",
+   "abilities": [
+    "Swift Swim",
+    "Adaptability"
+   ],
+   "hidden_ability": "Mold Breaker"
+  },
+  {
+   "national_dex": 903,
+   "name": "Sneasler",
+   "abilities": [
+    "Pressure",
+    "Unburden"
+   ],
+   "hidden_ability": "Poison Touch"
+  },
+  {
+   "national_dex": 904,
+   "name": "Overqwil",
+   "abilities": [
+    "Poison Point",
+    "Swift Swim"
+   ],
+   "hidden_ability": "Intimidate"
+  },
+  {
+   "national_dex": 905,
+   "name": "Enamorus",
+   "abilities": [
+    "Cute Charm"
+   ],
+   "hidden_ability": "Contrary"
+  },
+  {
+   "national_dex": 906,
+   "name": "Sprigatito",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Protean"
+  },
+  {
+   "national_dex": 907,
+   "name": "Floragato",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Protean"
+  },
+  {
+   "national_dex": 908,
+   "name": "Meowscarada",
+   "abilities": [
+    "Overgrow"
+   ],
+   "hidden_ability": "Protean"
+  },
+  {
+   "national_dex": 909,
+   "name": "Fuecoco",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Unaware"
+  },
+  {
+   "national_dex": 910,
+   "name": "Crocalor",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Unaware"
+  },
+  {
+   "national_dex": 911,
+   "name": "Skeledirge",
+   "abilities": [
+    "Blaze"
+   ],
+   "hidden_ability": "Unaware"
+  },
+  {
+   "national_dex": 912,
+   "name": "Quaxly",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Moxie"
+  },
+  {
+   "national_dex": 913,
+   "name": "Quaxwell",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Moxie"
+  },
+  {
+   "national_dex": 914,
+   "name": "Quaquaval",
+   "abilities": [
+    "Torrent"
+   ],
+   "hidden_ability": "Moxie"
+  },
+  {
+   "national_dex": 915,
+   "name": "Lechonk",
+   "abilities": [
+    "Aroma Veil",
+    "Gluttony"
+   ],
+   "hidden_ability": "Thick Fat"
+  },
+  {
+   "national_dex": 916,
+   "name": "Oinkologne",
+   "abilities": [
+    "Lingering Aroma",
+    "Gluttony"
+   ],
+   "hidden_ability": "Thick Fat"
+  },
+  {
+   "national_dex": 917,
+   "name": "Tarountula",
+   "abilities": [
+    "Insomnia"
+   ],
+   "hidden_ability": "Stakeout"
+  },
+  {
+   "national_dex": 918,
+   "name": "Spidops",
+   "abilities": [
+    "Insomnia"
+   ],
+   "hidden_ability": "Stakeout"
+  },
+  {
+   "national_dex": 919,
+   "name": "Nymble",
+   "abilities": [
+    "Swarm"
+   ],
+   "hidden_ability": "Tinted Lens"
+  },
+  {
+   "national_dex": 920,
+   "name": "Lokix",
+   "abilities": [
+    "Swarm"
+   ],
+   "hidden_ability": "Tinted Lens"
+  },
+  {
+   "national_dex": 921,
+   "name": "Pawmi",
+   "abilities": [
+    "Static",
+    "Natural Cure"
+   ],
+   "hidden_ability": "Iron Fist"
+  },
+  {
+   "national_dex": 922,
+   "name": "Pawmo",
+   "abilities": [
+    "Static",
+    "Natural Cure"
+   ],
+   "hidden_ability": "Iron Fist"
+  },
+  {
+   "national_dex": 923,
+   "name": "Pawmot",
+   "abilities": [
+    "Static",
+    "Natural Cure"
+   ],
+   "hidden_ability": "Iron Fist"
+  },
+  {
+   "national_dex": 924,
+   "name": "Tandemaus",
+   "abilities": [
+    "Run Away",
+    "Pickup"
+   ],
+   "hidden_ability": "Own Tempo"
+  },
+  {
+   "national_dex": 925,
+   "name": "Maushold",
+   "abilities": [
+    "Friend Guard",
+    "Cheek Pouch"
+   ],
+   "hidden_ability": "Technician"
+  },
+  {
+   "national_dex": 926,
+   "name": "Fidough",
+   "abilities": [
+    "Own Tempo"
+   ],
+   "hidden_ability": "Klutz"
+  },
+  {
+   "national_dex": 927,
+   "name": "Dachsbun",
+   "abilities": [
+    "Well-Baked Body"
+   ],
+   "hidden_ability": "Aroma Veil"
+  },
+  {
+   "national_dex": 928,
+   "name": "Smoliv",
+   "abilities": [
+    "Early Bird"
+   ],
+   "hidden_ability": "Harvest"
+  },
+  {
+   "national_dex": 929,
+   "name": "Dolliv",
+   "abilities": [
+    "Early Bird"
+   ],
+   "hidden_ability": "Harvest"
+  },
+  {
+   "national_dex": 930,
+   "name": "Arboliva",
+   "abilities": [
+    "Seed Sower"
+   ],
+   "hidden_ability": "Harvest"
+  },
+  {
+   "national_dex": 931,
+   "name": "Squawkabilly",
+   "abilities": [
+    "Intimidate",
+    "Hustle"
+   ],
+   "hidden_ability": "Guts"
+  },
+  {
+   "national_dex": 932,
+   "name": "Nacli",
+   "abilities": [
+    "Purifying Salt",
+    "Sturdy"
+   ],
+   "hidden_ability": "Clear Body"
+  },
+  {
+   "national_dex": 933,
+   "name": "Naclstack",
+   "abilities": [
+    "Purifying Salt",
+    "Sturdy"
+   ],
+   "hidden_ability": "Clear Body"
+  },
+  {
+   "national_dex": 934,
+   "name": "Garganacl",
+   "abilities": [
+    "Purifying Salt",
+    "Sturdy"
+   ],
+   "hidden_ability": "Clear Body"
+  },
+  {
+   "national_dex": 935,
+   "name": "Charcadet",
+   "abilities": [
+    "Flash Fire"
+   ],
+   "hidden_ability": "Flame Body"
+  },
+  {
+   "national_dex": 936,
+   "name": "Armarouge",
+   "abilities": [
+    "Flash Fire"
+   ],
+   "hidden_ability": "Weak Armor"
+  },
+  {
+   "national_dex": 937,
+   "name": "Ceruledge",
+   "abilities": [
+    "Flash Fire"
+   ],
+   "hidden_ability": "Weak Armor"
+  },
+  {
+   "national_dex": 938,
+   "name": "Tadbulb",
+   "abilities": [
+    "Own Tempo",
+    "Static"
+   ],
+   "hidden_ability": "Damp"
+  },
+  {
+   "national_dex": 939,
+   "name": "Bellibolt",
+   "abilities": [
+    "Electromorphosis",
+    "Static"
+   ],
+   "hidden_ability": "Damp"
+  },
+  {
+   "national_dex": 940,
+   "name": "Wattrel",
+   "abilities": [
+    "Wind Power",
+    "Volt Absorb"
+   ],
+   "hidden_ability": "Competitive"
+  },
+  {
+   "national_dex": 941,
+   "name": "Kilowattrel",
+   "abilities": [
+    "Wind Power",
+    "Volt Absorb"
+   ],
+   "hidden_ability": "Competitive"
+  },
+  {
+   "national_dex": 942,
+   "name": "Maschiff",
+   "abilities": [
+    "Intimidate",
+    "Run Away"
+   ],
+   "hidden_ability": "Stakeout"
+  },
+  {
+   "national_dex": 943,
+   "name": "Mabosstiff",
+   "abilities": [
+    "Intimidate",
+    "Guard Dog"
+   ],
+   "hidden_ability": "Stakeout"
+  },
+  {
+   "national_dex": 944,
+   "name": "Shroodle",
+   "abilities": [
+    "Unburden",
+    "Pickpocket"
+   ],
+   "hidden_ability": "Prankster"
+  },
+  {
+   "national_dex": 945,
+   "name": "Grafaiai",
+   "abilities": [
+    "Unburden",
+    "Poison Touch"
+   ],
+   "hidden_ability": "Prankster"
+  },
+  {
+   "national_dex": 946,
+   "name": "Bramblin",
+   "abilities": [
+    "Wind Rider"
+   ],
+   "hidden_ability": "Infiltrator"
+  },
+  {
+   "national_dex": 947,
+   "name": "Brambleghast",
+   "abilities": [
+    "Wind Rider"
+   ],
+   "hidden_ability": "Infiltrator"
+  },
+  {
+   "national_dex": 948,
+   "name": "Toedscool",
+   "abilities": [
+    "Mycelium Might"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 949,
+   "name": "Toedscruel",
+   "abilities": [
+    "Mycelium Might"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 950,
+   "name": "Klawf",
+   "abilities": [
+    "Anger Shell",
+    "Shell Armor"
+   ],
+   "hidden_ability": "Regenerator"
+  },
+  {
+   "national_dex": 951,
+   "name": "Capsakid",
+   "abilities": [
+    "Chlorophyll",
+    "Insomnia"
+   ],
+   "hidden_ability": "Klutz"
+  },
+  {
+   "national_dex": 952,
+   "name": "Scovillain",
+   "abilities": [
+    "Chlorophyll",
+    "Insomnia"
+   ],
+   "hidden_ability": "Moody"
+  },
+  {
+   "national_dex": 953,
+   "name": "Rellor",
+   "abilities": [
+    "Compound Eyes"
+   ],
+   "hidden_ability": "Shed Skin"
+  },
+  {
+   "national_dex": 954,
+   "name": "Rabsca",
+   "abilities": [
+    "Synchronize"
+   ],
+   "hidden_ability": "Telepathy"
+  },
+  {
+   "national_dex": 955,
+   "name": "Flittle",
+   "abilities": [
+    "Anticipation",
+    "Frisk"
+   ],
+   "hidden_ability": "Speed Boost"
+  },
+  {
+   "national_dex": 956,
+   "name": "Espathra",
+   "abilities": [
+    "Opportunist",
+    "Frisk"
+   ],
+   "hidden_ability": "Speed Boost"
+  },
+  {
+   "national_dex": 957,
+   "name": "Tinkatink",
+   "abilities": [
+    "Mold Breaker",
+    "Own Tempo"
+   ],
+   "hidden_ability": "Pickpocket"
+  },
+  {
+   "national_dex": 958,
+   "name": "Tinkatuff",
+   "abilities": [
+    "Mold Breaker",
+    "Own Tempo"
+   ],
+   "hidden_ability": "Pickpocket"
+  },
+  {
+   "national_dex": 959,
+   "name": "Tinkaton",
+   "abilities": [
+    "Mold Breaker",
+    "Own Tempo"
+   ],
+   "hidden_ability": "Pickpocket"
+  },
+  {
+   "national_dex": 960,
+   "name": "Wiglett",
+   "abilities": [
+    "Gooey",
+    "Rattled"
+   ],
+   "hidden_ability": "Sand Veil"
+  },
+  {
+   "national_dex": 961,
+   "name": "Wugtrio",
+   "abilities": [
+    "Gooey",
+    "Rattled"
+   ],
+   "hidden_ability": "Sand Veil"
+  },
+  {
+   "national_dex": 962,
+   "name": "Bombirdier",
+   "abilities": [
+    "Keen Eye",
+    "Big Pecks"
+   ],
+   "hidden_ability": "Rocky Payload"
+  },
+  {
+   "national_dex": 963,
+   "name": "Finizen",
+   "abilities": [
+    "Water Veil"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 964,
+   "name": "Palafin",
+   "abilities": [
+    "Zero to Hero"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 965,
+   "name": "Varoom",
+   "abilities": [
+    "Overcoat"
+   ],
+   "hidden_ability": "Slush Rush"
+  },
+  {
+   "national_dex": 966,
+   "name": "Revavroom",
+   "abilities": [
+    "Overcoat"
+   ],
+   "hidden_ability": "Filter"
+  },
+  {
+   "national_dex": 967,
+   "name": "Cyclizar",
+   "abilities": [
+    "Shed Skin"
+   ],
+   "hidden_ability": "Regenerator"
+  },
+  {
+   "national_dex": 968,
+   "name": "Orthworm",
+   "abilities": [
+    "Earth Eater"
+   ],
+   "hidden_ability": "Sand Veil"
+  },
+  {
+   "national_dex": 969,
+   "name": "Glimmet",
+   "abilities": [
+    "Toxic Debris"
+   ],
+   "hidden_ability": "Corrosion"
+  },
+  {
+   "national_dex": 970,
+   "name": "Glimmora",
+   "abilities": [
+    "Toxic Debris"
+   ],
+   "hidden_ability": "Corrosion"
+  },
+  {
+   "national_dex": 971,
+   "name": "Greavard",
+   "abilities": [
+    "Pickup"
+   ],
+   "hidden_ability": "Fluffy"
+  },
+  {
+   "national_dex": 972,
+   "name": "Houndstone",
+   "abilities": [
+    "Sand Rush"
+   ],
+   "hidden_ability": "Fluffy"
+  },
+  {
+   "national_dex": 973,
+   "name": "Flamigo",
+   "abilities": [
+    "Scrappy",
+    "Tangled Feet"
+   ],
+   "hidden_ability": "Costar"
+  },
+  {
+   "national_dex": 974,
+   "name": "Cetoddle",
+   "abilities": [
+    "Thick Fat"
+   ],
+   "hidden_ability": "Sheer Force"
+  },
+  {
+   "national_dex": 975,
+   "name": "Cetitan",
+   "abilities": [
+    "Thick Fat"
+   ],
+   "hidden_ability": "Slush Rush"
+  },
+  {
+   "national_dex": 976,
+   "name": "Veluza",
+   "abilities": [
+    "Mold Breaker"
+   ],
+   "hidden_ability": "Sharpness"
+  },
+  {
+   "national_dex": 977,
+   "name": "Dondozo",
+   "abilities": [
+    "Unaware",
+    "Oblivious"
+   ],
+   "hidden_ability": "Water Veil"
+  },
+  {
+   "national_dex": 978,
+   "name": "Tatsugiri",
+   "abilities": [
+    "Commander"
+   ],
+   "hidden_ability": "Storm Drain"
+  },
+  {
+   "national_dex": 979,
+   "name": "Annihilape",
+   "abilities": [
+    "Vital Spirit",
+    "Inner Focus"
+   ],
+   "hidden_ability": "Defiant"
+  },
+  {
+   "national_dex": 980,
+   "name": "Clodsire",
+   "abilities": [
+    "Poison Point",
+    "Water Absorb"
+   ],
+   "hidden_ability": "Unaware"
+  },
+  {
+   "national_dex": 981,
+   "name": "Farigiraf",
+   "abilities": [
+    "Cud Chew",
+    "Armor Tail"
+   ],
+   "hidden_ability": "Sap Sipper"
+  },
+  {
+   "national_dex": 982,
+   "name": "Dudunsparce",
+   "abilities": [
+    "Serene Grace",
+    "Run Away"
+   ],
+   "hidden_ability": "Rattled"
+  },
+  {
+   "national_dex": 983,
+   "name": "Kingambit",
+   "abilities": [
+    "Defiant",
+    "Supreme Overlord"
+   ],
+   "hidden_ability": "Pressure"
+  },
+  {
+   "national_dex": 984,
+   "name": "Great Tusk",
+   "abilities": [
+    "Protosynthesis"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 985,
+   "name": "Scream Tail",
+   "abilities": [
+    "Protosynthesis"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 986,
+   "name": "Brute Bonnet",
+   "abilities": [
+    "Protosynthesis"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 987,
+   "name": "Flutter Mane",
+   "abilities": [
+    "Protosynthesis"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 988,
+   "name": "Slither Wing",
+   "abilities": [
+    "Protosynthesis"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 989,
+   "name": "Sandy Shocks",
+   "abilities": [
+    "Protosynthesis"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 990,
+   "name": "Iron Treads",
+   "abilities": [
+    "Quark Drive"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 991,
+   "name": "Iron Bundle",
+   "abilities": [
+    "Quark Drive"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 992,
+   "name": "Iron Hands",
+   "abilities": [
+    "Quark Drive"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 993,
+   "name": "Iron Jugulis",
+   "abilities": [
+    "Quark Drive"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 994,
+   "name": "Iron Moth",
+   "abilities": [
+    "Quark Drive"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 995,
+   "name": "Iron Thorns",
+   "abilities": [
+    "Quark Drive"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 996,
+   "name": "Frigibax",
+   "abilities": [
+    "Thermal Exchange"
+   ],
+   "hidden_ability": "Ice Body"
+  },
+  {
+   "national_dex": 997,
+   "name": "Arctibax",
+   "abilities": [
+    "Thermal Exchange"
+   ],
+   "hidden_ability": "Ice Body"
+  },
+  {
+   "national_dex": 998,
+   "name": "Baxcalibur",
+   "abilities": [
+    "Thermal Exchange"
+   ],
+   "hidden_ability": "Ice Body"
+  },
+  {
+   "national_dex": 999,
+   "name": "Gimmighoul",
+   "abilities": [
+    "Rattled"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1000,
+   "name": "Gholdengo",
+   "abilities": [
+    "Good as Gold"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1001,
+   "name": "Wo-Chien",
+   "abilities": [
+    "Tablets of Ruin"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1002,
+   "name": "Chien-Pao",
+   "abilities": [
+    "Sword of Ruin"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1003,
+   "name": "Ting-Lu",
+   "abilities": [
+    "Vessel of Ruin"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1004,
+   "name": "Chi-Yu",
+   "abilities": [
+    "Beads of Ruin"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1005,
+   "name": "Roaring Moon",
+   "abilities": [
+    "Protosynthesis"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1006,
+   "name": "Iron Valiant",
+   "abilities": [
+    "Quark Drive"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1007,
+   "name": "Koraidon",
+   "abilities": [
+    "Orichalcum Pulse"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1008,
+   "name": "Miraidon",
+   "abilities": [
+    "Hadron Engine"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1009,
+   "name": "Walking Wake",
+   "abilities": [
+    "Protosynthesis"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1010,
+   "name": "Iron Leaves",
+   "abilities": [
+    "Quark Drive"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1011,
+   "name": "Dipplin",
+   "abilities": [
+    "Supersweet Syrup",
+    "Gluttony"
+   ],
+   "hidden_ability": "Sticky Hold"
+  },
+  {
+   "national_dex": 1012,
+   "name": "Poltchageist",
+   "abilities": [
+    "Hospitality"
+   ],
+   "hidden_ability": "Heatproof"
+  },
+  {
+   "national_dex": 1013,
+   "name": "Sinistcha",
+   "abilities": [
+    "Hospitality"
+   ],
+   "hidden_ability": "Heatproof"
+  },
+  {
+   "national_dex": 1014,
+   "name": "Okidogi",
+   "abilities": [
+    "Toxic Chain"
+   ],
+   "hidden_ability": "Guard Dog"
+  },
+  {
+   "national_dex": 1015,
+   "name": "Munkidori",
+   "abilities": [
+    "Toxic Chain"
+   ],
+   "hidden_ability": "Guard Dog"
+  },
+  {
+   "national_dex": 1016,
+   "name": "Fezandipiti",
+   "abilities": [
+    "Toxic Chain"
+   ],
+   "hidden_ability": "Technician"
+  },
+  {
+   "national_dex": 1017,
+   "name": "Ogerpon",
+   "abilities": [
+    "Defiant"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1018,
+   "name": "Archaludon",
+   "abilities": [
+    "Stamina",
+    "Sturdy"
+   ],
+   "hidden_ability": "Stalwart"
+  },
+  {
+   "national_dex": 1019,
+   "name": "Hydrapple",
+   "abilities": [
+    "Supersweet Syrup",
+    "Regenerator"
+   ],
+   "hidden_ability": "Sticky Hold"
+  },
+  {
+   "national_dex": 1020,
+   "name": "Gouging Fire",
+   "abilities": [
+    "Protosynthesis"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1021,
+   "name": "Raging Bolt",
+   "abilities": [
+    "Protosynthesis"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1022,
+   "name": "Iron Boulder",
+   "abilities": [
+    "Quark Drive"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1023,
+   "name": "Iron Crown",
+   "abilities": [
+    "Quark Drive"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1024,
+   "name": "Terapagos",
+   "abilities": [
+    "Tera Shift"
+   ],
+   "hidden_ability": null
+  },
+  {
+   "national_dex": 1025,
+   "name": "Pecharunt",
+   "abilities": [
+    "Poison Puppeteer"
+   ],
+   "hidden_ability": null
+  }
+ ],
+ "berries": [
+  {
+   "name": "Cheri Berry",
+   "effect": "Cures paralysis",
+   "intro_gen": 3
+  },
+  {
+   "name": "Chesto Berry",
+   "effect": "Cures sleep",
+   "intro_gen": 3
+  },
+  {
+   "name": "Pecha Berry",
+   "effect": "Cures poison",
+   "intro_gen": 3
+  },
+  {
+   "name": "Rawst Berry",
+   "effect": "Cures burn",
+   "intro_gen": 3
+  },
+  {
+   "name": "Aspear Berry",
+   "effect": "Cures freeze",
+   "intro_gen": 3
+  },
+  {
+   "name": "Leppa Berry",
+   "effect": "Restores 10 PP of a move",
+   "intro_gen": 3
+  },
+  {
+   "name": "Oran Berry",
+   "effect": "Restores 10 HP",
+   "intro_gen": 3
+  },
+  {
+   "name": "Persim Berry",
+   "effect": "Cures confusion",
+   "intro_gen": 3
+  },
+  {
+   "name": "Lum Berry",
+   "effect": "Cures any status condition",
+   "intro_gen": 3
+  },
+  {
+   "name": "Sitrus Berry",
+   "effect": "Restores 25% max HP at 50% or less",
+   "intro_gen": 3
+  },
+  {
+   "name": "Figy Berry",
+   "effect": "Restores 33% HP at 25% or less; confuses if Bitter-averse",
+   "intro_gen": 3
+  },
+  {
+   "name": "Wiki Berry",
+   "effect": "Restores 33% HP at 25% or less; confuses if Dry-averse",
+   "intro_gen": 3
+  },
+  {
+   "name": "Mago Berry",
+   "effect": "Restores 33% HP at 25% or less; confuses if Sweet-averse",
+   "intro_gen": 3
+  },
+  {
+   "name": "Aguav Berry",
+   "effect": "Restores 33% HP at 25% or less; confuses if Bitter-averse",
+   "intro_gen": 3
+  },
+  {
+   "name": "Iapapa Berry",
+   "effect": "Restores 33% HP at 25% or less; confuses if Sour-averse",
+   "intro_gen": 3
+  },
+  {
+   "name": "Razz Berry",
+   "effect": "Crafting/Poffin berry",
+   "intro_gen": 3
+  },
+  {
+   "name": "Bluk Berry",
+   "effect": "Crafting/Poffin berry",
+   "intro_gen": 3
+  },
+  {
+   "name": "Nanab Berry",
+   "effect": "Crafting/Poffin berry",
+   "intro_gen": 3
+  },
+  {
+   "name": "Wepear Berry",
+   "effect": "Crafting/Poffin berry",
+   "intro_gen": 3
+  },
+  {
+   "name": "Pinap Berry",
+   "effect": "Crafting/Poffin berry",
+   "intro_gen": 3
+  },
+  {
+   "name": "Pomeg Berry",
+   "effect": "Lowers HP EVs",
+   "intro_gen": 3
+  },
+  {
+   "name": "Kelpsy Berry",
+   "effect": "Lowers Attack EVs",
+   "intro_gen": 3
+  },
+  {
+   "name": "Qualot Berry",
+   "effect": "Lowers Defense EVs",
+   "intro_gen": 3
+  },
+  {
+   "name": "Hondew Berry",
+   "effect": "Lowers Sp. Atk EVs",
+   "intro_gen": 3
+  },
+  {
+   "name": "Grepa Berry",
+   "effect": "Lowers Sp. Def EVs",
+   "intro_gen": 3
+  },
+  {
+   "name": "Tamato Berry",
+   "effect": "Lowers Speed EVs",
+   "intro_gen": 3
+  },
+  {
+   "name": "Cornn Berry",
+   "effect": "Crafting/Poffin berry",
+   "intro_gen": 3
+  },
+  {
+   "name": "Magost Berry",
+   "effect": "Crafting/Poffin berry",
+   "intro_gen": 3
+  },
+  {
+   "name": "Rabuta Berry",
+   "effect": "Crafting/Poffin berry",
+   "intro_gen": 3
+  },
+  {
+   "name": "Nomel Berry",
+   "effect": "Crafting/Poffin berry",
+   "intro_gen": 3
+  },
+  {
+   "name": "Spelon Berry",
+   "effect": "Crafting/Poffin berry",
+   "intro_gen": 3
+  },
+  {
+   "name": "Pamtre Berry",
+   "effect": "Crafting/Poffin berry",
+   "intro_gen": 3
+  },
+  {
+   "name": "Watmel Berry",
+   "effect": "Crafting/Poffin berry",
+   "intro_gen": 3
+  },
+  {
+   "name": "Durin Berry",
+   "effect": "Crafting/Poffin berry",
+   "intro_gen": 3
+  },
+  {
+   "name": "Belue Berry",
+   "effect": "Crafting/Poffin berry",
+   "intro_gen": 3
+  },
+  {
+   "name": "Occa Berry",
+   "effect": "Halves super-effective Fire damage (once)",
+   "intro_gen": 3
+  },
+  {
+   "name": "Passho Berry",
+   "effect": "Halves super-effective Water damage (once)",
+   "intro_gen": 3
+  },
+  {
+   "name": "Wacan Berry",
+   "effect": "Halves super-effective Electric damage (once)",
+   "intro_gen": 3
+  },
+  {
+   "name": "Rindo Berry",
+   "effect": "Halves super-effective Grass damage (once)",
+   "intro_gen": 3
+  },
+  {
+   "name": "Yache Berry",
+   "effect": "Halves super-effective Ice damage (once)",
+   "intro_gen": 3
+  },
+  {
+   "name": "Chople Berry",
+   "effect": "Halves super-effective Fighting damage (once)",
+   "intro_gen": 3
+  },
+  {
+   "name": "Kebia Berry",
+   "effect": "Halves super-effective Poison damage (once)",
+   "intro_gen": 3
+  },
+  {
+   "name": "Shuca Berry",
+   "effect": "Halves super-effective Ground damage (once)",
+   "intro_gen": 3
+  },
+  {
+   "name": "Coba Berry",
+   "effect": "Halves super-effective Flying damage (once)",
+   "intro_gen": 3
+  },
+  {
+   "name": "Payapa Berry",
+   "effect": "Halves super-effective Psychic damage (once)",
+   "intro_gen": 3
+  },
+  {
+   "name": "Tanga Berry",
+   "effect": "Halves super-effective Bug damage (once)",
+   "intro_gen": 3
+  },
+  {
+   "name": "Charti Berry",
+   "effect": "Halves super-effective Rock damage (once)",
+   "intro_gen": 3
+  },
+  {
+   "name": "Kasib Berry",
+   "effect": "Halves super-effective Ghost damage (once)",
+   "intro_gen": 3
+  },
+  {
+   "name": "Haban Berry",
+   "effect": "Halves super-effective Dragon damage (once)",
+   "intro_gen": 3
+  },
+  {
+   "name": "Colbur Berry",
+   "effect": "Halves super-effective Dark damage (once)",
+   "intro_gen": 3
+  },
+  {
+   "name": "Babiri Berry",
+   "effect": "Halves super-effective Steel damage (once)",
+   "intro_gen": 3
+  },
+  {
+   "name": "Chilan Berry",
+   "effect": "Halves Normal damage (once)",
+   "intro_gen": 3
+  },
+  {
+   "name": "Roseli Berry",
+   "effect": "Halves super-effective Fairy damage (once)",
+   "intro_gen": 6
+  },
+  {
+   "name": "Liechi Berry",
+   "effect": "Raises Attack at 25% HP or less",
+   "intro_gen": 3
+  },
+  {
+   "name": "Ganlon Berry",
+   "effect": "Raises Defense at 25% HP or less",
+   "intro_gen": 3
+  },
+  {
+   "name": "Salac Berry",
+   "effect": "Raises Speed at 25% HP or less",
+   "intro_gen": 3
+  },
+  {
+   "name": "Petaya Berry",
+   "effect": "Raises Sp. Atk at 25% HP or less",
+   "intro_gen": 3
+  },
+  {
+   "name": "Apicot Berry",
+   "effect": "Raises Sp. Def at 25% HP or less",
+   "intro_gen": 3
+  },
+  {
+   "name": "Lansat Berry",
+   "effect": "Raises critical-hit ratio at 25% HP or less",
+   "intro_gen": 3
+  },
+  {
+   "name": "Starf Berry",
+   "effect": "Sharply raises a random stat at 25% HP or less",
+   "intro_gen": 3
+  },
+  {
+   "name": "Enigma Berry",
+   "effect": "Restores 25% HP after a super-effective hit",
+   "intro_gen": 3
+  },
+  {
+   "name": "Micle Berry",
+   "effect": "Boosts accuracy of next move at 25% HP or less",
+   "intro_gen": 3
+  },
+  {
+   "name": "Custap Berry",
+   "effect": "Moves first once at 25% HP or less",
+   "intro_gen": 3
+  },
+  {
+   "name": "Jaboca Berry",
+   "effect": "Damages attacker after physical hit",
+   "intro_gen": 3
+  },
+  {
+   "name": "Rowap Berry",
+   "effect": "Damages attacker after special hit",
+   "intro_gen": 3
+  },
+  {
+   "name": "Kee Berry",
+   "effect": "Raises Defense after physical hit",
+   "intro_gen": 6
+  },
+  {
+   "name": "Maranga Berry",
+   "effect": "Raises Sp. Def after special hit",
+   "intro_gen": 6
+  }
+ ],
+ "battle_items": [
+  {
+   "name": "Choice Band",
+   "category": "battle_item",
+   "effect": "Atk x1.5, locks into one move",
+   "intro_gen": 3
+  },
+  {
+   "name": "Choice Specs",
+   "category": "battle_item",
+   "effect": "Sp. Atk x1.5, locks into one move",
+   "intro_gen": 4
+  },
+  {
+   "name": "Choice Scarf",
+   "category": "battle_item",
+   "effect": "Speed x1.5, locks into one move",
+   "intro_gen": 4
+  },
+  {
+   "name": "Life Orb",
+   "category": "battle_item",
+   "effect": "Moves x1.3 power, 10% recoil",
+   "intro_gen": 4
+  },
+  {
+   "name": "Leftovers",
+   "category": "battle_item",
+   "effect": "Restores 1/16 HP each turn",
+   "intro_gen": 2
+  },
+  {
+   "name": "Focus Sash",
+   "category": "battle_item",
+   "effect": "Survives one OHKO from full HP",
+   "intro_gen": 4
+  },
+  {
+   "name": "Focus Band",
+   "category": "battle_item",
+   "effect": "10% chance to survive a KO hit",
+   "intro_gen": 2
+  },
+  {
+   "name": "Expert Belt",
+   "category": "battle_item",
+   "effect": "Super-effective moves x1.2",
+   "intro_gen": 4
+  },
+  {
+   "name": "Muscle Band",
+   "category": "battle_item",
+   "effect": "Physical moves x1.1",
+   "intro_gen": 4
+  },
+  {
+   "name": "Wise Glasses",
+   "category": "battle_item",
+   "effect": "Special moves x1.1",
+   "intro_gen": 4
+  },
+  {
+   "name": "Assault Vest",
+   "category": "battle_item",
+   "effect": "Sp. Def x1.5, only attacking moves",
+   "intro_gen": 6
+  },
+  {
+   "name": "Rocky Helmet",
+   "category": "battle_item",
+   "effect": "Damages contact attackers 1/6 HP",
+   "intro_gen": 5
+  },
+  {
+   "name": "Eviolite",
+   "category": "battle_item",
+   "effect": "Def/Sp. Def x1.5 if not fully evolved",
+   "intro_gen": 5
+  },
+  {
+   "name": "Black Sludge",
+   "category": "battle_item",
+   "effect": "Heals Poison types 1/16, hurts others",
+   "intro_gen": 4
+  },
+  {
+   "name": "Shell Bell",
+   "category": "battle_item",
+   "effect": "Heals 1/8 of damage dealt",
+   "intro_gen": 3
+  },
+  {
+   "name": "Scope Lens",
+   "category": "battle_item",
+   "effect": "Raises critical-hit ratio",
+   "intro_gen": 2
+  },
+  {
+   "name": "King's Rock",
+   "category": "battle_item",
+   "effect": "10% flinch chance",
+   "intro_gen": 2
+  },
+  {
+   "name": "Razor Claw",
+   "category": "battle_item",
+   "effect": "Raises critical-hit ratio",
+   "intro_gen": 4
+  },
+  {
+   "name": "Razor Fang",
+   "category": "battle_item",
+   "effect": "10% flinch chance",
+   "intro_gen": 4
+  },
+  {
+   "name": "Quick Claw",
+   "category": "battle_item",
+   "effect": "20% chance to move first",
+   "intro_gen": 2
+  },
+  {
+   "name": "Bright Powder",
+   "category": "battle_item",
+   "effect": "Lowers opponent accuracy",
+   "intro_gen": 2
+  },
+  {
+   "name": "Wide Lens",
+   "category": "battle_item",
+   "effect": "Accuracy x1.1",
+   "intro_gen": 4
+  },
+  {
+   "name": "Zoom Lens",
+   "category": "battle_item",
+   "effect": "Accuracy boost if moving after target",
+   "intro_gen": 4
+  },
+  {
+   "name": "Metronome",
+   "category": "battle_item",
+   "effect": "Boosts consecutive-use moves",
+   "intro_gen": 4
+  },
+  {
+   "name": "Flame Orb",
+   "category": "battle_item",
+   "effect": "Burns holder",
+   "intro_gen": 4
+  },
+  {
+   "name": "Toxic Orb",
+   "category": "battle_item",
+   "effect": "Badly poisons holder",
+   "intro_gen": 4
+  },
+  {
+   "name": "Sticky Barb",
+   "category": "battle_item",
+   "effect": "Damages holder; sticks to attacker",
+   "intro_gen": 4
+  },
+  {
+   "name": "Iron Ball",
+   "category": "battle_item",
+   "effect": "Halves Speed; grounds holder",
+   "intro_gen": 4
+  },
+  {
+   "name": "Lagging Tail",
+   "category": "battle_item",
+   "effect": "Holder moves last",
+   "intro_gen": 4
+  },
+  {
+   "name": "Ring Target",
+   "category": "battle_item",
+   "effect": "Removes holder's type immunities",
+   "intro_gen": 5
+  },
+  {
+   "name": "Light Clay",
+   "category": "battle_item",
+   "effect": "Extends screens to 8 turns",
+   "intro_gen": 4
+  },
+  {
+   "name": "Heat Rock",
+   "category": "battle_item",
+   "effect": "Extends Sunny Day",
+   "intro_gen": 4
+  },
+  {
+   "name": "Damp Rock",
+   "category": "battle_item",
+   "effect": "Extends Rain Dance",
+   "intro_gen": 4
+  },
+  {
+   "name": "Smooth Rock",
+   "category": "battle_item",
+   "effect": "Extends Sandstorm",
+   "intro_gen": 4
+  },
+  {
+   "name": "Icy Rock",
+   "category": "battle_item",
+   "effect": "Extends Hail/Snow",
+   "intro_gen": 4
+  },
+  {
+   "name": "Terrain Extender",
+   "category": "battle_item",
+   "effect": "Extends terrain to 8 turns",
+   "intro_gen": 7
+  },
+  {
+   "name": "Safety Goggles",
+   "category": "battle_item",
+   "effect": "Immune to powder moves and weather damage",
+   "intro_gen": 6
+  },
+  {
+   "name": "Protective Pads",
+   "category": "battle_item",
+   "effect": "Contact doesn't trigger effects",
+   "intro_gen": 7
+  },
+  {
+   "name": "Heavy-Duty Boots",
+   "category": "battle_item",
+   "effect": "Ignores entry hazards",
+   "intro_gen": 8
+  },
+  {
+   "name": "Air Balloon",
+   "category": "battle_item",
+   "effect": "Ground immunity until hit",
+   "intro_gen": 5
+  },
+  {
+   "name": "Red Card",
+   "category": "battle_item",
+   "effect": "Forces attacker to switch",
+   "intro_gen": 5
+  },
+  {
+   "name": "Eject Button",
+   "category": "battle_item",
+   "effect": "Holder switches when hit",
+   "intro_gen": 5
+  },
+  {
+   "name": "Eject Pack",
+   "category": "battle_item",
+   "effect": "Switches out after stat drop",
+   "intro_gen": 8
+  },
+  {
+   "name": "Weakness Policy",
+   "category": "battle_item",
+   "effect": "+2 Atk/Sp. Atk when hit super-effectively",
+   "intro_gen": 6
+  },
+  {
+   "name": "Blunder Policy",
+   "category": "battle_item",
+   "effect": "+2 Speed after missing",
+   "intro_gen": 8
+  },
+  {
+   "name": "Throat Spray",
+   "category": "battle_item",
+   "effect": "+1 Sp. Atk after sound move",
+   "intro_gen": 8
+  },
+  {
+   "name": "Room Service",
+   "category": "battle_item",
+   "effect": "-1 Speed in Trick Room",
+   "intro_gen": 8
+  },
+  {
+   "name": "Adrenaline Orb",
+   "category": "battle_item",
+   "effect": "+1 Speed when intimidated",
+   "intro_gen": 7
+  },
+  {
+   "name": "Utility Umbrella",
+   "category": "battle_item",
+   "effect": "Ignores sun/rain effects",
+   "intro_gen": 8
+  },
+  {
+   "name": "Booster Energy",
+   "category": "battle_item",
+   "effect": "Activates Protosynthesis/Quark Drive",
+   "intro_gen": 9
+  },
+  {
+   "name": "Clear Amulet",
+   "category": "battle_item",
+   "effect": "Prevents stat drops from opponents",
+   "intro_gen": 9
+  },
+  {
+   "name": "Covert Cloak",
+   "category": "battle_item",
+   "effect": "Blocks secondary effects of moves",
+   "intro_gen": 9
+  },
+  {
+   "name": "Loaded Dice",
+   "category": "battle_item",
+   "effect": "Multi-hit moves hit more often",
+   "intro_gen": 9
+  },
+  {
+   "name": "Punching Glove",
+   "category": "battle_item",
+   "effect": "Punch moves x1.1, no contact",
+   "intro_gen": 9
+  },
+  {
+   "name": "Mirror Herb",
+   "category": "battle_item",
+   "effect": "Copies opponent's stat boosts",
+   "intro_gen": 9
+  },
+  {
+   "name": "Ability Shield",
+   "category": "battle_item",
+   "effect": "Prevents ability changes",
+   "intro_gen": 9
+  },
+  {
+   "name": "Mental Herb",
+   "category": "battle_item",
+   "effect": "Cures infatuation/taunt etc.",
+   "intro_gen": 3
+  },
+  {
+   "name": "White Herb",
+   "category": "battle_item",
+   "effect": "Restores lowered stats",
+   "intro_gen": 3
+  },
+  {
+   "name": "Power Herb",
+   "category": "battle_item",
+   "effect": "Skips charge turn once",
+   "intro_gen": 4
+  },
+  {
+   "name": "Destiny Knot",
+   "category": "battle_item",
+   "effect": "Infatuation spreads to opponent",
+   "intro_gen": 4
+  },
+  {
+   "name": "Grip Claw",
+   "category": "battle_item",
+   "effect": "Trapping moves last longer",
+   "intro_gen": 4
+  },
+  {
+   "name": "Binding Band",
+   "category": "battle_item",
+   "effect": "Trapping damage increased",
+   "intro_gen": 5
+  },
+  {
+   "name": "Float Stone",
+   "category": "battle_item",
+   "effect": "Halves weight",
+   "intro_gen": 5
+  },
+  {
+   "name": "Shed Shell",
+   "category": "battle_item",
+   "effect": "Allows switching when trapped",
+   "intro_gen": 3
+  },
+  {
+   "name": "Smoke Ball",
+   "category": "battle_item",
+   "effect": "Guarantees escape from wild battles",
+   "intro_gen": 3
+  },
+  {
+   "name": "Light Ball",
+   "category": "battle_item",
+   "effect": "Doubles Pikachu's Atk/Sp. Atk",
+   "intro_gen": 2
+  },
+  {
+   "name": "Thick Club",
+   "category": "battle_item",
+   "effect": "Doubles Cubone/Marowak Attack",
+   "intro_gen": 2
+  },
+  {
+   "name": "Soul Dew",
+   "category": "battle_item",
+   "effect": "Boosts Latios/Latias Sp. Atk/Sp. Def",
+   "intro_gen": 3
+  },
+  {
+   "name": "Deep Sea Tooth",
+   "category": "battle_item",
+   "effect": "Doubles Clamperl Sp. Atk",
+   "intro_gen": 3
+  },
+  {
+   "name": "Deep Sea Scale",
+   "category": "battle_item",
+   "effect": "Doubles Clamperl Sp. Def",
+   "intro_gen": 3
+  },
+  {
+   "name": "Metal Powder",
+   "category": "battle_item",
+   "effect": "Doubles Ditto Defense",
+   "intro_gen": 2
+  },
+  {
+   "name": "Quick Powder",
+   "category": "battle_item",
+   "effect": "Doubles Ditto Speed",
+   "intro_gen": 4
+  },
+  {
+   "name": "Macho Brace",
+   "category": "battle_item",
+   "effect": "Halves Speed, doubles EV gain",
+   "intro_gen": 3
+  },
+  {
+   "name": "Power Weight",
+   "category": "battle_item",
+   "effect": "Speed -, +HP EVs",
+   "intro_gen": 4
+  },
+  {
+   "name": "Power Bracer",
+   "category": "battle_item",
+   "effect": "+Atk EVs",
+   "intro_gen": 4
+  },
+  {
+   "name": "Power Belt",
+   "category": "battle_item",
+   "effect": "+Def EVs",
+   "intro_gen": 4
+  },
+  {
+   "name": "Power Lens",
+   "category": "battle_item",
+   "effect": "+Sp. Atk EVs",
+   "intro_gen": 4
+  },
+  {
+   "name": "Power Band",
+   "category": "battle_item",
+   "effect": "+Sp. Def EVs",
+   "intro_gen": 4
+  },
+  {
+   "name": "Power Anklet",
+   "category": "battle_item",
+   "effect": "+Speed EVs",
+   "intro_gen": 4
+  },
+  {
+   "name": "Venusaurite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Charizardite X",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Charizardite Y",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Blastoisinite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Beedrillite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Pidgeotite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Alakazite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Slowbronite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Gengarite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Kangaskhanite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Pinsirite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Gyaradosite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Aerodactylite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Mewtwonite X",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Mewtwonite Y",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Ampharosite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Steelixite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Scizorite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Heracronite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Houndoominite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Tyranitarite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Sceptilite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Blazikenite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Swampertite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Gardevoirite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Sablenite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Mawilite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Aggronite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Medichamite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Manectite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Sharpedonite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Cameruptite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Altarianite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Banettite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Absolite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Glalitite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Salamencite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Metagrossite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Latiasite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Latiosite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Lopunnite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Garchompite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Lucarionite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Abomasnite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Galladite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Audinite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Diancite",
+   "category": "mega_stone",
+   "effect": "Enables Mega Evolution",
+   "intro_gen": 6
+  },
+  {
+   "name": "Normalium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Firium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Waterium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Electrium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Grassium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Icium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Fightinium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Poisonium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Groundium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Flyinium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Psychium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Buginium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Rockium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Ghostium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Dragonium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Darkinium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Steelium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Fairium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Pikanium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Pikashunium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Eevium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Snorlium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Mewnium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Decidium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Incinium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Primarium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Lycanium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Mimikium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Kommonium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Tapunium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Solganium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Lunalium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Marshadium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Aloraichium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Ultranecrozium Z",
+   "category": "z_crystal",
+   "effect": "Enables Z-Move",
+   "intro_gen": 7
+  },
+  {
+   "name": "Flame Plate",
+   "category": "type_boost_plate",
+   "effect": "Boosts that type's moves x1.2; Arceus type",
+   "intro_gen": 4
+  },
+  {
+   "name": "Splash Plate",
+   "category": "type_boost_plate",
+   "effect": "Boosts that type's moves x1.2; Arceus type",
+   "intro_gen": 4
+  },
+  {
+   "name": "Zap Plate",
+   "category": "type_boost_plate",
+   "effect": "Boosts that type's moves x1.2; Arceus type",
+   "intro_gen": 4
+  },
+  {
+   "name": "Meadow Plate",
+   "category": "type_boost_plate",
+   "effect": "Boosts that type's moves x1.2; Arceus type",
+   "intro_gen": 4
+  },
+  {
+   "name": "Icicle Plate",
+   "category": "type_boost_plate",
+   "effect": "Boosts that type's moves x1.2; Arceus type",
+   "intro_gen": 4
+  },
+  {
+   "name": "Fist Plate",
+   "category": "type_boost_plate",
+   "effect": "Boosts that type's moves x1.2; Arceus type",
+   "intro_gen": 4
+  },
+  {
+   "name": "Toxic Plate",
+   "category": "type_boost_plate",
+   "effect": "Boosts that type's moves x1.2; Arceus type",
+   "intro_gen": 4
+  },
+  {
+   "name": "Earth Plate",
+   "category": "type_boost_plate",
+   "effect": "Boosts that type's moves x1.2; Arceus type",
+   "intro_gen": 4
+  },
+  {
+   "name": "Sky Plate",
+   "category": "type_boost_plate",
+   "effect": "Boosts that type's moves x1.2; Arceus type",
+   "intro_gen": 4
+  },
+  {
+   "name": "Mind Plate",
+   "category": "type_boost_plate",
+   "effect": "Boosts that type's moves x1.2; Arceus type",
+   "intro_gen": 4
+  },
+  {
+   "name": "Insect Plate",
+   "category": "type_boost_plate",
+   "effect": "Boosts that type's moves x1.2; Arceus type",
+   "intro_gen": 4
+  },
+  {
+   "name": "Stone Plate",
+   "category": "type_boost_plate",
+   "effect": "Boosts that type's moves x1.2; Arceus type",
+   "intro_gen": 4
+  },
+  {
+   "name": "Spooky Plate",
+   "category": "type_boost_plate",
+   "effect": "Boosts that type's moves x1.2; Arceus type",
+   "intro_gen": 4
+  },
+  {
+   "name": "Draco Plate",
+   "category": "type_boost_plate",
+   "effect": "Boosts that type's moves x1.2; Arceus type",
+   "intro_gen": 4
+  },
+  {
+   "name": "Dread Plate",
+   "category": "type_boost_plate",
+   "effect": "Boosts that type's moves x1.2; Arceus type",
+   "intro_gen": 4
+  },
+  {
+   "name": "Iron Plate",
+   "category": "type_boost_plate",
+   "effect": "Boosts that type's moves x1.2; Arceus type",
+   "intro_gen": 4
+  },
+  {
+   "name": "Pixie Plate",
+   "category": "type_boost_plate",
+   "effect": "Boosts that type's moves x1.2; Arceus type",
+   "intro_gen": 4
+  },
+  {
+   "name": "Normal Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  },
+  {
+   "name": "Fire Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  },
+  {
+   "name": "Water Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  },
+  {
+   "name": "Electric Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  },
+  {
+   "name": "Grass Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  },
+  {
+   "name": "Ice Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  },
+  {
+   "name": "Fighting Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  },
+  {
+   "name": "Poison Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  },
+  {
+   "name": "Ground Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  },
+  {
+   "name": "Flying Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  },
+  {
+   "name": "Psychic Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  },
+  {
+   "name": "Bug Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  },
+  {
+   "name": "Rock Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  },
+  {
+   "name": "Ghost Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  },
+  {
+   "name": "Dragon Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  },
+  {
+   "name": "Dark Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  },
+  {
+   "name": "Steel Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  },
+  {
+   "name": "Fairy Gem",
+   "category": "type_gem",
+   "effect": "One-time x1.5 boost to that type's move",
+   "intro_gen": 5
+  }
+ ],
+ "moves": {
+  "hm": {
+   "gen1": [
+    "Cut",
+    "Fly",
+    "Surf",
+    "Strength",
+    "Flash"
+   ],
+   "gen2": [
+    "Cut",
+    "Fly",
+    "Surf",
+    "Strength",
+    "Flash",
+    "Whirlpool",
+    "Waterfall"
+   ],
+   "gen3": [
+    "Cut",
+    "Fly",
+    "Surf",
+    "Strength",
+    "Flash",
+    "Rock Smash",
+    "Waterfall",
+    "Dive"
+   ],
+   "gen4": [
+    "Cut",
+    "Fly",
+    "Surf",
+    "Strength",
+    "Defog",
+    "Rock Smash",
+    "Waterfall",
+    "Rock Climb"
+   ],
+   "gen5": [
+    "Cut",
+    "Fly",
+    "Surf",
+    "Strength",
+    "Waterfall",
+    "Dive"
+   ],
+   "gen6_xy": [
+    "Cut",
+    "Fly",
+    "Surf",
+    "Strength",
+    "Waterfall"
+   ],
+   "gen6_oras": [
+    "Cut",
+    "Fly",
+    "Surf",
+    "Strength",
+    "Rock Smash",
+    "Waterfall",
+    "Dive"
+   ]
+  },
+  "tm": {
+   "status": "partial - Gen 1 only (TM01-TM50); other games pending",
+   "gen1": [
+    {
+     "tm": 1,
+     "move": "Mega Punch"
+    },
+    {
+     "tm": 2,
+     "move": "Razor Wind"
+    },
+    {
+     "tm": 3,
+     "move": "Swords Dance"
+    },
+    {
+     "tm": 4,
+     "move": "Whirlwind"
+    },
+    {
+     "tm": 5,
+     "move": "Mega Kick"
+    },
+    {
+     "tm": 6,
+     "move": "Toxic"
+    },
+    {
+     "tm": 7,
+     "move": "Horn Drill"
+    },
+    {
+     "tm": 8,
+     "move": "Body Slam"
+    },
+    {
+     "tm": 9,
+     "move": "Take Down"
+    },
+    {
+     "tm": 10,
+     "move": "Double-Edge"
+    },
+    {
+     "tm": 11,
+     "move": "Bubble Beam"
+    },
+    {
+     "tm": 12,
+     "move": "Water Gun"
+    },
+    {
+     "tm": 13,
+     "move": "Ice Beam"
+    },
+    {
+     "tm": 14,
+     "move": "Blizzard"
+    },
+    {
+     "tm": 15,
+     "move": "Hyper Beam"
+    },
+    {
+     "tm": 16,
+     "move": "Pay Day"
+    },
+    {
+     "tm": 17,
+     "move": "Submission"
+    },
+    {
+     "tm": 18,
+     "move": "Counter"
+    },
+    {
+     "tm": 19,
+     "move": "Seismic Toss"
+    },
+    {
+     "tm": 20,
+     "move": "Rage"
+    },
+    {
+     "tm": 21,
+     "move": "Mega Drain"
+    },
+    {
+     "tm": 22,
+     "move": "Solar Beam"
+    },
+    {
+     "tm": 23,
+     "move": "Dragon Rage"
+    },
+    {
+     "tm": 24,
+     "move": "Thunderbolt"
+    },
+    {
+     "tm": 25,
+     "move": "Thunder"
+    },
+    {
+     "tm": 26,
+     "move": "Earthquake"
+    },
+    {
+     "tm": 27,
+     "move": "Fissure"
+    },
+    {
+     "tm": 28,
+     "move": "Dig"
+    },
+    {
+     "tm": 29,
+     "move": "Psychic"
+    },
+    {
+     "tm": 30,
+     "move": "Teleport"
+    },
+    {
+     "tm": 31,
+     "move": "Mimic"
+    },
+    {
+     "tm": 32,
+     "move": "Double Team"
+    },
+    {
+     "tm": 33,
+     "move": "Reflect"
+    },
+    {
+     "tm": 34,
+     "move": "Bide"
+    },
+    {
+     "tm": 35,
+     "move": "Metronome"
+    },
+    {
+     "tm": 36,
+     "move": "Selfdestruct"
+    },
+    {
+     "tm": 37,
+     "move": "Egg Bomb"
+    },
+    {
+     "tm": 38,
+     "move": "Fire Blast"
+    },
+    {
+     "tm": 39,
+     "move": "Swift"
+    },
+    {
+     "tm": 40,
+     "move": "Skull Bash"
+    },
+    {
+     "tm": 41,
+     "move": "Softboiled"
+    },
+    {
+     "tm": 42,
+     "move": "Dream Eater"
+    },
+    {
+     "tm": 43,
+     "move": "Sky Attack"
+    },
+    {
+     "tm": 44,
+     "move": "Rest"
+    },
+    {
+     "tm": 45,
+     "move": "Thunder Wave"
+    },
+    {
+     "tm": 46,
+     "move": "Psywave"
+    },
+    {
+     "tm": 47,
+     "move": "Explosion"
+    },
+    {
+     "tm": 48,
+     "move": "Rock Slide"
+    },
+    {
+     "tm": 49,
+     "move": "Tri Attack"
+    },
+    {
+     "tm": 50,
+     "move": "Substitute"
+    }
+   ]
+  },
+  "g_max": [
+   {
+    "move": "G-Max Wildfire",
+    "type": "Fire",
+    "pokemon": "Charizard"
+   },
+   {
+    "move": "G-Max Befuddle",
+    "type": "Bug",
+    "pokemon": "Butterfree"
+   },
+   {
+    "move": "G-Max Volt Crash",
+    "type": "Electric",
+    "pokemon": "Pikachu"
+   },
+   {
+    "move": "G-Max Gold Rush",
+    "type": "Normal",
+    "pokemon": "Meowth"
+   },
+   {
+    "move": "G-Max Chi Strike",
+    "type": "Fighting",
+    "pokemon": "Machamp"
+   },
+   {
+    "move": "G-Max Terror",
+    "type": "Ghost",
+    "pokemon": "Gengar"
+   },
+   {
+    "move": "G-Max Resonance",
+    "type": "Ice",
+    "pokemon": "Lapras"
+   },
+   {
+    "move": "G-Max Cuddle",
+    "type": "Normal",
+    "pokemon": "Eevee"
+   },
+   {
+    "move": "G-Max Replenish",
+    "type": "Normal",
+    "pokemon": "Snorlax"
+   },
+   {
+    "move": "G-Max Malodor",
+    "type": "Poison",
+    "pokemon": "Garbodor"
+   },
+   {
+    "move": "G-Max Meltdown",
+    "type": "Steel",
+    "pokemon": "Melmetal"
+   },
+   {
+    "move": "G-Max Drum Solo",
+    "type": "Grass",
+    "pokemon": "Rillaboom"
+   },
+   {
+    "move": "G-Max Fireball",
+    "type": "Fire",
+    "pokemon": "Cinderace"
+   },
+   {
+    "move": "G-Max Hydrosnipe",
+    "type": "Water",
+    "pokemon": "Inteleon"
+   },
+   {
+    "move": "G-Max Wind Rage",
+    "type": "Flying",
+    "pokemon": "Corviknight"
+   },
+   {
+    "move": "G-Max Gravitas",
+    "type": "Psychic",
+    "pokemon": "Orbeetle"
+   },
+   {
+    "move": "G-Max Stonesurge",
+    "type": "Water",
+    "pokemon": "Drednaw"
+   },
+   {
+    "move": "G-Max Volcalith",
+    "type": "Rock",
+    "pokemon": "Coalossal"
+   },
+   {
+    "move": "G-Max Tartness",
+    "type": "Grass",
+    "pokemon": "Flapple"
+   },
+   {
+    "move": "G-Max Sweetness",
+    "type": "Grass",
+    "pokemon": "Appletun"
+   },
+   {
+    "move": "G-Max Sandblast",
+    "type": "Ground",
+    "pokemon": "Sandaconda"
+   },
+   {
+    "move": "G-Max Stun Shock",
+    "type": "Electric",
+    "pokemon": "Toxtricity"
+   },
+   {
+    "move": "G-Max Centiferno",
+    "type": "Fire",
+    "pokemon": "Centiskorch"
+   },
+   {
+    "move": "G-Max Smite",
+    "type": "Fairy",
+    "pokemon": "Hatterene"
+   },
+   {
+    "move": "G-Max Snooze",
+    "type": "Dark",
+    "pokemon": "Grimmsnarl"
+   },
+   {
+    "move": "G-Max Finale",
+    "type": "Fairy",
+    "pokemon": "Alcremie"
+   },
+   {
+    "move": "G-Max Steelsurge",
+    "type": "Steel",
+    "pokemon": "Copperajah"
+   },
+   {
+    "move": "G-Max Depletion",
+    "type": "Dragon",
+    "pokemon": "Duraludon"
+   },
+   {
+    "move": "G-Max Vine Lash",
+    "type": "Grass",
+    "pokemon": "Venusaur"
+   },
+   {
+    "move": "G-Max Cannonade",
+    "type": "Water",
+    "pokemon": "Blastoise"
+   },
+   {
+    "move": "G-Max Foam Burst",
+    "type": "Water",
+    "pokemon": "Kingler"
+   },
+   {
+    "move": "G-Max One Blow",
+    "type": "Dark",
+    "pokemon": "Urshifu (Single Strike)"
+   },
+   {
+    "move": "G-Max Rapid Flow",
+    "type": "Water",
+    "pokemon": "Urshifu (Rapid Strike)"
+   }
+  ]
+ },
+ "progress": {
+  "done": [
+   "Pokemon #1-1025 abilities",
+   "berries Gen 2-6",
+   "battle items + Mega Stones + Z-Crystals + plates + gems",
+   "HM lists",
+   "Gen 1 TM list",
+   "G-Max moves"
+  ],
+  "next": [
+   "TM lists for Gen 2-9 games",
+   "Per-Pokemon movesets",
+   "Gen 9 Tera Shards / Mints / other battle items"
+  ]
+ },
+ "berries_gen2": [
+  {
+   "name": "Berry",
+   "effect": "Restores 10 HP",
+   "intro_gen": 2
+  },
+  {
+   "name": "Gold Berry",
+   "effect": "Restores 30 HP",
+   "intro_gen": 2
+  },
+  {
+   "name": "PRZ Cure Berry",
+   "effect": "Cures paralysis",
+   "intro_gen": 2
+  },
+  {
+   "name": "PSN Cure Berry",
+   "effect": "Cures poison",
+   "intro_gen": 2
+  },
+  {
+   "name": "Bitter Berry",
+   "effect": "Cures confusion",
+   "intro_gen": 2
+  },
+  {
+   "name": "Burnt Berry",
+   "effect": "Cures freeze",
+   "intro_gen": 2
+  },
+  {
+   "name": "Ice Berry",
+   "effect": "Cures burn",
+   "intro_gen": 2
+  },
+  {
+   "name": "Mint Berry",
+   "effect": "Cures sleep",
+   "intro_gen": 2
+  },
+  {
+   "name": "Mystery Berry",
+   "effect": "Restores 5 PP of a move",
+   "intro_gen": 2
+  }
+ ]
+}
